@@ -9194,6 +9194,24 @@ https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-id="The First" tvg-name="The First" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9ed921d3e9f172102707.png?v=1797264617108&from=source" catchup="none" group-title="国际",The First
 https://thefirst-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NEWS1" tvg-name="NEWS1" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/NEWS1.png?v=b3d3a8e8b8" catchup="none" group-title="国际",NEWS1
+https://1905.wdnas.ccwu.cc/overseas-news1
+#EXTINF:-1 tvg-id="France 24 Español" tvg-name="France 24 Español" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/France%2024%20Espa%C3%B1ol.png?v=8ccd65dbec" catchup="none" group-title="国际",France 24 Español
+https://1905.wdnas.ccwu.cc/overseas-france-24-espanol
+#EXTINF:-1 tvg-id="Thai PBS" tvg-name="Thai PBS" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Thai%20PBS.png?v=e1a0b312bf" catchup="none" group-title="国际",Thai PBS
+https://1905.wdnas.ccwu.cc/overseas-thai-pbs
+#EXTINF:-1 tvg-id="Bloomberg TV Asia" tvg-name="Bloomberg TV Asia" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Bloomberg%20TV%20Asia.png?v=535cef2314" catchup="none" group-title="国际",Bloomberg TV Asia
+https://1905.wdnas.ccwu.cc/overseas-bloomberg-tv-asia
+#EXTINF:-1 tvg-id="Bloomberg TV Europe" tvg-name="Bloomberg TV Europe" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Bloomberg%20TV%20Europe.png?v=535cef2314" catchup="none" group-title="国际",Bloomberg TV Europe
+https://1905.wdnas.ccwu.cc/overseas-bloomberg-tv-europe
+#EXTINF:-1 tvg-id="Bloomberg TV US" tvg-name="Bloomberg TV US" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Bloomberg%20TV%20US.png?v=535cef2314" catchup="none" group-title="国际",Bloomberg TV US
+https://1905.wdnas.ccwu.cc/overseas-bloomberg-tv-us
+#EXTINF:-1 tvg-id="DW English" tvg-name="DW English" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/DW%20English.png?v=0b5889fb5d" catchup="none" group-title="国际",DW English
+https://1905.wdnas.ccwu.cc/overseas-dw-english
+#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/TRT%20World.png?v=dc5759d668" catchup="none" group-title="国际",TRT World
+https://1905.wdnas.ccwu.cc/overseas-trt-world
+#EXTINF:-1 tvg-id="Al Jazeera English" tvg-name="Al Jazeera English" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Al%20Jazeera%20English.png?v=752759d133" catchup="none" group-title="国际",Al Jazeera English
+https://1905.wdnas.ccwu.cc/overseas-al-jazeera-english
 #EXTINF:-1 tvg-id="建党105周年巡礼" tvg-name="建党105周年巡礼" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/27362f5403f1dc570251.webp?v=1797325478609&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="影视",建党105周年巡礼
 https://1905.wdnas.ccwu.cc/713600957
 #EXTINF:-1 tvg-id="经典香港电影" tvg-name="经典香港电影" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ea5a3301a515b1a19905.webp?v=1797325478609&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="影视",经典香港电影
@@ -9338,6 +9356,8 @@ https://1905.wdnas.ccwu.cc/proxy/anhui-nykjtv.m3u8
 https://1905.wdnas.ccwu.cc/relay/sichuan-cities-lztv3.m3u8
 #EXTINF:-1 tvg-id="宜宾科教文旅" tvg-name="宜宾科教文旅" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/51e5d8e9ec885251ea95.jpg?v=1797096932522&from=source" catchup="none" group-title="教育",宜宾科教文旅
 https://1905.wdnas.ccwu.cc/relay/sichuan-cities-ybtv2.m3u8
+#EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e807801c4675fa1dd4f4.jpg?v=1797331430892&from=source" catchup="none" group-title="教育",辽宁教育青少
+https://1905.wdnas.ccwu.cc/proxy/liaoning-854e7044de9fef5163ae36fabb72de56.m3u8
 #EXTINF:-1 tvg-id="甘肃科教" tvg-name="甘肃科教" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f00e7c359e1237cf6595.png?v=1797325478609&from=source" catchup="none" group-title="教育",甘肃科教
 https://1905.wdnas.ccwu.cc/relay/gansu-5.m3u8
 #EXTINF:-1 tvg-id="贵州科教健康" tvg-name="贵州科教健康" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4dc2642ec665fb36b722.jpg?v=1797325478609&from=source" catchup="none" group-title="教育",贵州科教健康
@@ -9356,6 +9376,30 @@ https://1905.wdnas.ccwu.cc/proxy/qingdao-5.m3u8
 https://1905.wdnas.ccwu.cc/proxy/tianjin-education.m3u8
 #EXTINF:-1 tvg-id="最强综艺趴" tvg-name="最强综艺趴" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/fb35daa86d2601c7b64b.webp?v=1797405779596&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="娱乐时尚",最强综艺趴
 https://1905.wdnas.ccwu.cc/629942228
+#EXTINF:-1 tvg-id="FashionTV Paris L'Original" tvg-name="FashionTV Paris L'Original" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/FashionTV%20Paris%20L'Original.png?v=05f2fec30d" catchup="none" group-title="娱乐时尚",FashionTV Paris L'Original
+https://1905.wdnas.ccwu.cc/overseas-fashiontv-paris-l-original
+#EXTINF:-1 tvg-id="Global Fashion Channel" tvg-name="Global Fashion Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Global%20Fashion%20Channel.png?v=1bf99bd9ed" catchup="none" group-title="娱乐时尚",Global Fashion Channel
+https://1905.wdnas.ccwu.cc/overseas-global-fashion-channel
+#EXTINF:-1 tvg-id="Qello Concerts" tvg-name="Qello Concerts" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Qello%20Concerts.png?v=13a4408938" catchup="none" group-title="娱乐时尚",Qello Concerts
+https://1905.wdnas.ccwu.cc/overseas-qello-concerts
+#EXTINF:-1 tvg-id="Totalmusic Concerts" tvg-name="Totalmusic Concerts" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Totalmusic%20Concerts.png?v=b6b1e7fce2" catchup="none" group-title="娱乐时尚",Totalmusic Concerts
+https://1905.wdnas.ccwu.cc/overseas-totalmusic-concerts
+#EXTINF:-1 tvg-id="Wipeout Xtra" tvg-name="Wipeout Xtra" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Wipeout%20Xtra.png?v=cd4317b252" catchup="none" group-title="娱乐时尚",Wipeout Xtra
+https://1905.wdnas.ccwu.cc/overseas-wipeout-xtra
+#EXTINF:-1 tvg-id="Graham Norton" tvg-name="Graham Norton" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Graham%20Norton.png?v=6743fb3ef0" catchup="none" group-title="娱乐时尚",Graham Norton
+https://1905.wdnas.ccwu.cc/overseas-graham-norton
+#EXTINF:-1 tvg-id="Mystery TV" tvg-name="Mystery TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Mystery%20TV.png?v=7839a80f5d" catchup="none" group-title="娱乐时尚",Mystery TV
+https://1905.wdnas.ccwu.cc/overseas-mystery-tv
+#EXTINF:-1 tvg-id="Estrella TV" tvg-name="Estrella TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Estrella%20TV.png?v=6be2a36749" catchup="none" group-title="娱乐时尚",Estrella TV
+https://1905.wdnas.ccwu.cc/overseas-estrella-tv
+#EXTINF:-1 tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/MovieSphere.png?v=93c9136db6" catchup="none" group-title="娱乐时尚",MovieSphere
+https://1905.wdnas.ccwu.cc/overseas-moviesphere
+#EXTINF:-1 tvg-id="Rai Italia" tvg-name="Rai Italia" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Rai%20Italia.png?v=8a3c362dbf" catchup="none" group-title="娱乐时尚",Rai Italia
+https://1905.wdnas.ccwu.cc/overseas-rai-italia
+#EXTINF:-1 tvg-id="Rai World Premium" tvg-name="Rai World Premium" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Rai%20World%20Premium.png?v=109e997bf8" catchup="none" group-title="娱乐时尚",Rai World Premium
+https://1905.wdnas.ccwu.cc/overseas-rai-world-premium
+#EXTINF:-1 tvg-id="Mediaset Italia" tvg-name="Mediaset Italia" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Mediaset%20Italia.png?v=56ea8cff11" catchup="none" group-title="娱乐时尚",Mediaset Italia
+https://1905.wdnas.ccwu.cc/overseas-mediaset-italia
 #EXTINF:-1 tvg-id="中华特产" tvg-name="中华特产" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bd87ff5446d5a5428a78.webp?v=1797586211238&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="文旅",中华特产
 https://1905.wdnas.ccwu.cc/959986618
 #EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0ff306c9835858c53f2c.webp?v=1797325478609&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="文旅",环球旅游
@@ -9372,6 +9416,18 @@ https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-id="Inside Outside" tvg-name="Inside Outside" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/41a050eee9fbcf377744.png?v=1797264617108&from=source" catchup="none" group-title="文旅",Inside Outside
 https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
+#EXTINF:-1 tvg-id="History Hit" tvg-name="History Hit" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/History%20Hit.png?v=97c35de4dc" catchup="none" group-title="文旅",History Hit
+https://1905.wdnas.ccwu.cc/overseas-history-hit
+#EXTINF:-1 tvg-id="Court TV" tvg-name="Court TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Court%20TV.png?v=37284818ff" catchup="none" group-title="文旅",Court TV
+https://1905.wdnas.ccwu.cc/overseas-court-tv
+#EXTINF:-1 tvg-id="Documentary+" tvg-name="Documentary+" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Documentary%2B.png?v=53cce5021d" catchup="none" group-title="文旅",Documentary+
+https://1905.wdnas.ccwu.cc/overseas-documentary
+#EXTINF:-1 tvg-id="InTravel" tvg-name="InTravel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/InTravel.png?v=ef8841bec5" catchup="none" group-title="文旅",InTravel
+https://1905.wdnas.ccwu.cc/overseas-intravel
+#EXTINF:-1 tvg-id="NASA+" tvg-name="NASA+" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/NASA%2B.png?v=a5a12c7140" catchup="none" group-title="文旅",NASA+
+https://1905.wdnas.ccwu.cc/overseas-nasa
+#EXTINF:-1 tvg-id="Gusto TV" tvg-name="Gusto TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Gusto%20TV.png?v=40321e7185" catchup="none" group-title="文旅",Gusto TV
+https://1905.wdnas.ccwu.cc/overseas-gusto-tv
 #EXTINF:-1 tvg-id="熊猫频道01高清" tvg-name="熊猫频道01高清" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/304b118f658106980b9c.webp?v=1797405779596&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="iPanda",熊猫频道01高清
 https://1905.wdnas.ccwu.cc/609158151
 #EXTINF:-1 tvg-id="熊猫频道1" tvg-name="熊猫频道1" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b36da6a7ec6a53562eb7.webp?v=1797405779596&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="iPanda",熊猫频道1
@@ -9398,52 +9454,54 @@ https://1905.wdnas.ccwu.cc/609169285
 https://1905.wdnas.ccwu.cc/relay/huya-333003.m3u8
 #EXTINF:-1 tvg-id="黄金大奖赛线上突围赛D1" tvg-name="黄金大奖赛线上突围赛D1" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a8e959f4a5977f539149.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",黄金大奖赛线上突围赛D1
 https://1905.wdnas.ccwu.cc/douyu-100
-#EXTINF:-1 tvg-id="小众宝藏结晶直播间 6657" tvg-name="小众宝藏结晶直播间 6657" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/6979222_src_0522.avif/dy1" catchup="none" group-title="斗鱼",小众宝藏结晶直播间 6657
+#EXTINF:-1 tvg-id="小众宝藏结晶直播间 6657" tvg-name="小众宝藏结晶直播间 6657" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/6979222_src_1236.avif/dy1" catchup="none" group-title="斗鱼",小众宝藏结晶直播间 6657
 https://1905.wdnas.ccwu.cc/douyu-6979222
+#EXTINF:-1 tvg-id="看LVG和BC打极限之地！" tvg-name="看LVG和BC打极限之地！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/178432_src_1236.avif/dy1" catchup="none" group-title="斗鱼",看LVG和BC打极限之地！
+https://1905.wdnas.ccwu.cc/douyu-178432
+#EXTINF:-1 tvg-id="陪伴每一天！" tvg-name="陪伴每一天！" tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/18/a65b7aa0f67f665fe045d5d6f6830609.jpg/dy1" catchup="none" group-title="斗鱼",陪伴每一天！
+https://1905.wdnas.ccwu.cc/douyu-9999
 #EXTINF:-1 tvg-id="大师局硬核指挥！专业团队冲分教学！" tvg-name="大师局硬核指挥！专业团队冲分教学！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/fe2c993210c171f6980e.jpg?v=1797615005399&from=source" catchup="none" group-title="斗鱼",大师局硬核指挥！专业团队冲分教学！
 https://1905.wdnas.ccwu.cc/douyu-5720533
+#EXTINF:-1 tvg-id="轰轰：757团播 day13" tvg-name="轰轰：757团播 day13" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/29aed5a382883f171983.jpg?v=1797239068373&from=source" catchup="none" group-title="斗鱼",轰轰：757团播 day13
+https://1905.wdnas.ccwu.cc/douyu-6925114
+#EXTINF:-1 tvg-id="中午12点开始直播 74751" tvg-name="中午12点开始直播 74751" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/74751_src_1236.avif/dy1" catchup="none" group-title="斗鱼",中午12点开始直播 74751
+https://1905.wdnas.ccwu.cc/douyu-74751
+#EXTINF:-1 tvg-id="PUBG全新版本现已开启，" tvg-name="PUBG全新版本现已开启，" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/24422_src_1236.avif/dy1" catchup="none" group-title="斗鱼",PUBG全新版本现已开启，
+https://1905.wdnas.ccwu.cc/douyu-24422
 #EXTINF:-1 tvg-id="2026DNF井盖杯决斗场特别篇" tvg-name="2026DNF井盖杯决斗场特别篇" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4218dc7ecf6d026385a4.jpg?v=1797325478609&from=source" catchup="none" group-title="斗鱼",2026DNF井盖杯决斗场特别篇
 https://1905.wdnas.ccwu.cc/douyu-470321
 #EXTINF:-1 tvg-id="DNFU嘉年华直播盛典，玩点新动作！" tvg-name="DNFU嘉年华直播盛典，玩点新动作！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5b91267497a9a268072.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",DNFU嘉年华直播盛典，玩点新动作！
 https://1905.wdnas.ccwu.cc/douyu-8727119
-#EXTINF:-1 tvg-id="PUBG全新版本现已开启，" tvg-name="PUBG全新版本现已开启，" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/24422_src_0522.avif/dy1" catchup="none" group-title="斗鱼",PUBG全新版本现已开启，
-https://1905.wdnas.ccwu.cc/douyu-24422
-#EXTINF:-1 tvg-id="主播来联盟S2.季前赛day3" tvg-name="主播来联盟S2.季前赛day3" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9896e8d9f7c6630d2239.jpg?v=1797586211238&from=source" catchup="none" group-title="斗鱼",主播来联盟S2.季前赛day3
-https://1905.wdnas.ccwu.cc/douyu-317422
-#EXTINF:-1 tvg-id="龙人练习生巅峰赛冲冲冲 10040721" tvg-name="龙人练习生巅峰赛冲冲冲 10040721" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/10040721_src_0523.avif/dy1" catchup="none" group-title="斗鱼",龙人练习生巅峰赛冲冲冲 10040721
+#EXTINF:-1 tvg-id="龙人练习生巅峰赛冲冲冲 10040721" tvg-name="龙人练习生巅峰赛冲冲冲 10040721" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/10040721_src_1237.avif/dy1" catchup="none" group-title="斗鱼",龙人练习生巅峰赛冲冲冲 10040721
 https://1905.wdnas.ccwu.cc/douyu-10040721
-#EXTINF:-1 tvg-id="云顶打工日记！" tvg-name="云顶打工日记！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/5526219_src_0522.avif/dy1" catchup="none" group-title="斗鱼",云顶打工日记！
-https://1905.wdnas.ccwu.cc/douyu-5526219
-#EXTINF:-1 tvg-id="晚7点发布会！明年上半年更新啥？" tvg-name="晚7点发布会！明年上半年更新啥？" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/5324055_src_0522.avif/dy1" catchup="none" group-title="斗鱼",晚7点发布会！明年上半年更新啥？
-https://1905.wdnas.ccwu.cc/douyu-5324055
-#EXTINF:-1 tvg-id="发烧38.1℃，我需要休息，周六过剧情" tvg-name="发烧38.1℃，我需要休息，周六过剧情" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/479079_src_0522.avif/dy1" catchup="none" group-title="斗鱼",发烧38.1℃，我需要休息，周六过剧情
+#EXTINF:-1 tvg-id="发烧38.1℃，我需要休息，周六过剧情" tvg-name="发烧38.1℃，我需要休息，周六过剧情" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/479079_src_1236.avif/dy1" catchup="none" group-title="斗鱼",发烧38.1℃，我需要休息，周六过剧情
 https://1905.wdnas.ccwu.cc/douyu-479079
-#EXTINF:-1 tvg-id="工资打工计划日记！" tvg-name="工资打工计划日记！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/98697_src_0522.avif/dy1" catchup="none" group-title="斗鱼",工资打工计划日记！
-https://1905.wdnas.ccwu.cc/douyu-98697
 #EXTINF:-1 tvg-id="一夜不胜！难！！！" tvg-name="一夜不胜！难！！！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/76d7c9c8286efa390404.jpg?v=1797068115923&from=source" catchup="none" group-title="斗鱼",一夜不胜！难！！！
 https://1905.wdnas.ccwu.cc/douyu-1165924
 #EXTINF:-1 tvg-id="2026年二代闭关锁☞布局开战。" tvg-name="2026年二代闭关锁☞布局开战。" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5b5498fda3df65cb08a4.jpg?v=1797296716265&from=source" catchup="none" group-title="斗鱼",2026年二代闭关锁☞布局开战。
 https://1905.wdnas.ccwu.cc/douyu-851040
-#EXTINF:-1 tvg-id="钻石双倍嘻嘻哈哈" tvg-name="钻石双倍嘻嘻哈哈" tvg-logo="https://rpic.douyucdn.cn/asrpic/261219/9680646_src_0523.avif/dy1" catchup="none" group-title="斗鱼",钻石双倍嘻嘻哈哈
-https://1905.wdnas.ccwu.cc/douyu-9680646
 #EXTINF:-1 tvg-id="无传说卡龙王 帮大家做周末任务" tvg-name="无传说卡龙王 帮大家做周末任务" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/864b6935bc6bc750a219.jpg?v=1797210294111&from=source" catchup="none" group-title="斗鱼",无传说卡龙王 帮大家做周末任务
 https://1905.wdnas.ccwu.cc/douyu-1476712
-#EXTINF:-1 tvg-id="我是辣椒二嫂23888" tvg-name="我是辣椒二嫂23888" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/16c9dd2d809dd9ec84d9.jpg?v=1797183316747&from=source" catchup="none" group-title="斗鱼",我是辣椒二嫂23888
-https://1905.wdnas.ccwu.cc/douyu-10739363
-#EXTINF:-1 tvg-id="念念不忘必有回响~ ~" tvg-name="念念不忘必有回响~ ~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6da521bae346c9b49b6e.jpg?v=1796952924547&from=source" catchup="none" group-title="斗鱼",念念不忘必有回响~ ~
-https://1905.wdnas.ccwu.cc/douyu-6629668
-#EXTINF:-1 tvg-id="重庆第一锁骨~~~" tvg-name="重庆第一锁骨~~~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/143fe83ad6636e12eda3.jpg?v=1797377038148&from=source" catchup="none" group-title="斗鱼",重庆第一锁骨~~~
-https://1905.wdnas.ccwu.cc/douyu-11633651
-#EXTINF:-1 tvg-id="天上风人间雨 77666" tvg-name="天上风人间雨 77666" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c2e1d4ecc653a0730a1d.jpg?v=1797552188774&from=source" catchup="none" group-title="斗鱼",天上风人间雨 77666
-https://1905.wdnas.ccwu.cc/douyu-2165978
+#EXTINF:-1 tvg-id="新赛季开冲目标第一" tvg-name="新赛季开冲目标第一" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4ea3b94548147e5b5376.jpg?v=1797494584789&from=source" catchup="none" group-title="斗鱼",新赛季开冲目标第一
+https://1905.wdnas.ccwu.cc/douyu-309763
+#EXTINF:-1 tvg-id="风笛：我的职业梦" tvg-name="风笛：我的职业梦" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/44c518c69789fc316e66.jpg?v=1797643802778&from=source" catchup="none" group-title="斗鱼",风笛：我的职业梦
+https://1905.wdnas.ccwu.cc/douyu-10362982
+#EXTINF:-1 tvg-id="成都〈星辉团建〉之麻团小当家" tvg-name="成都〈星辉团建〉之麻团小当家" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6788522c1cb7b4c67b46.jpg?v=1797210294111&from=source" catchup="none" group-title="斗鱼",成都〈星辉团建〉之麻团小当家
+https://1905.wdnas.ccwu.cc/douyu-244548
+#EXTINF:-1 tvg-id="非常757女团 S11 龙门-灵脉重聚" tvg-name="非常757女团 S11 龙门-灵脉重聚" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/90b77671a610db75276e.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",非常757女团 S11 龙门-灵脉重聚
+https://1905.wdnas.ccwu.cc/douyu-757122
+#EXTINF:-1 tvg-id="我要重回中福星" tvg-name="我要重回中福星" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d16bb67ad4f224d97651.jpg?v=1797296716265&from=source" catchup="none" group-title="斗鱼",我要重回中福星
+https://1905.wdnas.ccwu.cc/douyu-1417930
+#EXTINF:-1 tvg-id="心有山海 静而不争" tvg-name="心有山海 静而不争" tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/04/30/12837283_20260430113310_small.jpg/dy1" catchup="none" group-title="斗鱼",心有山海 静而不争
+https://1905.wdnas.ccwu.cc/douyu-12837283
+#EXTINF:-1 tvg-id="播吧，不播咋整阿" tvg-name="播吧，不播咋整阿" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/30c20d0533704d8f7901.jpg?v=1795750782366&from=source" catchup="none" group-title="斗鱼",播吧，不播咋整阿
+https://1905.wdnas.ccwu.cc/douyu-4514243
+#EXTINF:-1 tvg-id="不喜欢的可以硬看" tvg-name="不喜欢的可以硬看" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3f5f20d631489a010629.jpg?v=1791519728990&from=source" catchup="none" group-title="斗鱼",不喜欢的可以硬看
+https://1905.wdnas.ccwu.cc/douyu-9647943
+#EXTINF:-1 tvg-id="在谁的怀中会有感觉~ 17666" tvg-name="在谁的怀中会有感觉~ 17666" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/91dbdc470432f538f2f4.jpg?v=1796780134666&from=source" catchup="none" group-title="斗鱼",在谁的怀中会有感觉~ 17666
+https://1905.wdnas.ccwu.cc/douyu-1984024
 #EXTINF:-1 tvg-id="你可能需要我~" tvg-name="你可能需要我~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/59497e360681d7190538.jpg?v=1797125716845&from=source" catchup="none" group-title="斗鱼",你可能需要我~
 https://1905.wdnas.ccwu.cc/douyu-5092355
-#EXTINF:-1 tvg-id="想赚点房租电费" tvg-name="想赚点房租电费" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0d2ecb96a38b613d23aa.jpg?v=1797463369215&from=source" catchup="none" group-title="斗鱼",想赚点房租电费
-https://1905.wdnas.ccwu.cc/douyu-6524108
-#EXTINF:-1 tvg-id="恭喜天意哥荣升超凡至尊！！！" tvg-name="恭喜天意哥荣升超凡至尊！！！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/eb2443594931ab62b2fd.jpg?v=1797210294111&from=source" catchup="none" group-title="斗鱼",恭喜天意哥荣升超凡至尊！！！
-https://1905.wdnas.ccwu.cc/douyu-7850437
-#EXTINF:-1 tvg-id="你会不会突然的出现 12346" tvg-name="你会不会突然的出现 12346" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3192b8729adb93cac6ae.jpg?v=1797463369215&from=source" catchup="none" group-title="斗鱼",你会不会突然的出现 12346
-https://1905.wdnas.ccwu.cc/douyu-6681257
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/07e431de3d9ad3a9daa9.png?v=1797325478609&from=source" catchup="none" group-title="上海",东方卫视
 https://1905.wdnas.ccwu.cc/proxy/kankanews-1.m3u8
 #EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5e3bc7a49fd62f48975.png?v=1797325478609&from=source" catchup="none" group-title="上海",上海新闻综合
@@ -9600,10 +9658,9 @@ https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 #EXTINF:-1 tvg-id="苏州4K" tvg-name="苏州4K" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E8%8B%8F%E5%B7%9E4K.png?v=da4219c880" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="江苏",苏州4K
 https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/71642ce229b22ecf589b.jpg?v=1797331430892&from=source" catchup="none" group-title="辽宁",辽宁卫视
-https://1905.wdnas.ccwu.cc/proxy/liaoning-c077b260424404846285cba1e1759280.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a0e4c07403eccc043c01.jpg?v=1797552188774&from=source" catchup="none" group-title="辽宁",辽宁影视剧
 https://1905.wdnas.ccwu.cc/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
+#EXTINF:-1 tvg-id="辽宁教育青少" tvg-name="辽宁教育青少" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e807801c4675fa1dd4f4.jpg?v=1797331430892&from=source" catchup="none" group-title="辽宁",辽宁教育青少
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d20982fa32498971bf7f.jpg?v=1797552188774&from=source" catchup="none" group-title="辽宁",家庭理财
 https://1905.wdnas.ccwu.cc/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ee0f41de53b57fed32d6.png?v=1797325478609&from=source" catchup="none" group-title="广东",广东卫视
@@ -9700,21 +9757,21 @@ https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b0a740ca9074581f516e.jpg?v=1797325478609&from=source" catchup="none" group-title="福建",福州少儿
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5f7042f9511c48bf09c.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=c2d6267e1797633110
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=41f49da51797655009
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=8d14c7651797633110
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=e67c67041797655009
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5d28759b9d15461e5330.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=1981c9e71797633110
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=796406e21797655009
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/963a3a386481159c03d9.png?v=1797183316747&from=source" catchup="none" group-title="福建",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=35968bed1797633110
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=f2cb8a631797655009
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=c3ff01cb1797633110
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=54c1c33b1797655009
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/14367d692af06b1d9e12.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=e4cf48c01797633110
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=c81641a31797655009
 #EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11c2f38ecec0146bed38.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=257732451797633110
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=b78978f21797655009
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/72ea501ea3fa7786cf79.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=319327331797633110
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=727cf69a1797655009
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/33f3595e54bb29198114.jpg?v=1797494584789&from=source" catchup="none" group-title="福建",泉州新闻综合
 https://1905.wdnas.ccwu.cc/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9f643d30362fbf92ae55.jpg?v=1797325478609&from=source" catchup="none" group-title="福建",泉州闽南语
@@ -9729,9 +9786,9 @@ https://1905.wdnas.ccwu.cc/relay/putian-news.m3u8
 https://1905.wdnas.ccwu.cc/relay/putian-culture.m3u8
 #EXTINF:-1 tvg-id="仙游电视台" tvg-name="仙游电视台" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E4%BB%99%E6%B8%B8%E7%94%B5%E8%A7%86%E5%8F%B0.png?v=bf420f407f" catchup="none" group-title="福建",仙游电视台
 https://1905.wdnas.ccwu.cc/relay/putian-xianyou.m3u8
-#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e9fa6a37f3f138462447.jpg?v=1797010516835&from=source" catchup="none" group-title="福建",宁德新闻综合
+#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e9fa6a37f3f138462447.jpg?v=1797643802778&from=source" catchup="none" group-title="福建",宁德新闻综合
 https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
-#EXTINF:-1 tvg-id="宁德文化旅游" tvg-name="宁德文化旅游" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bddc4f8e1081aa75b290.jpg?v=1797010516835&from=source" catchup="none" group-title="福建",宁德文化旅游
+#EXTINF:-1 tvg-id="宁德文化旅游" tvg-name="宁德文化旅游" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bddc4f8e1081aa75b290.jpg?v=1797643802778&from=source" catchup="none" group-title="福建",宁德文化旅游
 https://live.0593tv.cn/live/d1znvar7tabf.m3u8
 #EXTINF:-1 tvg-id="德化电视台" tvg-name="德化电视台" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E5%BE%B7%E5%8C%96%E7%94%B5%E8%A7%86%E5%8F%B0.png?v=0324332464" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="福建",德化电视台
 https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
@@ -10172,6 +10229,8 @@ https://1905.wdnas.ccwu.cc/667845130
 https://1905.wdnas.ccwu.cc/970524853
 #EXTINF:-1 tvg-id="精彩回顾：高芙 vs 莱巴金娜" tvg-name="美国网球公开赛 精彩回顾：高芙 vs 莱巴金娜 【回放】高芙1-2莱巴金娜（詹俊、王蔷） 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",美国网球公开赛 精彩回顾：高芙 vs 莱巴金娜 【回放】高芙1-2莱巴金娜（詹俊、王蔷） 17:00
 https://1905.wdnas.ccwu.cc/967495506
+#EXTINF:-1 tvg-id="蓝鹰奇迹因何而起 拆解曼联当下谜题" tvg-name="绿茵狂想：联赛季 蓝鹰奇迹因何而起 拆解曼联当下谜题 《绿茵狂想：联赛季》第18期：输球形成恶性循环！苏东直言曼联全队心态失衡 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/08/21/77KVD4MV77K9.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",绿茵狂想：联赛季 蓝鹰奇迹因何而起 拆解曼联当下谜题 《绿茵狂想：联赛季》第18期：输球形成恶性循环！苏东直言曼联全队心态失衡 19:00
+https://1905.wdnas.ccwu.cc/970537059
 #EXTINF:-1 tvg-id="上海浦发银行VS四川远达美乐" tvg-name="WCBA 上海浦发银行VS四川远达美乐 全场回放（官方解说） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 上海浦发银行VS四川远达美乐 全场回放（官方解说） 19:20
 https://1905.wdnas.ccwu.cc/970532846
 #EXTINF:-1 tvg-id="上海浦发银行VS四川远达美乐" tvg-name="WCBA 上海浦发银行VS四川远达美乐 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 上海浦发银行VS四川远达美乐 全场回放（赛场原声） 19:20
@@ -10224,7 +10283,7 @@ https://1905.wdnas.ccwu.cc/970532465
 https://1905.wdnas.ccwu.cc/970532426
 #EXTINF:-1 tvg-id="南京同曦宙光VS上海久事" tvg-name="CBA 南京同曦宙光VS上海久事 全场回放（薛思佳） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 南京同曦宙光VS上海久事 全场回放（薛思佳） 19:25
 https://1905.wdnas.ccwu.cc/970532603
-#EXTINF:-1 tvg-id="南京同曦宙光VS上海久事" tvg-name="CBA 南京同曦宙光VS上海久事 全场回放 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 南京同曦宙光VS上海久事 全场回放 19:25
+#EXTINF:-1 tvg-id="南京同曦宙光VS上海久事" tvg-name="CBA 南京同曦宙光VS上海久事 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 南京同曦宙光VS上海久事 全场回放（赛场原声） 19:25
 https://1905.wdnas.ccwu.cc/970533937
 #EXTINF:-1 tvg-id="山西汾酒VS长白山恩都里" tvg-name="CBA 山西汾酒VS长白山恩都里 全场回放（吴博文） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 山西汾酒VS长白山恩都里 全场回放（吴博文） 19:25
 https://1905.wdnas.ccwu.cc/970531631
@@ -10252,98 +10311,108 @@ https://1905.wdnas.ccwu.cc/970531942
 https://1905.wdnas.ccwu.cc/970531907
 #EXTINF:-1 tvg-id="新疆广汇能源VS宁波町渥" tvg-name="CBA 新疆广汇能源VS宁波町渥 全场回放（赛场原声） 19:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 新疆广汇能源VS宁波町渥 全场回放（赛场原声） 19:50
 https://1905.wdnas.ccwu.cc/970532029
-#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 26/27赛季斯诺克苏格兰公开赛1/4决赛回放：马克·威廉姆斯4-6庞俊旭（柏林） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 26/27赛季斯诺克苏格兰公开赛1/4决赛回放：马克·威廉姆斯4-6庞俊旭（柏林） 21:00
+#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】马克·威廉姆斯4-6庞俊旭（柏林） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】马克·威廉姆斯4-6庞俊旭（柏林） 21:00
 https://1905.wdnas.ccwu.cc/970533864
-#EXTINF:-1 tvg-id="博斯激战力克贾拉猜 哈米迪速杀提亚" tvg-name="ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 全场回放（赛场原声） 21:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 全场回放（赛场原声） 21:25
-https://1905.wdnas.ccwu.cc/970533893
+#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（罗明阳） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（罗明阳） 21:00
+https://1905.wdnas.ccwu.cc/970534073
+#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（麦特威） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（麦特威） 21:00
+https://1905.wdnas.ccwu.cc/970534152
+#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】马克·威廉姆斯4-6庞俊旭（赛场原声） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】马克·威廉姆斯4-6庞俊旭（赛场原声） 21:00
+https://1905.wdnas.ccwu.cc/970534433
+#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（赛场原声） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（赛场原声） 21:00
+https://1905.wdnas.ccwu.cc/970535605
+#EXTINF:-1 tvg-id="周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马" tvg-name="斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（AI智慧观赛） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙6-4凯伦·威尔逊 庞俊旭6-4老马 【回放】周跃龙6-4凯伦·威尔逊（AI智慧观赛） 21:00
+https://1905.wdnas.ccwu.cc/970535738
+#EXTINF:-1 tvg-id="博斯激战力克贾拉猜 哈米迪速杀提亚" tvg-name="ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 全场回放（赵凡尘） 21:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 全场回放（赵凡尘） 21:25
+https://1905.wdnas.ccwu.cc/970533884
+#EXTINF:-1 tvg-id="博斯激战力克贾拉猜 哈米迪速杀提亚" tvg-name="ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 全场回放（英文原声） 21:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 全场回放（英文原声） 21:25
+https://1905.wdnas.ccwu.cc/970534247
 #EXTINF:-1 tvg-id="博斯激战力克贾拉猜 哈米迪速杀提亚" tvg-name="ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 农法赛VS卢克南姆 21:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 农法赛VS卢克南姆 21:25
 https://1905.wdnas.ccwu.cc/970532385
-#EXTINF:-1 tvg-id="博斯激战力克贾拉猜 哈米迪速杀提亚" tvg-name="ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 ONE周五格斗夜183全场回放（赵凡尘）（50帧原画） 21:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 博斯激战力克贾拉猜 哈米迪速杀提亚 ONE周五格斗夜183全场回放（赵凡尘）（50帧原画） 21:25
-https://1905.wdnas.ccwu.cc/970533884
 #EXTINF:-1 tvg-id="19-20赛季总决赛G2 辽粤大战" tvg-name="CBA经典赛事 19-20赛季总决赛G2 辽粤大战 全场回放（熊冰杰、郭维盛、徐咏） 21:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 19-20赛季总决赛G2 辽粤大战 全场回放（熊冰杰、郭维盛、徐咏） 21:30
 https://1905.wdnas.ccwu.cc/684350227
 #EXTINF:-1 tvg-id="《球你别说了》没有三分的广东？" tvg-name="CBA 《球你别说了》没有三分的广东？ 全场回放 21:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 《球你别说了》没有三分的广东？ 全场回放 21:30
 https://1905.wdnas.ccwu.cc/970532743
-#EXTINF:-1 tvg-id="[超清] Mr迷瞪 · 迷住双十二家装节" tvg-name="[超清] Mr迷瞪 · 迷住双十二家装节" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a4b0baa1b99bf22d7f6c.jpg?v=1797010516835&from=source" catchup="none" group-title="B站",[超清] Mr迷瞪 · 迷住双十二家装节
+#EXTINF:-1 tvg-id="[超清] Mr迷瞪 · 迷住双十二家装节" tvg-name="[超清] Mr迷瞪 · 迷住双十二家装节" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a4b0baa1b99bf22d7f6c.jpg?v=1797643802778&from=source" catchup="none" group-title="B站",[超清] Mr迷瞪 · 迷住双十二家装节
 https://1905.wdnas.ccwu.cc/relay/bili-22491717.m3u8
-#EXTINF:-1 tvg-id="[超清] 黑化方块 · 拜仁年度收官战" tvg-name="[超清] 黑化方块 · 拜仁年度收官战" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9e93e13abc10a29c71a2.jpg?v=1797178206326&from=source" catchup="none" group-title="B站",[超清] 黑化方块 · 拜仁年度收官战
-https://1905.wdnas.ccwu.cc/relay/bili-7969151.m3u8
-#EXTINF:-1 tvg-id="[超清] 白噪音助眠 · 雨声助眠白噪音下雨天直播学习白噪声音乐" tvg-name="[超清] 白噪音助眠 · 雨声助眠白噪音下雨天直播学习白噪声音乐" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c263dea5e09e9e315dc1.jpg?v=1797039332511&from=source" catchup="none" group-title="B站",[超清] 白噪音助眠 · 雨声助眠白噪音下雨天直播学习白噪声音乐
-https://1905.wdnas.ccwu.cc/relay/bili-25248835.m3u8
-#EXTINF:-1 tvg-id="[超清] 金艮君 · 3D助睡眠音 好好休息~" tvg-name="[超清] 金艮君 · 3D助睡眠音 好好休息~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e583869437d8b249c351.jpg?v=1797377038148&from=source" catchup="none" group-title="B站",[超清] 金艮君 · 3D助睡眠音 好好休息~
-https://1905.wdnas.ccwu.cc/relay/bili-9767659.m3u8
-#EXTINF:-1 tvg-id="[原画] 阿蛇妈妈s · 很有味道" tvg-name="[原画] 阿蛇妈妈s · 很有味道" tvg-logo="https://i1.hdslb.com/bfs/face/94669514a1910f268a0dcbc063efe834318b78c8.jpg" catchup="none" group-title="B站",[原画] 阿蛇妈妈s · 很有味道
-https://1905.wdnas.ccwu.cc/relay/bili-1982339694.m3u8
-#EXTINF:-1 tvg-id="[超清] 小雨滴pilipala · 这里是对口相声" tvg-name="[超清] 小雨滴pilipala · 这里是对口相声" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/257a92a7f92fffafeddc.jpg?v=1797377038148&from=source" catchup="none" group-title="B站",[超清] 小雨滴pilipala · 这里是对口相声
-https://1905.wdnas.ccwu.cc/relay/bili-30199366.m3u8
+#EXTINF:-1 tvg-id="[原画] 南笙Sugary- · 欢迎收看bilibili长青栏目，老笙长谈" tvg-name="[原画] 南笙Sugary- · 欢迎收看bilibili长青栏目，老笙长谈" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/74adcc1db23093624f5a.jpg?v=1797210294111&from=source" catchup="none" group-title="B站",[原画] 南笙Sugary- · 欢迎收看bilibili长青栏目，老笙长谈
+https://1905.wdnas.ccwu.cc/relay/bili-26530436.m3u8
+#EXTINF:-1 tvg-id="[原画] 香香薯饼mu · 纯过日子人" tvg-name="[原画] 香香薯饼mu · 纯过日子人" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2da97903eb4706eeb3f6.jpg?v=1797494584789&from=source" catchup="none" group-title="B站",[原画] 香香薯饼mu · 纯过日子人
+https://1905.wdnas.ccwu.cc/relay/bili-1732287560.m3u8
 #EXTINF:-1 tvg-id="[超清] 余生的客栈 · 海绵宝宝 24H 右上角水印站内过审视频" tvg-name="[超清] 余生的客栈 · 海绵宝宝 24H 右上角水印站内过审视频" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/24827e3816fa54bdd366.jpg?v=1797039332511&from=source" catchup="none" group-title="B站",[超清] 余生的客栈 · 海绵宝宝 24H 右上角水印站内过审视频
 https://1905.wdnas.ccwu.cc/relay/bili-14495324.m3u8
-#EXTINF:-1 tvg-id="[原画] 氿姬kyuu · 【3D】在你耳边的声音..." tvg-name="[原画] 氿姬kyuu · 【3D】在你耳边的声音..." tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/76ac3f4c2f5d53c88322.jpg?v=1797552188774&from=source" catchup="none" group-title="B站",[原画] 氿姬kyuu · 【3D】在你耳边的声音...
-https://1905.wdnas.ccwu.cc/relay/bili-1995468875.m3u8
+#EXTINF:-1 tvg-id="[超清] 猫羽芙漓Foli · ⁺₊3D麦·耳朵好痒啊~…2点半剧情⁺₊" tvg-name="[超清] 猫羽芙漓Foli · ⁺₊3D麦·耳朵好痒啊~…2点半剧情⁺₊" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4ecad867541210ba5e9a.jpg?v=1797405779596&from=source" catchup="none" group-title="B站",[超清] 猫羽芙漓Foli · ⁺₊3D麦·耳朵好痒啊~…2点半剧情⁺₊
+https://1905.wdnas.ccwu.cc/relay/bili-26102732.m3u8
+#EXTINF:-1 tvg-id="[超清] 杀心成焚酱 · 赛博生存抵御尸潮" tvg-name="[超清] 杀心成焚酱 · 赛博生存抵御尸潮" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6e2dcaffaeae27f90716.jpg?v=1797096932522&from=source" catchup="none" group-title="B站",[超清] 杀心成焚酱 · 赛博生存抵御尸潮
+https://1905.wdnas.ccwu.cc/relay/bili-26122598.m3u8
+#EXTINF:-1 tvg-id="[超清] 搞笑生蚝哥 · 东北零下26度露营" tvg-name="[超清] 搞笑生蚝哥 · 东北零下26度露营" tvg-logo="https://i2.hdslb.com/bfs/face/c02d707927671cec395fe4c2df66766639e8926f.jpg" catchup="none" group-title="B站",[超清] 搞笑生蚝哥 · 东北零下26度露营
+https://1905.wdnas.ccwu.cc/relay/bili-23808125.m3u8
+#EXTINF:-1 tvg-id="[原画] 脱落-油条 · 吃不上，不下播！" tvg-name="[原画] 脱落-油条 · 吃不上，不下播！" tvg-logo="https://i1.hdslb.com/bfs/face/7742715d6e13dc05a7c556a28b8ce0a508b42509.jpg" catchup="none" group-title="B站",[原画] 脱落-油条 · 吃不上，不下播！
+https://1905.wdnas.ccwu.cc/relay/bili-1909412521.m3u8
+#EXTINF:-1 tvg-id="[超清] 荔枝Kouun · 天天开心，18号的舰长请查收私信" tvg-name="[超清] 荔枝Kouun · 天天开心，18号的舰长请查收私信" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/691f5147174b548b733b.jpg?v=1797210294111&from=source" catchup="none" group-title="B站",[超清] 荔枝Kouun · 天天开心，18号的舰长请查收私信
+https://1905.wdnas.ccwu.cc/relay/bili-22734699.m3u8
 #EXTINF:-1 tvg-id="[超清] 老实憨厚的笑笑 · 德云色  上分如喝汤！" tvg-name="[超清] 老实憨厚的笑笑 · 德云色  上分如喝汤！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/752bcd23d5eb76dc34fe.jpg?v=1797325478609&from=source" catchup="none" group-title="B站",[超清] 老实憨厚的笑笑 · 德云色  上分如喝汤！
 https://1905.wdnas.ccwu.cc/relay/bili-545068.m3u8
-#EXTINF:-1 tvg-id="[超清] 老骚豆腐 · 师徒杯！陪徒弟组玩" tvg-name="[超清] 老骚豆腐 · 师徒杯！陪徒弟组玩" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8c1b96f030c06b1d185a.jpg?v=1797096932522&from=source" catchup="none" group-title="B站",[超清] 老骚豆腐 · 师徒杯！陪徒弟组玩
-https://1905.wdnas.ccwu.cc/relay/bili-763679.m3u8
-#EXTINF:-1 tvg-id="[超清] 飞天狙想要努力变胖 · 和月哥凰哥巅峰赛一会然后学生时代" tvg-name="[超清] 飞天狙想要努力变胖 · 和月哥凰哥巅峰赛一会然后学生时代" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c902e2c9631d65828199.jpg?v=1796924134277&from=source" catchup="none" group-title="B站",[超清] 飞天狙想要努力变胖 · 和月哥凰哥巅峰赛一会然后学生时代
-https://1905.wdnas.ccwu.cc/relay/bili-23197314.m3u8
-#EXTINF:-1 tvg-id="[超清] 天才美少女卡莎 · 斗一斗" tvg-name="[超清] 天才美少女卡莎 · 斗一斗" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2b9967da19f5cf939507.jpg?v=1797523385489&from=source" catchup="none" group-title="B站",[超清] 天才美少女卡莎 · 斗一斗
-https://1905.wdnas.ccwu.cc/relay/bili-1733394496.m3u8
-#EXTINF:-1 tvg-id="[超清] 月见_Tsukim · 新衣回！狒区忠诚好女人" tvg-name="[超清] 月见_Tsukim · 新衣回！狒区忠诚好女人" tvg-logo="https://i1.hdslb.com/bfs/face/7e8e67b9792d073224c3c937b37a8c40bf2d2a3d.jpg" catchup="none" group-title="B站",[超清] 月见_Tsukim · 新衣回！狒区忠诚好女人
-https://1905.wdnas.ccwu.cc/relay/bili-218184.m3u8
-#EXTINF:-1 tvg-id="[超清] 卜灵灵Bulingling · 衍天挑战浮屠寂庐开荒日记" tvg-name="[超清] 卜灵灵Bulingling · 衍天挑战浮屠寂庐开荒日记" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5156995e5d354d29237a.jpg?v=1795917427734&from=source" catchup="none" group-title="B站",[超清] 卜灵灵Bulingling · 衍天挑战浮屠寂庐开荒日记
-https://1905.wdnas.ccwu.cc/relay/bili-14612232.m3u8
-#EXTINF:-1 tvg-id="[超清] Lvvy大猫 · 跟卡哥马哥瓦一会组织" tvg-name="[超清] Lvvy大猫 · 跟卡哥马哥瓦一会组织" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8058bc63eef729d88b12.jpg?v=1797210294111&from=source" catchup="none" group-title="B站",[超清] Lvvy大猫 · 跟卡哥马哥瓦一会组织
-https://1905.wdnas.ccwu.cc/relay/bili-26369144.m3u8
-#EXTINF:-1 tvg-id="[超清] 今日份悠闲 · 住在公寓里天天开心打游戏" tvg-name="[超清] 今日份悠闲 · 住在公寓里天天开心打游戏" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11d97c49f609dc77a58f.jpg?v=1797296716265&from=source" catchup="none" group-title="B站",[超清] 今日份悠闲 · 住在公寓里天天开心打游戏
-https://1905.wdnas.ccwu.cc/relay/bili-32060092.m3u8
-#EXTINF:-1 tvg-id="[超清] 鬼叔黍 · 异人之下！启动！" tvg-name="[超清] 鬼叔黍 · 异人之下！启动！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d839970063966e0e62c0.jpg?v=1797239068373&from=source" catchup="none" group-title="B站",[超清] 鬼叔黍 · 异人之下！启动！
-https://1905.wdnas.ccwu.cc/relay/bili-23679394.m3u8
-#EXTINF:-1 tvg-id="[超清] 钉宫妮妮Ninico · 妮来唱歌喵~" tvg-name="[超清] 钉宫妮妮Ninico · 妮来唱歌喵~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c9f33434b21a9d97e3c9.jpg?v=1797552188774&from=source" catchup="none" group-title="B站",[超清] 钉宫妮妮Ninico · 妮来唱歌喵~
-https://1905.wdnas.ccwu.cc/relay/bili-55634.m3u8
-#EXTINF:-1 tvg-id="[原画] 子汐就有叭叭 · 支持三服，听说这个主播全能？" tvg-name="[原画] 子汐就有叭叭 · 支持三服，听说这个主播全能？" tvg-logo="https://i1.hdslb.com/bfs/face/9fbb9851e710d664fc20cf60ca643d8765c83191.jpg" catchup="none" group-title="B站",[原画] 子汐就有叭叭 · 支持三服，听说这个主播全能？
-https://1905.wdnas.ccwu.cc/relay/bili-1215478.m3u8
-#EXTINF:-1 tvg-id="[原画] 憨憨的小喵i · 三服帮帮 深渊速打 材料 养成 探索看号" tvg-name="[原画] 憨憨的小喵i · 三服帮帮 深渊速打 材料 养成 探索看号" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/985d729d2f08fb9e5b4a.jpg?v=1796519338822&from=source" catchup="none" group-title="B站",[原画] 憨憨的小喵i · 三服帮帮 深渊速打 材料 养成 探索看号
-https://1905.wdnas.ccwu.cc/relay/bili-32155676.m3u8
-#EXTINF:-1 tvg-id="[原画] 一枚甜嫁 · 【三服】糕手呐，剧诗深渊危战免费帮帮呐" tvg-name="[原画] 一枚甜嫁 · 【三服】糕手呐，剧诗深渊危战免费帮帮呐" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2355a995b62cd4efcf9e.jpg?v=1797039332511&from=source" catchup="none" group-title="B站",[原画] 一枚甜嫁 · 【三服】糕手呐，剧诗深渊危战免费帮帮呐
-https://1905.wdnas.ccwu.cc/relay/bili-1779505883.m3u8
-#EXTINF:-1 tvg-id="[超清] 老袜不是老袜 · 看号规划--萌新入坑帮帮" tvg-name="[超清] 老袜不是老袜 · 看号规划--萌新入坑帮帮" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7adebbc0bdfa5e8e7014.jpg?v=1791577328135&from=source" catchup="none" group-title="B站",[超清] 老袜不是老袜 · 看号规划--萌新入坑帮帮
-https://1905.wdnas.ccwu.cc/relay/bili-11365459.m3u8
-#EXTINF:-1 tvg-id="[原画] 奶茶姬 · 随便玩" tvg-name="[原画] 奶茶姬 · 随便玩" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7c7b7c042c2fcf880a0a.jpg?v=1793048457298&from=source" catchup="none" group-title="B站",[原画] 奶茶姬 · 随便玩
-https://1905.wdnas.ccwu.cc/relay/bili-10244.m3u8
-#EXTINF:-1 tvg-id="[原画] 西氏吖 · 全托/绝境/编演/危局/防卫/推演/湮灭" tvg-name="[原画] 西氏吖 · 全托/绝境/编演/危局/防卫/推演/湮灭" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5845deaeb73de148455f.jpg?v=1797377038148&from=source" catchup="none" group-title="B站",[原画] 西氏吖 · 全托/绝境/编演/危局/防卫/推演/湮灭
-https://1905.wdnas.ccwu.cc/relay/bili-32572355.m3u8
-#EXTINF:-1 tvg-id="[原画] 文文W-12月18生日版 · 06 射手座 声优" tvg-name="[原画] 文文W-12月18生日版 · 06 射手座 声优" tvg-logo="https://i1.hdslb.com/bfs/face/96ea2632547041497adcb8f53eded943a3854731.jpg" catchup="none" group-title="B站",[原画] 文文W-12月18生日版 · 06 射手座 声优
-https://1905.wdnas.ccwu.cc/relay/bili-1769646678.m3u8
-#EXTINF:-1 tvg-id="[原画] 苏丽珂suliko · 广东 比封面丑直接骂" tvg-name="[原画] 苏丽珂suliko · 广东 比封面丑直接骂" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f41b6f8280fff9071201.jpg?v=1794010380110&from=source" catchup="none" group-title="B站",[原画] 苏丽珂suliko · 广东 比封面丑直接骂
-https://1905.wdnas.ccwu.cc/relay/bili-25339026.m3u8
-#EXTINF:-1 tvg-id="[原画] 早雨世纪 · 比封面更软一点" tvg-name="[原画] 早雨世纪 · 比封面更软一点" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c8b39acb39fba4d345dc.jpg?v=1797039332511&from=source" catchup="none" group-title="B站",[原画] 早雨世纪 · 比封面更软一点
-https://1905.wdnas.ccwu.cc/relay/bili-1957025551.m3u8
-#EXTINF:-1 tvg-id="[原画] 奶一口小金 · 好好发光 会有不期而遇的惊喜" tvg-name="[原画] 奶一口小金 · 好好发光 会有不期而遇的惊喜" tvg-logo="https://i1.hdslb.com/bfs/face/c50925d535ba2779560b0333923f6b9877890945.jpg" catchup="none" group-title="B站",[原画] 奶一口小金 · 好好发光 会有不期而遇的惊喜
-https://1905.wdnas.ccwu.cc/relay/bili-22556461.m3u8
-#EXTINF:-1 tvg-id="[超清] 星河_001 · 还要跳多久" tvg-name="[超清] 星河_001 · 还要跳多久" tvg-logo="https://i0.hdslb.com/bfs/face/7225ea6f8b1458e68dddcb62ee82f5b705017c80.jpg" catchup="none" group-title="B站",[超清] 星河_001 · 还要跳多久
-https://1905.wdnas.ccwu.cc/relay/bili-1911888498.m3u8
-#EXTINF:-1 tvg-id="[超清] 敲爱吃肉肉肠啦 · 不为人知的一面" tvg-name="[超清] 敲爱吃肉肉肠啦 · 不为人知的一面" tvg-logo="https://i0.hdslb.com/bfs/face/6599b5b5225115268fd61dca74674785c02f825f.jpg" catchup="none" group-title="B站",[超清] 敲爱吃肉肉肠啦 · 不为人知的一面
-https://1905.wdnas.ccwu.cc/relay/bili-1918796944.m3u8
-#EXTINF:-1 tvg-id="[原画] 小龙虾虾o · 好像她" tvg-name="[原画] 小龙虾虾o · 好像她" tvg-logo="https://i2.hdslb.com/bfs/face/50e07b2cb6d34e2d2c526435140336a0e6b0758e.jpg" catchup="none" group-title="B站",[原画] 小龙虾虾o · 好像她
-https://1905.wdnas.ccwu.cc/relay/bili-24596933.m3u8
-#EXTINF:-1 tvg-id="[原画] 古岛酱OuO · 别走！我有才艺" tvg-name="[原画] 古岛酱OuO · 别走！我有才艺" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ad1ec4ff5fa238bae41c.jpg?v=1793837593956&from=source" catchup="none" group-title="B站",[原画] 古岛酱OuO · 别走！我有才艺
-https://1905.wdnas.ccwu.cc/relay/bili-1776794370.m3u8
-#EXTINF:-1 tvg-id="[超清] 桃桃栀Momochi · 深夜温柔陪伴" tvg-name="[超清] 桃桃栀Momochi · 深夜温柔陪伴" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f201bf4a7e79fcf471a9.jpg?v=1797377038148&from=source" catchup="none" group-title="B站",[超清] 桃桃栀Momochi · 深夜温柔陪伴
-https://1905.wdnas.ccwu.cc/relay/bili-10984778.m3u8
-#EXTINF:-1 tvg-id="[超清] 十依sama · 浑身通透了吗" tvg-name="[超清] 十依sama · 浑身通透了吗" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1f2623102de0ed78e2e4.jpg?v=1797361930037&from=source" catchup="none" group-title="B站",[超清] 十依sama · 浑身通透了吗
-https://1905.wdnas.ccwu.cc/relay/bili-32614979.m3u8
-#EXTINF:-1 tvg-id="[超清] 第二颗纽扣给樱酱QvQ · 【3d麦】我好想你~" tvg-name="[超清] 第二颗纽扣给樱酱QvQ · 【3d麦】我好想你~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/29adfc92d42181b5d108.webp?v=1797039332511&from=source" catchup="none" group-title="B站",[超清] 第二颗纽扣给樱酱QvQ · 【3d麦】我好想你~
-https://1905.wdnas.ccwu.cc/relay/bili-498388.m3u8
-#EXTINF:-1 tvg-id="[原画] 伊瑞Iknow-唱见连 · 私皮新泡萝？欧美吉他弹唱歌势" tvg-name="[原画] 伊瑞Iknow-唱见连 · 私皮新泡萝？欧美吉他弹唱歌势" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/10d1776c7db1d9bbe269.jpg?v=1797463369215&from=source" catchup="none" group-title="B站",[原画] 伊瑞Iknow-唱见连 · 私皮新泡萝？欧美吉他弹唱歌势
-https://1905.wdnas.ccwu.cc/relay/bili-31057885.m3u8
-#EXTINF:-1 tvg-id="[超清] 千早澪Lynn · 【3D麦COS】零距离耳边哄睡" tvg-name="[超清] 千早澪Lynn · 【3D麦COS】零距离耳边哄睡" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7de5c36f10f7bbc85bb0.jpg?v=1796778546840&from=source" catchup="none" group-title="B站",[超清] 千早澪Lynn · 【3D麦COS】零距离耳边哄睡
-https://1905.wdnas.ccwu.cc/relay/bili-1702260284.m3u8
-#EXTINF:-1 tvg-id="[原画] 伽蓝KING-松月川 · 多看一眼就沦陷" tvg-name="[原画] 伽蓝KING-松月川 · 多看一眼就沦陷" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4fd0d3e6af4ffaebb14e.jpg?v=1795640587345&from=source" catchup="none" group-title="B站",[原画] 伽蓝KING-松月川 · 多看一眼就沦陷
-https://1905.wdnas.ccwu.cc/relay/bili-30655374.m3u8
-#EXTINF:-1 tvg-id="[超清] 福元Coin · 唱歌唱歌唱歌我爱唱歌" tvg-name="[超清] 福元Coin · 唱歌唱歌唱歌我爱唱歌" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/823e299bad1ff541cae9.jpg?v=1797039332511&from=source" catchup="none" group-title="B站",[超清] 福元Coin · 唱歌唱歌唱歌我爱唱歌
-https://1905.wdnas.ccwu.cc/relay/bili-1881910175.m3u8
-#EXTINF:-1 tvg-id="[超清] 幼花yola · 晚上好！玩下异人之下" tvg-name="[超清] 幼花yola · 晚上好！玩下异人之下" tvg-logo="https://i0.hdslb.com/bfs/face/b898318ad801b6f154a8573ddadae9647177f551.jpg" catchup="none" group-title="B站",[超清] 幼花yola · 晚上好！玩下异人之下
-https://1905.wdnas.ccwu.cc/relay/bili-31413668.m3u8
+#EXTINF:-1 tvg-id="[超清] 花礼Harei · 早台一只鼠^^" tvg-name="[超清] 花礼Harei · 早台一只鼠^^" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/192609ba639be973473f.jpg?v=1797010516835&from=source" catchup="none" group-title="B站",[超清] 花礼Harei · 早台一只鼠^^
+https://1905.wdnas.ccwu.cc/relay/bili-1820703922.m3u8
+#EXTINF:-1 tvg-id="[超清] 蛋蛋鼠的BJ · 排位播到22世紀" tvg-name="[超清] 蛋蛋鼠的BJ · 排位播到22世紀" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f7a53f427f7de24af681.jpg?v=1797643802778&from=source" catchup="none" group-title="B站",[超清] 蛋蛋鼠的BJ · 排位播到22世紀
+https://1905.wdnas.ccwu.cc/relay/bili-1882958350.m3u8
+#EXTINF:-1 tvg-id="[超清] 甜药Jamren · 用盗冠赚来的钱抽4S狼！" tvg-name="[超清] 甜药Jamren · 用盗冠赚来的钱抽4S狼！" tvg-logo="https://i1.hdslb.com/bfs/face/f5a82927c913f0ce9c7a1a142d885a48c3896d9a.jpg" catchup="none" group-title="B站",[超清] 甜药Jamren · 用盗冠赚来的钱抽4S狼！
+https://1905.wdnas.ccwu.cc/relay/bili-13308358.m3u8
+#EXTINF:-1 tvg-id="[超清] 连理今天也好可爱嗷 · 谁是你的年度最爱……（盯）" tvg-name="[超清] 连理今天也好可爱嗷 · 谁是你的年度最爱……（盯）" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9e763715b43a0bba516c.jpg?v=1795583044362&from=source" catchup="none" group-title="B站",[超清] 连理今天也好可爱嗷 · 谁是你的年度最爱……（盯）
+https://1905.wdnas.ccwu.cc/relay/bili-23116434.m3u8
+#EXTINF:-1 tvg-id="[超清] 六式zy · Oi!精品大果跑刀真有劲啊" tvg-name="[超清] 六式zy · Oi!精品大果跑刀真有劲啊" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3453ed5a6b5cc5a90bf7.jpg?v=1795583044362&from=source" catchup="none" group-title="B站",[超清] 六式zy · Oi!精品大果跑刀真有劲啊
+https://1905.wdnas.ccwu.cc/relay/bili-804456.m3u8
+#EXTINF:-1 tvg-id="[原画] 蛋炒猫饭 · 早上纯哥带我打派派" tvg-name="[原画] 蛋炒猫饭 · 早上纯哥带我打派派" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c8addd1069b8f1699f0c.jpg?v=1795837142904&from=source" catchup="none" group-title="B站",[原画] 蛋炒猫饭 · 早上纯哥带我打派派
+https://1905.wdnas.ccwu.cc/relay/bili-13134839.m3u8
+#EXTINF:-1 tvg-id="[超清] 老师好我叫飞莎儿 · 中午好！下午看比赛" tvg-name="[超清] 老师好我叫飞莎儿 · 中午好！下午看比赛" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d91f61f5c5165b601d8b.jpg?v=1797333212618&from=source" catchup="none" group-title="B站",[超清] 老师好我叫飞莎儿 · 中午好！下午看比赛
+https://1905.wdnas.ccwu.cc/relay/bili-4894773.m3u8
+#EXTINF:-1 tvg-id="[超清] 汤圆四水 · 【性转马尔福】最新集RE！" tvg-name="[超清] 汤圆四水 · 【性转马尔福】最新集RE！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4fbf307bc0b0e02baa8d.webp?v=1797610202909&from=source" catchup="none" group-title="B站",[超清] 汤圆四水 · 【性转马尔福】最新集RE！
+https://1905.wdnas.ccwu.cc/relay/bili-26591281.m3u8
+#EXTINF:-1 tvg-id="[超清] 阿策策策策策呀 · 天天开心！" tvg-name="[超清] 阿策策策策策呀 · 天天开心！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f831f378f5780fac6a80.jpg?v=1796981725192&from=source" catchup="none" group-title="B站",[超清] 阿策策策策策呀 · 天天开心！
+https://1905.wdnas.ccwu.cc/relay/bili-25340642.m3u8
+#EXTINF:-1 tvg-id="[原画] 白月光国一婉儿 · 来个朵朵不要给我刷二技能" tvg-name="[原画] 白月光国一婉儿 · 来个朵朵不要给我刷二技能" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/38db3c3f0d3569066189.jpg?v=1797377038148&from=source" catchup="none" group-title="B站",[原画] 白月光国一婉儿 · 来个朵朵不要给我刷二技能
+https://1905.wdnas.ccwu.cc/relay/bili-1814863990.m3u8
+#EXTINF:-1 tvg-id="[超清] 摸鱼的傲雪 · 傲雪的摸鱼电台" tvg-name="[超清] 摸鱼的傲雪 · 傲雪的摸鱼电台" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c6d4d6b2f11557f6a81a.jpg?v=1796895316419&from=source" catchup="none" group-title="B站",[超清] 摸鱼的傲雪 · 傲雪的摸鱼电台
+https://1905.wdnas.ccwu.cc/relay/bili-22014760.m3u8
+#EXTINF:-1 tvg-id="[超清] 迟霜0c0 · 站起来第一步是踉跄" tvg-name="[超清] 迟霜0c0 · 站起来第一步是踉跄" tvg-logo="https://i1.hdslb.com/bfs/face/16dce2a1201b3089389108870de09df250ec984f.jpg" catchup="none" group-title="B站",[超清] 迟霜0c0 · 站起来第一步是踉跄
+https://1905.wdnas.ccwu.cc/relay/bili-1778461475.m3u8
+#EXTINF:-1 tvg-id="[超清] MR流星飞 · 焰尾玩莱「真能等到ban卡有莱吗」？" tvg-name="[超清] MR流星飞 · 焰尾玩莱「真能等到ban卡有莱吗」？" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/85d0f2ed073e4d683473.jpg?v=1797154517255&from=source" catchup="none" group-title="B站",[超清] MR流星飞 · 焰尾玩莱「真能等到ban卡有莱吗」？
+https://1905.wdnas.ccwu.cc/relay/bili-7924604.m3u8
+#EXTINF:-1 tvg-id="[超清] 莉蔻Liko · 午间啵啵！" tvg-name="[超清] 莉蔻Liko · 午间啵啵！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4f17a441d154f7b0a772.jpg?v=1795669371063&from=source" catchup="none" group-title="B站",[超清] 莉蔻Liko · 午间啵啵！
+https://1905.wdnas.ccwu.cc/relay/bili-1713548468.m3u8
+#EXTINF:-1 tvg-id="[原画] 极品小困驾到 · 已打捞到海水过滤器" tvg-name="[原画] 极品小困驾到 · 已打捞到海水过滤器" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/963566432edbec6049ea.jpg?v=1796032643000&from=source" catchup="none" group-title="B站",[原画] 极品小困驾到 · 已打捞到海水过滤器
+https://1905.wdnas.ccwu.cc/relay/bili-1748638758.m3u8
+#EXTINF:-1 tvg-id="[原画] 那有一个小昕 · 很会跳舞的" tvg-name="[原画] 那有一个小昕 · 很会跳舞的" tvg-logo="https://i0.hdslb.com/bfs/face/6b9953f1ff13f078279feb5304e218d07904bc7c.jpg" catchup="none" group-title="B站",[原画] 那有一个小昕 · 很会跳舞的
+https://1905.wdnas.ccwu.cc/relay/bili-30542064.m3u8
+#EXTINF:-1 tvg-id="[超清] 碗碗呀3211 · 给个面子 看3分钟" tvg-name="[超清] 碗碗呀3211 · 给个面子 看3分钟" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/846024effba11fed913d.jpg?v=1796605747866&from=source" catchup="none" group-title="B站",[超清] 碗碗呀3211 · 给个面子 看3分钟
+https://1905.wdnas.ccwu.cc/relay/bili-1722160612.m3u8
+#EXTINF:-1 tvg-id="[超清] X女神降临 · 这就是双胞胎的快乐嘛!!!!!!" tvg-name="[超清] X女神降临 · 这就是双胞胎的快乐嘛!!!!!!" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/308b1babcb4d30d927cc.jpg?v=1795946227326&from=source" catchup="none" group-title="B站",[超清] X女神降临 · 这就是双胞胎的快乐嘛!!!!!!
+https://1905.wdnas.ccwu.cc/relay/bili-1886942934.m3u8
+#EXTINF:-1 tvg-id="[超清] 稚稚妹妹 · 你喜欢反差吗" tvg-name="[超清] 稚稚妹妹 · 你喜欢反差吗" tvg-logo="https://i1.hdslb.com/bfs/face/45afd4e89e5b5e7b4674bf0d3034fd446643a6dc.jpg" catchup="none" group-title="B站",[超清] 稚稚妹妹 · 你喜欢反差吗
+https://1905.wdnas.ccwu.cc/relay/bili-1878518720.m3u8
+#EXTINF:-1 tvg-id="[超清] 一个很可耐的人 · 别划走可以留下看看嘛T^T" tvg-name="[超清] 一个很可耐的人 · 别划走可以留下看看嘛T^T" tvg-logo="https://i2.hdslb.com/bfs/face/6fb235881c48cd4043daef33032fe3353eae6f93.jpg" catchup="none" group-title="B站",[超清] 一个很可耐的人 · 别划走可以留下看看嘛T^T
+https://1905.wdnas.ccwu.cc/relay/bili-1855578920.m3u8
+#EXTINF:-1 tvg-id="[原画] 猪老师超棒 · 深圳 虎王坦克 刚分手" tvg-name="[原画] 猪老师超棒 · 深圳 虎王坦克 刚分手" tvg-logo="https://i0.hdslb.com/bfs/face/7ef856f945ad0ab17e8df884d461a0736b51ed8d.jpg" catchup="none" group-title="B站",[原画] 猪老师超棒 · 深圳 虎王坦克 刚分手
+https://1905.wdnas.ccwu.cc/relay/bili-24348732.m3u8
+#EXTINF:-1 tvg-id="[超清] 湿湿的睫毛 · 不和封面一样就喷我" tvg-name="[超清] 湿湿的睫毛 · 不和封面一样就喷我" tvg-logo="https://i1.hdslb.com/bfs/face/292e3667f58100c7fe34658c9ae0aa22c6c78204.jpg" catchup="none" group-title="B站",[超清] 湿湿的睫毛 · 不和封面一样就喷我
+https://1905.wdnas.ccwu.cc/relay/bili-1722161099.m3u8
+#EXTINF:-1 tvg-id="[原画] 吖朵儿吖-佩君宠冠 · 运营说我不如大肥鱼" tvg-name="[原画] 吖朵儿吖-佩君宠冠 · 运营说我不如大肥鱼" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/eb94c8fc74c8ed6a6fe8.jpg?v=1797039332511&from=source" catchup="none" group-title="B站",[原画] 吖朵儿吖-佩君宠冠 · 运营说我不如大肥鱼
+https://1905.wdnas.ccwu.cc/relay/bili-23526339.m3u8
+#EXTINF:-1 tvg-id="[超清] 瑜瑜驯养手册 · 和瑜瑜约会的每一天" tvg-name="[超清] 瑜瑜驯养手册 · 和瑜瑜约会的每一天" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/63a6e81fe2986ac1a00e.jpg?v=1797361930037&from=source" catchup="none" group-title="B站",[超清] 瑜瑜驯养手册 · 和瑜瑜约会的每一天
+https://1905.wdnas.ccwu.cc/relay/bili-25496452.m3u8
+#EXTINF:-1 tvg-id="[原画] 大柚公主 · 大柚勇敢向前冲~全勤连播第738天~" tvg-name="[原画] 大柚公主 · 大柚勇敢向前冲~全勤连播第738天~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b6fded70efe280c5d67d.jpg?v=1797010516835&from=source" catchup="none" group-title="B站",[原画] 大柚公主 · 大柚勇敢向前冲~全勤连播第738天~
+https://1905.wdnas.ccwu.cc/relay/bili-1924296058.m3u8
+#EXTINF:-1 tvg-id="[超清] 白夭夭-Yy · 真男人从不在外面" tvg-name="[超清] 白夭夭-Yy · 真男人从不在外面" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/29c18f7730d7d69a1ddb.jpg?v=1797552188774&from=source" catchup="none" group-title="B站",[超清] 白夭夭-Yy · 真男人从不在外面
+https://1905.wdnas.ccwu.cc/relay/bili-1993743676.m3u8
+#EXTINF:-1 tvg-id="[超清] 东爱璃Lovely · 狍的午台！" tvg-name="[超清] 东爱璃Lovely · 狍的午台！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b24b7e74f92f12c44dff.jpg?v=1796461738915&from=source" catchup="none" group-title="B站",[超清] 东爱璃Lovely · 狍的午台！
+https://1905.wdnas.ccwu.cc/relay/bili-21692711.m3u8
+#EXTINF:-1 tvg-id="[超清] 帅比笙歌超可爱OvO · 来跟我聊天" tvg-name="[超清] 帅比笙歌超可爱OvO · 来跟我聊天" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dd97d5f02de3ba8e7d73.jpg?v=1795611780604&from=source" catchup="none" group-title="B站",[超清] 帅比笙歌超可爱OvO · 来跟我聊天
+https://1905.wdnas.ccwu.cc/relay/bili-573893.m3u8
+#EXTINF:-1 tvg-id="[超清] 桃气泡泡_城堡批发泡 · 【歌势live】清御高音歌势" tvg-name="[超清] 桃气泡泡_城堡批发泡 · 【歌势live】清御高音歌势" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3377a71f16f8c592490d.jpg?v=1797325478609&from=source" catchup="none" group-title="B站",[超清] 桃气泡泡_城堡批发泡 · 【歌势live】清御高音歌势
+https://1905.wdnas.ccwu.cc/relay/bili-1735750096.m3u8
+#EXTINF:-1 tvg-id="[原画] 紫沐沐SAMA · 【运营势】你运营不教的我教" tvg-name="[原画] 紫沐沐SAMA · 【运营势】你运营不教的我教" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/418d46677b0a45e2e812.jpg?v=1797557424966&from=source" catchup="none" group-title="B站",[原画] 紫沐沐SAMA · 【运营势】你运营不教的我教
+https://1905.wdnas.ccwu.cc/relay/bili-1773500703.m3u8
 #EXTINF:-1 tvg-id="[原画] 约定-朝暮光年-風風冠 · 【互动点唱】全麦颜值歌手" tvg-name="[原画] 约定-朝暮光年-風風冠 · 【互动点唱】全麦颜值歌手" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0cd8adb8794cda1412da.jpg?v=1797331430892&from=source" catchup="none" group-title="B站",[原画] 约定-朝暮光年-風風冠 · 【互动点唱】全麦颜值歌手
 https://1905.wdnas.ccwu.cc/relay/bili-27632810.m3u8
 #EXTINF:-1 tvg-id="[原画] Hy-蝴蝶-招战神主持 · 给我花钱的男人不会伤心" tvg-name="[原画] Hy-蝴蝶-招战神主持 · 给我花钱的男人不会伤心" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/68ecf1d8f80c69cbb4dc.jpg?v=1797361930037&from=source" catchup="none" group-title="B站",[原画] Hy-蝴蝶-招战神主持 · 给我花钱的男人不会伤心
@@ -10358,14 +10427,862 @@ https://1905.wdnas.ccwu.cc/relay/bili-27001704.m3u8
 https://1905.wdnas.ccwu.cc/relay/bili-1962114200.m3u8
 #EXTINF:-1 tvg-id="[原画] 红馆-男团点唱-瑜冠 · 神仙歌房 | 优质点唱" tvg-name="[原画] 红馆-男团点唱-瑜冠 · 神仙歌房 | 优质点唱" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/420a70f8defd6209ef05.jpg?v=1797331430892&from=source" catchup="none" group-title="B站",[原画] 红馆-男团点唱-瑜冠 · 神仙歌房 | 优质点唱
 https://1905.wdnas.ccwu.cc/relay/bili-1919212636.m3u8
-#EXTINF:-1 tvg-id="[原画] Hy-失忆蝴蝶-狗奶冠 · 少女必吃榜top1" tvg-name="[原画] Hy-失忆蝴蝶-狗奶冠 · 少女必吃榜top1" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a3f456e442e9d531ac8a.jpg?v=1797463369215&from=source" catchup="none" group-title="B站",[原画] Hy-失忆蝴蝶-狗奶冠 · 少女必吃榜top1
-https://1905.wdnas.ccwu.cc/relay/bili-1764826251.m3u8
-#EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/748686e2617d16dba4e0.jpg?v=1797333212618&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
+#EXTINF:-1 tvg-id="[原画] 电子厂-風寶冠 · 今天cos圣诞宝贝" tvg-name="[原画] 电子厂-風寶冠 · 今天cos圣诞宝贝" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/66061640c151b8104158.jpg?v=1797610202909&from=source" catchup="none" group-title="B站",[原画] 电子厂-風寶冠 · 今天cos圣诞宝贝
+https://1905.wdnas.ccwu.cc/relay/bili-31801192.m3u8
+#EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c8301cf8822717f3a48e.jpg?v=1797361930037&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
 https://1905.wdnas.ccwu.cc/douyinfilm-232551178364
+#EXTINF:-1 tvg-id="小雅" tvg-name="小雅" tvg-logo="" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="抖音",小雅
+https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt
 #EXTINF:-1 tvg-id="YTN News" tvg-name="YTN News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e0822ac6bd8d8917288e.jpg?v=1797325478609&from=source" catchup="none" group-title="韩国",YTN News
 https://1905.wdnas.ccwu.cc/proxy/asian-live-ytn.m3u8
+#EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Arirang.png?v=90c982ad41" catchup="none" group-title="韩国",Arirang
+https://1905.wdnas.ccwu.cc/overseas-arirang
 #EXTINF:-1 tvg-id="NHK World" tvg-name="NHK World" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/NHK%20World.png?v=fefd297879" catchup="none" group-title="日本",NHK World
 https://1905.wdnas.ccwu.cc/proxy/asian-live-nhk-world.m3u8
+#EXTINF:-1 tvg-id="iHeart90s" tvg-name="iHeart90s" tvg-logo="https://image.xumo.com/v1/channels/channel/9995100/168x168.png?type=color_onBlack" catchup="none" group-title="Xumo · Music & Radio",iHeart90s
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995100.m3u8
+#EXTINF:-1 tvg-id="iHeartCountry" tvg-name="iHeartCountry" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c1f808104459ae9d3d37.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",iHeartCountry
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995102.m3u8
+#EXTINF:-1 tvg-id="iHeart Hip Hop Beats" tvg-name="iHeart Hip Hop Beats" tvg-logo="https://image.xumo.com/v1/channels/channel/9995103/168x168.png?type=color_onBlack" catchup="none" group-title="Xumo · Music & Radio",iHeart Hip Hop Beats
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995103.m3u8
+#EXTINF:-1 tvg-id="iHeartCountry Classics" tvg-name="iHeartCountry Classics" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0510f84a939c665c24eb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",iHeartCountry Classics
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951464.m3u8
+#EXTINF:-1 tvg-id="Driftwood" tvg-name="Driftwood" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f227001b68ad43f0b6a9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Driftwood
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951585.m3u8
+#EXTINF:-1 tvg-id="Stingray Hit List" tvg-name="Stingray Hit List" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6713298d9f302cba99c6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Stingray Hit List
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991117.m3u8
+#EXTINF:-1 tvg-id="Stingray Hot Country" tvg-name="Stingray Hot Country" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e3f88426362ae9de18a0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Stingray Hot Country
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991118.m3u8
+#EXTINF:-1 tvg-id="Stingray Classic Rock" tvg-name="Stingray Classic Rock" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4aa4faa36a22b0b3b359.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Stingray Classic Rock
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991119.m3u8
+#EXTINF:-1 tvg-id="Stingray Greatest Holiday Hits" tvg-name="Stingray Greatest Holiday Hits" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/19df38163595d36aca91.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Stingray Greatest Holiday Hits
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991120.m3u8
+#EXTINF:-1 tvg-id="Stingray Soul Storm" tvg-name="Stingray Soul Storm" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/36555be91d032d35cf33.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Stingray Soul Storm
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991121.m3u8
+#EXTINF:-1 tvg-id="Stingray Remember the 80s" tvg-name="Stingray Remember the 80s" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d85f451072676598ef84.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Music & Radio",Stingray Remember the 80s
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991742.m3u8
+#EXTINF:-1 tvg-id="Shades of Black" tvg-name="Shades of Black" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/92d46a95be6adc6d725f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Shades of Black
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995106.m3u8
+#EXTINF:-1 tvg-id="MovieSphere by Lionsgate" tvg-name="MovieSphere by Lionsgate" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/91a19bc3e72c52b0c65d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",MovieSphere by Lionsgate
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951251.m3u8
+#EXTINF:-1 tvg-id="OUTflix Movies" tvg-name="OUTflix Movies" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ed8bae585134f62a568c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",OUTflix Movies
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951288.m3u8
+#EXTINF:-1 tvg-id="Shout! Movies" tvg-name="Shout! Movies" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9bcde24693691912d375.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Shout! Movies
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951411.m3u8
+#EXTINF:-1 tvg-id="MGM Presents: Action" tvg-name="MGM Presents: Action" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/83d4df603d929ddfb3ca.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",MGM Presents: Action
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951572.m3u8
+#EXTINF:-1 tvg-id="MGM Presents" tvg-name="MGM Presents" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/21fd33022eb5f4ff6edf.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",MGM Presents
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951573.m3u8
+#EXTINF:-1 tvg-id="MGM Celebrates Black Cinema" tvg-name="MGM Celebrates Black Cinema" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5bdf40ca3661576cfd2d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",MGM Celebrates Black Cinema
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951574.m3u8
+#EXTINF:-1 tvg-id="ITN’s CreatureVerse" tvg-name="ITN’s CreatureVerse" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ece04d0696f8f3b443c8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",ITN’s CreatureVerse
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951593.m3u8
+#EXTINF:-1 tvg-id="Great American RomComs" tvg-name="Great American RomComs" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5ebc8451b69b5818a305.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Great American RomComs
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951596.m3u8
+#EXTINF:-1 tvg-id="At The Movies" tvg-name="At The Movies" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4fd11afb27987aba37da.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",At The Movies
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951603.m3u8
+#EXTINF:-1 tvg-id="Stash TV" tvg-name="Stash TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d4065f02c74ec80add4a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Stash TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991300.m3u8
+#EXTINF:-1 tvg-id="Hi-Yah!" tvg-name="Hi-Yah!" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cb5c8d7de6ff9b99e67a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Hi-Yah!
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991302.m3u8
+#EXTINF:-1 tvg-id="Gravitas Movies" tvg-name="Gravitas Movies" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/112d9dc91f739e7dc615.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Gravitas Movies
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991312.m3u8
+#EXTINF:-1 tvg-id="Maverick Black Cinema" tvg-name="Maverick Black Cinema" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/72458881864dac94cd6a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Maverick Black Cinema
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991336.m3u8
+#EXTINF:-1 tvg-id="FilmRise" tvg-name="FilmRise" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e29b57cb994e32b942c0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",FilmRise
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991337.m3u8
+#EXTINF:-1 tvg-id="NEW Korean MOVIES & SERIES" tvg-name="NEW Korean MOVIES & SERIES" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7d2a77bced4884fff53f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",NEW Korean MOVIES & SERIES
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991386.m3u8
+#EXTINF:-1 tvg-id="Magnolia Selects" tvg-name="Magnolia Selects" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/48e8adc0329fe0ba222f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Magnolia Selects
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991399.m3u8
+#EXTINF:-1 tvg-id="Universal Movies" tvg-name="Universal Movies" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dc1e4ddb0aa1255a4804.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Universal Movies
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991621.m3u8
+#EXTINF:-1 tvg-id="DOCUMENTARY+" tvg-name="DOCUMENTARY+" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/54a845f8e722cd005003.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",DOCUMENTARY+
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991638.m3u8
+#EXTINF:-1 tvg-id="Hallmark Movies & More" tvg-name="Hallmark Movies & More" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9c5792649ea673af049b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Movies",Hallmark Movies & More
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991709.m3u8
+#EXTINF:-1 tvg-id="WFTV Orlando" tvg-name="WFTV Orlando" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2ee8412f30f64e9aba0d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",WFTV Orlando
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995107.m3u8
+#EXTINF:-1 tvg-id="Boston 25" tvg-name="Boston 25" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d470595dc8e95b39bc95.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Boston 25
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995108.m3u8
+#EXTINF:-1 tvg-id="WHIO Dayton" tvg-name="WHIO Dayton" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7d7649b32ab5f1a3b68d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",WHIO Dayton
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995109.m3u8
+#EXTINF:-1 tvg-id="Action News Jax" tvg-name="Action News Jax" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0e1927e90183a08690fc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Action News Jax
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995110.m3u8
+#EXTINF:-1 tvg-id="KIRO Seattle" tvg-name="KIRO Seattle" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8774edfa2fda26796942.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",KIRO Seattle
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995112.m3u8
+#EXTINF:-1 tvg-id="NBC Bay Area News" tvg-name="NBC Bay Area News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6a4173a94a025e001f56.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC Bay Area News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951162.m3u8
+#EXTINF:-1 tvg-id="NBC 4 New York News" tvg-name="NBC 4 New York News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f41ef8713661aa16c599.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 4 New York News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951163.m3u8
+#EXTINF:-1 tvg-id="NBC 4 Los Angeles News" tvg-name="NBC 4 Los Angeles News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/408c56c0d5a929906e78.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 4 Los Angeles News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951164.m3u8
+#EXTINF:-1 tvg-id="NBC 5 Chicago News" tvg-name="NBC 5 Chicago News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1573a268ffaa894e66b3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 5 Chicago News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951165.m3u8
+#EXTINF:-1 tvg-id="NBC 10 Philadelphia News" tvg-name="NBC 10 Philadelphia News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/59ab056fa683db40fd4f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 10 Philadelphia News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951166.m3u8
+#EXTINF:-1 tvg-id="NBC 6 South Florida News" tvg-name="NBC 6 South Florida News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9346e0c92dd637c86e8f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 6 South Florida News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951167.m3u8
+#EXTINF:-1 tvg-id="NBC 10 Boston News" tvg-name="NBC 10 Boston News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e2b224b5a6f41460ef54.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 10 Boston News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951168.m3u8
+#EXTINF:-1 tvg-id="NBC 4 Washington News" tvg-name="NBC 4 Washington News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/66efe7e92540408ba768.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 4 Washington News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951181.m3u8
+#EXTINF:-1 tvg-id="NBC 5 Dallas-Fort Worth News" tvg-name="NBC 5 Dallas-Fort Worth News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bfb963926626142a06d2.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 5 Dallas-Fort Worth News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951182.m3u8
+#EXTINF:-1 tvg-id="NBC Connecticut News" tvg-name="NBC Connecticut News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1fc3709ab94c89f9e493.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC Connecticut News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951183.m3u8
+#EXTINF:-1 tvg-id="NBC 7 San Diego News" tvg-name="NBC 7 San Diego News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/15077c923f6679b70eb7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",NBC 7 San Diego News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951185.m3u8
+#EXTINF:-1 tvg-id="News 12 New York" tvg-name="News 12 New York" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c89ba3415485c02ed685.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",News 12 New York
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951222.m3u8
+#EXTINF:-1 tvg-id="Telemundo Noticias California" tvg-name="Telemundo Noticias California" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/600a2fd406530a1a328f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Telemundo Noticias California
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951225.m3u8
+#EXTINF:-1 tvg-id="Telemundo Noticias Texas" tvg-name="Telemundo Noticias Texas" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d61f66cce7e1f236fd0f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Telemundo Noticias Texas
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951226.m3u8
+#EXTINF:-1 tvg-id="Telemundo Noticias Florida" tvg-name="Telemundo Noticias Florida" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f787ba3809dfe0d2a993.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Telemundo Noticias Florida
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951227.m3u8
+#EXTINF:-1 tvg-id="Telemundo Noticias Noreste" tvg-name="Telemundo Noticias Noreste" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b81999b8d1421ce0be00.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Telemundo Noticias Noreste
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951228.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Chicago" tvg-name="FOX LOCAL Chicago" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dea14d832c6af43b66e0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Chicago
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951415.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Tampa Bay" tvg-name="FOX LOCAL Tampa Bay" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b49a1e617d9e60f93ebc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Tampa Bay
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951416.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Seattle" tvg-name="FOX LOCAL Seattle" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/eb8db022feb25a62fa1c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Seattle
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951417.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Dallas-Fort Worth" tvg-name="FOX LOCAL Dallas-Fort Worth" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1d8b5ae9c2c7160298e2.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Dallas-Fort Worth
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951418.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Phoenix" tvg-name="FOX LOCAL Phoenix" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3d23104ab976ac737d9d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Phoenix
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951419.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Los Angeles" tvg-name="FOX LOCAL Los Angeles" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e06fa0e5588af6e549cc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Los Angeles
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951420.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Detroit" tvg-name="FOX LOCAL Detroit" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3731a2203ed65c68cab7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Detroit
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951421.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL San Francisco" tvg-name="FOX LOCAL San Francisco" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8e619f6875db0ec08073.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL San Francisco
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951422.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Houston" tvg-name="FOX LOCAL Houston" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c3099c46c1cc50f2e17b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Houston
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951423.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Philadelphia" tvg-name="FOX LOCAL Philadelphia" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/40da1527c5ada6a6d9b5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Philadelphia
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951424.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Orlando" tvg-name="FOX LOCAL Orlando" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c860490f87db601668c5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Orlando
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951425.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Atlanta" tvg-name="FOX LOCAL Atlanta" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ba5f5fae654e56143654.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Atlanta
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951426.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL New York" tvg-name="FOX LOCAL New York" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7a84dd611731f99a3339.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL New York
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951427.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Washington DC" tvg-name="FOX LOCAL Washington DC" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4d38485c2f3bf9fb71eb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Washington DC
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951428.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Milwaukee" tvg-name="FOX LOCAL Milwaukee" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/16883e6614d03439ba1f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Milwaukee
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951429.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Austin" tvg-name="FOX LOCAL Austin" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8d35363251d24bfab6f9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Austin
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951430.m3u8
+#EXTINF:-1 tvg-id="FOX LOCAL Minnesota" tvg-name="FOX LOCAL Minnesota" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/04d4695ab0892dd65f05.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",FOX LOCAL Minnesota
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951431.m3u8
+#EXTINF:-1 tvg-id="Telemundo Noticias Suroeste" tvg-name="Telemundo Noticias Suroeste" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0953a7d0cd54a97f2d87.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",Telemundo Noticias Suroeste
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951556.m3u8
+#EXTINF:-1 tvg-id="CBS News New York" tvg-name="CBS News New York" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/02486d8d1b0031623994.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",CBS News New York
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991641.m3u8
+#EXTINF:-1 tvg-id="CBS News Los Angeles" tvg-name="CBS News Los Angeles" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/01a27be3da133d1f9266.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",CBS News Los Angeles
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991642.m3u8
+#EXTINF:-1 tvg-id="CBS News Chicago" tvg-name="CBS News Chicago" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e929112c9eb71638c27e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",CBS News Chicago
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991643.m3u8
+#EXTINF:-1 tvg-id="CBS News Bay Area" tvg-name="CBS News Bay Area" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/46d3ccc23f566b635d4e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",CBS News Bay Area
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991655.m3u8
+#EXTINF:-1 tvg-id="CBS News Boston" tvg-name="CBS News Boston" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0a1ec9064e6f861f48d8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",CBS News Boston
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991656.m3u8
+#EXTINF:-1 tvg-id="WPXI Pittsburgh" tvg-name="WPXI Pittsburgh" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e335a844aca7006aeed4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",WPXI Pittsburgh
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991689.m3u8
+#EXTINF:-1 tvg-id="WSB Atlanta" tvg-name="WSB Atlanta" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ab27ef18a0e910f2a611.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",WSB Atlanta
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991690.m3u8
+#EXTINF:-1 tvg-id="WSOC Charlotte" tvg-name="WSOC Charlotte" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/41852b0e2cf1cd7daadb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Local News",WSOC Charlotte
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991691.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Food TV" tvg-name="Xumo Free Food TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/23f5e7b2e34db41be1e5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Xumo Free Food TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995117.m3u8
+#EXTINF:-1 tvg-id="Lidia's Kitchen" tvg-name="Lidia's Kitchen" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6416a5fdcc2cd15e0d7d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Lidia's Kitchen
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951151.m3u8
+#EXTINF:-1 tvg-id="The Jamie Oliver Channel" tvg-name="The Jamie Oliver Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c0b17d8c9a92db38c97f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",The Jamie Oliver Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951153.m3u8
+#EXTINF:-1 tvg-id="BBC Food" tvg-name="BBC Food" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/53542831edd468b3f621.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",BBC Food
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951177.m3u8
+#EXTINF:-1 tvg-id="Cook's Country" tvg-name="Cook's Country" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/832221d8001aaffa3d6c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Cook's Country
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951323.m3u8
+#EXTINF:-1 tvg-id="Sweet Escapes" tvg-name="Sweet Escapes" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f887ea4e85f9a4a56841.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Sweet Escapes
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951385.m3u8
+#EXTINF:-1 tvg-id="Bizarre Foods with Andrew Zimmern" tvg-name="Bizarre Foods with Andrew Zimmern" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/20f4708fd14684bf54a4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Bizarre Foods with Andrew Zimmern
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951393.m3u8
+#EXTINF:-1 tvg-id="Come Dine With Me" tvg-name="Come Dine With Me" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/84a5ea3de8f724769e92.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Come Dine With Me
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951451.m3u8
+#EXTINF:-1 tvg-id="The Emeril Lagasse Channel" tvg-name="The Emeril Lagasse Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7a99667249523fab6e5b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",The Emeril Lagasse Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951514.m3u8
+#EXTINF:-1 tvg-id="Great British Menu" tvg-name="Great British Menu" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4e3153128d5d6483a17b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Great British Menu
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951515.m3u8
+#EXTINF:-1 tvg-id="PBS Food" tvg-name="PBS Food" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bd85ee9cc2d1a275353e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",PBS Food
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951588.m3u8
+#EXTINF:-1 tvg-id="The Great British Baking Channel" tvg-name="The Great British Baking Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4e8ac1df43a93d959488.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",The Great British Baking Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951607.m3u8
+#EXTINF:-1 tvg-id="Tastemade" tvg-name="Tastemade" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/418464d86ee4c3c6434e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Tastemade
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991202.m3u8
+#EXTINF:-1 tvg-id="GustoTV" tvg-name="GustoTV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a0e40ded28f3fddb05fc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",GustoTV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991328.m3u8
+#EXTINF:-1 tvg-id="America's Test Kitchen" tvg-name="America's Test Kitchen" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/644bfd27b5addc7a5ad4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",America's Test Kitchen
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991369.m3u8
+#EXTINF:-1 tvg-id="Hungry" tvg-name="Hungry" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c57949a37557f33dc0e1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Food",Hungry
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991380.m3u8
+#EXTINF:-1 tvg-id="Tastemade Travel Channel" tvg-name="Tastemade Travel Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/83380768131dd65e1562.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",Tastemade Travel Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-9995118.m3u8
+#EXTINF:-1 tvg-id="PBS Antiques Roadshow" tvg-name="PBS Antiques Roadshow" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ab1fc1e217a49e6b35b3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",PBS Antiques Roadshow
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951206.m3u8
+#EXTINF:-1 tvg-id="Antiques Road Trip" tvg-name="Antiques Road Trip" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/af49f45b61f5360c46a4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",Antiques Road Trip
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951353.m3u8
+#EXTINF:-1 tvg-id="QVC2" tvg-name="QVC2" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ba8e6424b874430c1db8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",QVC2
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951405.m3u8
+#EXTINF:-1 tvg-id="The Martha Stewart Channel" tvg-name="The Martha Stewart Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3e75f85e9c9c5836b2a0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",The Martha Stewart Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951513.m3u8
+#EXTINF:-1 tvg-id="PBS Travel" tvg-name="PBS Travel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/502cef1bc35b3b1d4a34.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",PBS Travel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951587.m3u8
+#EXTINF:-1 tvg-id="The Repair Shop" tvg-name="The Repair Shop" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6cd0c299551d8c429380.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",The Repair Shop
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951604.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Travel & Lifestyle TV" tvg-name="Xumo Free Travel & Lifestyle TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b6246af005d3f2c703a2.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",Xumo Free Travel & Lifestyle TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991111.m3u8
+#EXTINF:-1 tvg-id="HSN" tvg-name="HSN" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9c52e9d75d5b5c6af64f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",HSN
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991271.m3u8
+#EXTINF:-1 tvg-id="JTV Jewelry Love" tvg-name="JTV Jewelry Love" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/780b128050b53a3af098.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",JTV Jewelry Love
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991338.m3u8
+#EXTINF:-1 tvg-id="QVC" tvg-name="QVC" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ab257c966d7175fa0b24.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",QVC
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991344.m3u8
+#EXTINF:-1 tvg-id="ShopLC" tvg-name="ShopLC" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7951c1da7800e91cba7c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",ShopLC
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991370.m3u8
+#EXTINF:-1 tvg-id="Antiques Roadshow UK" tvg-name="Antiques Roadshow UK" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/53e36975fe95f27a45d4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Travel & Lifestyle",Antiques Roadshow UK
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991783.m3u8
+#EXTINF:-1 tvg-id="Bounce XL" tvg-name="Bounce XL" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1d6cf809406451b29582.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Bounce XL
+https://1905.wdnas.ccwu.cc/proxy/xumo-9999613.m3u8
+#EXTINF:-1 tvg-id="Anger Management" tvg-name="Anger Management" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f629a4f4f7cd577d2feb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Anger Management
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951192.m3u8
+#EXTINF:-1 tvg-id="Laff More" tvg-name="Laff More" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9f02258a8d426a748252.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Laff More
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951232.m3u8
+#EXTINF:-1 tvg-id="SNL Vault" tvg-name="SNL Vault" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/efe1ebdf0b5e2d0c6c31.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",SNL Vault
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951236.m3u8
+#EXTINF:-1 tvg-id="NBC Comedy Vault" tvg-name="NBC Comedy Vault" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b926e4dbbbdd9d49f1fb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",NBC Comedy Vault
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951244.m3u8
+#EXTINF:-1 tvg-id="Saved by the Bell" tvg-name="Saved by the Bell" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/236b47ca44644f3e6c19.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Saved by the Bell
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951247.m3u8
+#EXTINF:-1 tvg-id="Fluffy TV" tvg-name="Fluffy TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/71eb466f403603e14340.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Fluffy TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951287.m3u8
+#EXTINF:-1 tvg-id="Portlandia" tvg-name="Portlandia" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0bcc91b88fa047ae4461.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Portlandia
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951301.m3u8
+#EXTINF:-1 tvg-id="The Conners" tvg-name="The Conners" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cd8419cd7da47d71a779.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",The Conners
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951329.m3u8
+#EXTINF:-1 tvg-id="Hit Sitcoms" tvg-name="Hit Sitcoms" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b059edd198f25d2e21dc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Hit Sitcoms
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951397.m3u8
+#EXTINF:-1 tvg-id="Creator TV" tvg-name="Creator TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cb081ce9088c2e9df797.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Creator TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951437.m3u8
+#EXTINF:-1 tvg-id="Comedy Dynamics" tvg-name="Comedy Dynamics" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dfe07f35f5975f1ec8e1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Comedy Dynamics
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951463.m3u8
+#EXTINF:-1 tvg-id="LOL Network" tvg-name="LOL Network" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8def407822adf5da53ab.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",LOL Network
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951492.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Comedy TV" tvg-name="Xumo Free Comedy TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7d90da88fed7d676dd52.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Xumo Free Comedy TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991105.m3u8
+#EXTINF:-1 tvg-id="FailArmy" tvg-name="FailArmy" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/80515806ae60039a4b82.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",FailArmy
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991153.m3u8
+#EXTINF:-1 tvg-id="Just for Laughs Gags" tvg-name="Just for Laughs Gags" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4472220164f71b4c37a9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Just for Laughs Gags
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991204.m3u8
+#EXTINF:-1 tvg-id="It's Showtime at the Apollo" tvg-name="It's Showtime at the Apollo" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5094364c38b4b0a07a96.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",It's Showtime at the Apollo
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991349.m3u8
+#EXTINF:-1 tvg-id="Mystery Science Theater 3000 (MST3K)" tvg-name="Mystery Science Theater 3000 (MST3K)" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7edd2e42bee8e66bd338.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Mystery Science Theater 3000 (MST3K)
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991616.m3u8
+#EXTINF:-1 tvg-id="Are We There Yet?" tvg-name="Are We There Yet?" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8ea5cdafdad72d981837.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Comedy",Are We There Yet?
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991667.m3u8
+#EXTINF:-1 tvg-id="ION Plus" tvg-name="ION Plus" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1abd501a0e82f26c781.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",ION Plus
+https://1905.wdnas.ccwu.cc/proxy/xumo-9999614.m3u8
+#EXTINF:-1 tvg-id="Baywatch" tvg-name="Baywatch" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/06abb05d082b8eab9c21.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Baywatch
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951133.m3u8
+#EXTINF:-1 tvg-id="ION" tvg-name="ION" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b67676a8cf2f423a66aa.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",ION
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951158.m3u8
+#EXTINF:-1 tvg-id="Las Vegas" tvg-name="Las Vegas" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/02c752aeaa94cff11b69.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Las Vegas
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951238.m3u8
+#EXTINF:-1 tvg-id="Universal Action" tvg-name="Universal Action" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/36c6d10f25f6bc9b3394.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Universal Action
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951254.m3u8
+#EXTINF:-1 tvg-id="Ebony TV by Lionsgate" tvg-name="Ebony TV by Lionsgate" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/10957fd24bf797775412.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Ebony TV by Lionsgate
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951293.m3u8
+#EXTINF:-1 tvg-id="Nash Bridges" tvg-name="Nash Bridges" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f430d1a3b41296873b2f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Nash Bridges
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951330.m3u8
+#EXTINF:-1 tvg-id="Designated Survivor" tvg-name="Designated Survivor" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e99bd4ea1476f14bb92a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Designated Survivor
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951346.m3u8
+#EXTINF:-1 tvg-id="Xena Warrior Princess" tvg-name="Xena Warrior Princess" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/982fea56364db01f43e5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Xena Warrior Princess
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951412.m3u8
+#EXTINF:-1 tvg-id="Bizaar" tvg-name="Bizaar" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e9796dd80fb3d778f49d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Bizaar
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951435.m3u8
+#EXTINF:-1 tvg-id="50 Cent Action" tvg-name="50 Cent Action" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7e0ea6f6863004a7aec7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",50 Cent Action
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951439.m3u8
+#EXTINF:-1 tvg-id="Murdoch Mysteries" tvg-name="Murdoch Mysteries" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/378a13781298ca781844.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Murdoch Mysteries
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951452.m3u8
+#EXTINF:-1 tvg-id="Acorn TV Mysteries" tvg-name="Acorn TV Mysteries" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7ac75ad6ce8e07b19231.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Acorn TV Mysteries
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951478.m3u8
+#EXTINF:-1 tvg-id="GoldenTV" tvg-name="GoldenTV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/61730d80d0d6030c1bdc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",GoldenTV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951493.m3u8
+#EXTINF:-1 tvg-id="Heartland" tvg-name="Heartland" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0368d22e3c13e5978ddb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Heartland
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951494.m3u8
+#EXTINF:-1 tvg-id="Weeds & Nurse Jackie" tvg-name="Weeds & Nurse Jackie" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bfa70d8dd7d07b1b4689.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Weeds & Nurse Jackie
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951535.m3u8
+#EXTINF:-1 tvg-id="El Rey Rebel" tvg-name="El Rey Rebel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3eaf7f2eff0f9744a8f7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",El Rey Rebel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951536.m3u8
+#EXTINF:-1 tvg-id="Fairground AI TV" tvg-name="Fairground AI TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5c6c137d68bbecbe1b7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Fairground AI TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951590.m3u8
+#EXTINF:-1 tvg-id="BBC Drama" tvg-name="BBC Drama" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d7d0c2e7e6879722e066.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",BBC Drama
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951605.m3u8
+#EXTINF:-1 tvg-id="KOCOWA K-Drama" tvg-name="KOCOWA K-Drama" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2317b8d6eba76c012850.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",KOCOWA K-Drama
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991348.m3u8
+#EXTINF:-1 tvg-id="ElectricNOW" tvg-name="ElectricNOW" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9ab09f498fa22cabf386.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",ElectricNOW
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991378.m3u8
+#EXTINF:-1 tvg-id="Demand Africa" tvg-name="Demand Africa" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e4ace33516b28331c201.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Demand Africa
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991381.m3u8
+#EXTINF:-1 tvg-id="Stories by AMC" tvg-name="Stories by AMC" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/48997b0c8dc8fcd592fe.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Stories by AMC
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991622.m3u8
+#EXTINF:-1 tvg-id="The Wu Tang Collection TV" tvg-name="The Wu Tang Collection TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5b11e35a7bc8fc96ddd6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",The Wu Tang Collection TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991745.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Action & Drama TV" tvg-name="Xumo Free Action & Drama TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/28ec4b1ee97f366ec4bf.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Action & Drama",Xumo Free Action & Drama TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991784.m3u8
+#EXTINF:-1 tvg-id="Dark Matter TV" tvg-name="Dark Matter TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/180eb1dc269b6a21a00b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Dark Matter TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-9999615.m3u8
+#EXTINF:-1 tvg-id="Classic Doctor Who" tvg-name="Classic Doctor Who" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/46fd36109271835757cf.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Classic Doctor Who
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951248.m3u8
+#EXTINF:-1 tvg-id="OuterSphere by Lionsgate" tvg-name="OuterSphere by Lionsgate" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/efcd2b808f4dd8643055.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",OuterSphere by Lionsgate
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951250.m3u8
+#EXTINF:-1 tvg-id="Alfred Hitchcock Presents" tvg-name="Alfred Hitchcock Presents" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bf125ab13bf6a56ede2a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Alfred Hitchcock Presents
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951256.m3u8
+#EXTINF:-1 tvg-id="Universal Monsters" tvg-name="Universal Monsters" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4adc93a0384841a74591.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Universal Monsters
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951264.m3u8
+#EXTINF:-1 tvg-id="Ghost Hunters" tvg-name="Ghost Hunters" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4beb1efef3342a5c317f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Ghost Hunters
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951277.m3u8
+#EXTINF:-1 tvg-id="Scares by Shudder" tvg-name="Scares by Shudder" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/fad25f6355fb60012910.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Scares by Shudder
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951349.m3u8
+#EXTINF:-1 tvg-id="Haunt TV" tvg-name="Haunt TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f5e93bc35da7f6b1b98e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Haunt TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951375.m3u8
+#EXTINF:-1 tvg-id="AMC Thrillers" tvg-name="AMC Thrillers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4dedebc2577255083e0f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",AMC Thrillers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951377.m3u8
+#EXTINF:-1 tvg-id="Ghosts Are Real" tvg-name="Ghosts Are Real" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3aae2073c5ec6c54cdfa.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Ghosts Are Real
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951391.m3u8
+#EXTINF:-1 tvg-id="Mysterious Worlds" tvg-name="Mysterious Worlds" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c91c11e275b4505851ca.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Mysterious Worlds
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951398.m3u8
+#EXTINF:-1 tvg-id="Dungeons & Dragons Adventures" tvg-name="Dungeons & Dragons Adventures" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/fa2cadce7aadbc275f51.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Dungeons & Dragons Adventures
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951440.m3u8
+#EXTINF:-1 tvg-id="Ancient Aliens" tvg-name="Ancient Aliens" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2d94d4dddbe49edf3707.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Ancient Aliens
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951474.m3u8
+#EXTINF:-1 tvg-id="UnXplained Zone" tvg-name="UnXplained Zone" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/351a1da4d36d06121116.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",UnXplained Zone
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951552.m3u8
+#EXTINF:-1 tvg-id="MGM Presents: Horror" tvg-name="MGM Presents: Horror" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/05f27b5dae29ad3c8d7f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",MGM Presents: Horror
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951571.m3u8
+#EXTINF:-1 tvg-id="The Outer Limits" tvg-name="The Outer Limits" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/095f8d01198be8ca1159.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",The Outer Limits
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951579.m3u8
+#EXTINF:-1 tvg-id="Stargate" tvg-name="Stargate" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d89a9d789704608be9da.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Stargate
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951580.m3u8
+#EXTINF:-1 tvg-id="Alien Nation by DUST" tvg-name="Alien Nation by DUST" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0079e5b4933f02569180.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Alien Nation by DUST
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991292.m3u8
+#EXTINF:-1 tvg-id="The Asylum" tvg-name="The Asylum" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/da0562515dd8024d6162.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",The Asylum
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991331.m3u8
+#EXTINF:-1 tvg-id="The Walking Dead Universe" tvg-name="The Walking Dead Universe" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f029426fdb206df4999f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",The Walking Dead Universe
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991623.m3u8
+#EXTINF:-1 tvg-id="Paranormal Files" tvg-name="Paranormal Files" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6bad1dfb89af6e51f0c8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Horror & Sci-Fi",Paranormal Files
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991769.m3u8
+#EXTINF:-1 tvg-id="FILMEX" tvg-name="FILMEX" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e51a7040334a1dbcfc4f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",FILMEX
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951120.m3u8
+#EXTINF:-1 tvg-id="AMERICATEVÉ" tvg-name="AMERICATEVÉ" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f48f232c316c9dc93137.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",AMERICATEVÉ
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951140.m3u8
+#EXTINF:-1 tvg-id="Noticias Telemundo Ahora" tvg-name="Noticias Telemundo Ahora" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7eb719d3d6177b10c416.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Noticias Telemundo Ahora
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951321.m3u8
+#EXTINF:-1 tvg-id="Canela.TV Clasicos" tvg-name="Canela.TV Clasicos" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8d3cd93002c95d2ac708.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Canela.TV Clasicos
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951367.m3u8
+#EXTINF:-1 tvg-id="Spectrum Noticias" tvg-name="Spectrum Noticias" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/55d0d0db0f7d91a4db03.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Spectrum Noticias
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951414.m3u8
+#EXTINF:-1 tvg-id="LUCHA PLUS" tvg-name="LUCHA PLUS" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b8d502c2893a78836f8a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",LUCHA PLUS
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951449.m3u8
+#EXTINF:-1 tvg-id="Telemundo Deportes Ahora" tvg-name="Telemundo Deportes Ahora" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/65b07296a2f99d380643.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Telemundo Deportes Ahora
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951459.m3u8
+#EXTINF:-1 tvg-id="Dateline en Español" tvg-name="Dateline en Español" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4027b83cc67f6feb475e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Dateline en Español
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951547.m3u8
+#EXTINF:-1 tvg-id="Noticias Univision 24/7" tvg-name="Noticias Univision 24/7" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4e8efea9895817a56db6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Noticias Univision 24/7
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951562.m3u8
+#EXTINF:-1 tvg-id="Zona TUDN" tvg-name="Zona TUDN" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/429477b3767f4c266af7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Zona TUDN
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951563.m3u8
+#EXTINF:-1 tvg-id="Como Dice El Dicho" tvg-name="Como Dice El Dicho" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/21ae6af009f0f057dd43.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Como Dice El Dicho
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951564.m3u8
+#EXTINF:-1 tvg-id="Jajaja" tvg-name="Jajaja" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5ec9884e666c1080e230.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Jajaja
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951565.m3u8
+#EXTINF:-1 tvg-id="Una Familia de Diez" tvg-name="Una Familia de Diez" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a65714781762582a78e8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Una Familia de Diez
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951566.m3u8
+#EXTINF:-1 tvg-id="Rebelde" tvg-name="Rebelde" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1bed9d00cfd47591bc8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Rebelde
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951567.m3u8
+#EXTINF:-1 tvg-id="La Fea Más Bella" tvg-name="La Fea Más Bella" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f43919bd51f4f7762e0f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",La Fea Más Bella
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951568.m3u8
+#EXTINF:-1 tvg-id="FILMEX CLASICO" tvg-name="FILMEX CLASICO" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5b29dcbfc6cc928fc1ac.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",FILMEX CLASICO
+https://1905.wdnas.ccwu.cc/proxy/xumo-99981121.m3u8
+#EXTINF:-1 tvg-id="Cine Romántico" tvg-name="Cine Romántico" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a30d0a406c4c5b39b824.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Cine Romántico
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991142.m3u8
+#EXTINF:-1 tvg-id="EstrellaTV" tvg-name="EstrellaTV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/02764b0bda666a5845fd.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",EstrellaTV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991746.m3u8
+#EXTINF:-1 tvg-id="Telemundo Al Día" tvg-name="Telemundo Al Día" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e52225b15a13566e83c9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Telemundo Al Día
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991747.m3u8
+#EXTINF:-1 tvg-id="El Señor de los Cielos" tvg-name="El Señor de los Cielos" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/46bb58c4df2f34b5a83b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",El Señor de los Cielos
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991748.m3u8
+#EXTINF:-1 tvg-id="Caso Cerrado" tvg-name="Caso Cerrado" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6d1cfffe69f706d15661.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Caso Cerrado
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991749.m3u8
+#EXTINF:-1 tvg-id="Estrella News" tvg-name="Estrella News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/26c8880fd61cfe3626dd.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",Estrella News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991776.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS XTRA en Español" tvg-name="beIN SPORTS XTRA en Español" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f4bb839ce7b5509bc5af.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Latino",beIN SPORTS XTRA en Español
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991785.m3u8
+#EXTINF:-1 tvg-id="BUZZR" tvg-name="BUZZR" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e502a8cd8b3df8d27658.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",BUZZR
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951124.m3u8
+#EXTINF:-1 tvg-id="The Price is Right: The Barker Era" tvg-name="The Price is Right: The Barker Era" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/decb2415e7fed444e9b3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",The Price is Right: The Barker Era
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951125.m3u8
+#EXTINF:-1 tvg-id="Supermarket Sweep" tvg-name="Supermarket Sweep" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ccd50e66082451ff2c83.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",Supermarket Sweep
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951126.m3u8
+#EXTINF:-1 tvg-id="Fear Factor" tvg-name="Fear Factor" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9a4f46c26a856e99f020.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",Fear Factor
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951130.m3u8
+#EXTINF:-1 tvg-id="The Celebrity Name Game Channel" tvg-name="The Celebrity Name Game Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b9622ab95fb2ed817d57.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",The Celebrity Name Game Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951224.m3u8
+#EXTINF:-1 tvg-id="American Ninja Warrior" tvg-name="American Ninja Warrior" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8f1cfb54577fa25cd3b9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",American Ninja Warrior
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951318.m3u8
+#EXTINF:-1 tvg-id="Family Feud Classic" tvg-name="Family Feud Classic" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/06ef8cae4f3b9e4d2cf0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",Family Feud Classic
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951339.m3u8
+#EXTINF:-1 tvg-id="America's Got Talent" tvg-name="America's Got Talent" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/381a089e0c6d54341f4b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",America's Got Talent
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951457.m3u8
+#EXTINF:-1 tvg-id="World of Love Island" tvg-name="World of Love Island" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a5f70e44990e314bc79d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",World of Love Island
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951508.m3u8
+#EXTINF:-1 tvg-id="Deal Or No Deal" tvg-name="Deal Or No Deal" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/80f90676324af2f05dfd.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",Deal Or No Deal
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991113.m3u8
+#EXTINF:-1 tvg-id="Family Feud" tvg-name="Family Feud" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1e12a4d8f9a969fbf4aa.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",Family Feud
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991232.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Game Show TV" tvg-name="Xumo Free Game Show TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/17799d3e12b6feb30378.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",Xumo Free Game Show TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991639.m3u8
+#EXTINF:-1 tvg-id="25 Words or Less" tvg-name="25 Words or Less" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/69822cebc18c18b41c71.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Game Shows",25 Words or Less
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991659.m3u8
+#EXTINF:-1 tvg-id="UFC" tvg-name="UFC" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/68b0e01b07389df7b9cb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",UFC
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951134.m3u8
+#EXTINF:-1 tvg-id="PFL MMA" tvg-name="PFL MMA" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e24d57ed56ae39a12367.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",PFL MMA
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951203.m3u8
+#EXTINF:-1 tvg-id="HBO Boxing" tvg-name="HBO Boxing" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5090ce394a142a0bc97a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",HBO Boxing
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951469.m3u8
+#EXTINF:-1 tvg-id="ONE Championship" tvg-name="ONE Championship" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4a9dc4c582ef15e4e05e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",ONE Championship
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951530.m3u8
+#EXTINF:-1 tvg-id="GLORY Kickboxing" tvg-name="GLORY Kickboxing" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9120fc3cbed48d3517e9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",GLORY Kickboxing
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991278.m3u8
+#EXTINF:-1 tvg-id="TNA Wrestling Channel" tvg-name="TNA Wrestling Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bd4923b32a9fa171cda5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",TNA Wrestling Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991341.m3u8
+#EXTINF:-1 tvg-id="Swerve Combat" tvg-name="Swerve Combat" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0abaeceb9488135bd8ae.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Combat Sports",Swerve Combat
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991696.m3u8
+#EXTINF:-1 tvg-id="McLeod's Daughters" tvg-name="McLeod's Daughters" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b42d42e76ec1895bac05.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",McLeod's Daughters
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951138.m3u8
+#EXTINF:-1 tvg-id="Grit Xtra" tvg-name="Grit Xtra" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e78b161f41e0d11d9f5c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",Grit Xtra
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951152.m3u8
+#EXTINF:-1 tvg-id="Western Bound Wrangled by INSP" tvg-name="Western Bound Wrangled by INSP" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1c91db725045dbff9e3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",Western Bound Wrangled by INSP
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951160.m3u8
+#EXTINF:-1 tvg-id="The Rifleman" tvg-name="The Rifleman" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/055dc299d5577b3cfe92.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",The Rifleman
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951216.m3u8
+#EXTINF:-1 tvg-id="Little House on the Prairie" tvg-name="Little House on the Prairie" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/661b33f27860ad1a2b3e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",Little House on the Prairie
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951240.m3u8
+#EXTINF:-1 tvg-id="Universal Westerns" tvg-name="Universal Westerns" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/03f24a1ac727125b5ccd.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",Universal Westerns
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951255.m3u8
+#EXTINF:-1 tvg-id="The Lone Ranger" tvg-name="The Lone Ranger" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0e12c495b7c7d5125409.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",The Lone Ranger
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951258.m3u8
+#EXTINF:-1 tvg-id="Wild West TV" tvg-name="Wild West TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8aec7a3a38d749cde463.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",Wild West TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951356.m3u8
+#EXTINF:-1 tvg-id="The Virginian" tvg-name="The Virginian" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bc0047f199681b4e6005.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",The Virginian
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951525.m3u8
+#EXTINF:-1 tvg-id="MGM Presents: Westerns" tvg-name="MGM Presents: Westerns" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/92c4c1c269aaec1ac551.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",MGM Presents: Westerns
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951575.m3u8
+#EXTINF:-1 tvg-id="Circle Country" tvg-name="Circle Country" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/852ea2a348aa18b37f16.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Westerns & Country",Circle Country
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991131.m3u8
+#EXTINF:-1 tvg-id="Family Affair Channel" tvg-name="Family Affair Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b321cbd8d69c01618844.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",Family Affair Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951146.m3u8
+#EXTINF:-1 tvg-id="Murder, She Wrote" tvg-name="Murder, She Wrote" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d83637c19c929e4d61f4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",Murder, She Wrote
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951239.m3u8
+#EXTINF:-1 tvg-id="Leave It to Beaver" tvg-name="Leave It to Beaver" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/328eaf13dec594304167.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",Leave It to Beaver
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951257.m3u8
+#EXTINF:-1 tvg-id="Lassie" tvg-name="Lassie" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/39a00697821c5f8c1e36.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",Lassie
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951259.m3u8
+#EXTINF:-1 tvg-id="The Carol Burnett Show" tvg-name="The Carol Burnett Show" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/49f813226ddcb2597a83.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",The Carol Burnett Show
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951380.m3u8
+#EXTINF:-1 tvg-id="In the Heat of the Night" tvg-name="In the Heat of the Night" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/01fc77c7762049f783bb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",In the Heat of the Night
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951576.m3u8
+#EXTINF:-1 tvg-id="Green Acres" tvg-name="Green Acres" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7b15bc6f8e7f88328666.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",Green Acres
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951577.m3u8
+#EXTINF:-1 tvg-id="The Addams Family" tvg-name="The Addams Family" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4a328dd8919077c4aa44.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",The Addams Family
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951578.m3u8
+#EXTINF:-1 tvg-id="BBC Drama Classics" tvg-name="BBC Drama Classics" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a7006006e0f1804fe9da.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",BBC Drama Classics
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951606.m3u8
+#EXTINF:-1 tvg-id="RiffTrax" tvg-name="RiffTrax" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/41aee3d88c3a949e4fc1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",RiffTrax
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991106.m3u8
+#EXTINF:-1 tvg-id="Johnny Carson TV" tvg-name="Johnny Carson TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/09ce7c4ecd730c7c6fc6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Classic TV",Johnny Carson TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991157.m3u8
+#EXTINF:-1 tvg-id="At Home with Family Handyman" tvg-name="At Home with Family Handyman" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b71621bbc43e65e21fb2.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",At Home with Family Handyman
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951156.m3u8
+#EXTINF:-1 tvg-id="BBC Home & Garden" tvg-name="BBC Home & Garden" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7850ba1db438bdc24564.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",BBC Home & Garden
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951178.m3u8
+#EXTINF:-1 tvg-id="CraftsyTV" tvg-name="CraftsyTV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0217c05f880dd127c90b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",CraftsyTV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951210.m3u8
+#EXTINF:-1 tvg-id="Garden with Monty Don" tvg-name="Garden with Monty Don" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/52038f7f87251824dcec.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Garden with Monty Don
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951212.m3u8
+#EXTINF:-1 tvg-id="Property & Reno" tvg-name="Property & Reno" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f401f5c6a1eb9055829f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Property & Reno
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951221.m3u8
+#EXTINF:-1 tvg-id="Million Dollar Listing Vault" tvg-name="Million Dollar Listing Vault" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cc1de899c8b4ac69db39.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Million Dollar Listing Vault
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951237.m3u8
+#EXTINF:-1 tvg-id="Places & Spaces" tvg-name="Places & Spaces" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/71b669784010aab29a70.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Places & Spaces
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951350.m3u8
+#EXTINF:-1 tvg-id="Tastemade Home" tvg-name="Tastemade Home" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/16a22a7e0acf125f15ee.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Tastemade Home
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951436.m3u8
+#EXTINF:-1 tvg-id="Home. Made. Nation" tvg-name="Home. Made. Nation" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1d80216b401d0899022f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Home. Made. Nation
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951470.m3u8
+#EXTINF:-1 tvg-id="Tiny House Nation" tvg-name="Tiny House Nation" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/087f6d3e29f371ff50a5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Tiny House Nation
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951472.m3u8
+#EXTINF:-1 tvg-id="@Home DIY" tvg-name="@Home DIY" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/34ae6ef2296657d1b609.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",@Home DIY
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951482.m3u8
+#EXTINF:-1 tvg-id="Property Brothers" tvg-name="Property Brothers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5f0eaa5fbb5b93ab0e6d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Property Brothers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951537.m3u8
+#EXTINF:-1 tvg-id="This Old House" tvg-name="This Old House" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6548ea96a617cc8fd442.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",This Old House
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991293.m3u8
+#EXTINF:-1 tvg-id="The Design Network" tvg-name="The Design Network" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/73b849565f20bcc184b9.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",The Design Network
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991390.m3u8
+#EXTINF:-1 tvg-id="NBC LX Home" tvg-name="NBC LX Home" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/02acd88f6c10a0776e6e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",NBC LX Home
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991651.m3u8
+#EXTINF:-1 tvg-id="Homeful" tvg-name="Homeful" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ae6399af06ef9e23508c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Homeful
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991693.m3u8
+#EXTINF:-1 tvg-id="Today's Homeowner" tvg-name="Today's Homeowner" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/162ac92af613682e0150.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Home & Design",Today's Homeowner
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991759.m3u8
+#EXTINF:-1 tvg-id="ION Mystery" tvg-name="ION Mystery" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b2b991c7df0987016b8d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",ION Mystery
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951157.m3u8
+#EXTINF:-1 tvg-id="BritBox Mysteries" tvg-name="BritBox Mysteries" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/91fd7d8f076e6766ab7e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",BritBox Mysteries
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951213.m3u8
+#EXTINF:-1 tvg-id="Universal Crime" tvg-name="Universal Crime" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c9e032cb8bd79081e7bc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Universal Crime
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951245.m3u8
+#EXTINF:-1 tvg-id="TV One CRIME & JUSTICE FAST CHANNEL" tvg-name="TV One CRIME & JUSTICE FAST CHANNEL" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9093436b4a520fede667.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",TV One CRIME & JUSTICE FAST CHANNEL
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951299.m3u8
+#EXTINF:-1 tvg-id="The FBI" tvg-name="The FBI" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/697e8a5d46a9a7ff6007.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",The FBI
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951395.m3u8
+#EXTINF:-1 tvg-id="Lawless by Lionsgate" tvg-name="Lawless by Lionsgate" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/15c2c2cc0d378672148b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Lawless by Lionsgate
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951410.m3u8
+#EXTINF:-1 tvg-id="American Crimes" tvg-name="American Crimes" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/25ea48e81d59f39df7f5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",American Crimes
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951461.m3u8
+#EXTINF:-1 tvg-id="Oxygen True Crime Archives" tvg-name="Oxygen True Crime Archives" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/eff16c0db890f33f9be0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Oxygen True Crime Archives
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951466.m3u8
+#EXTINF:-1 tvg-id="Law & Order" tvg-name="Law & Order" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c41623e1dfb5f181b722.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Law & Order
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951468.m3u8
+#EXTINF:-1 tvg-id="A&E Crime 360" tvg-name="A&E Crime 360" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/03b309f132d7f953fb04.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",A&E Crime 360
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951471.m3u8
+#EXTINF:-1 tvg-id="Live PD Presents" tvg-name="Live PD Presents" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e477329e5d04c1399e7c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Live PD Presents
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951489.m3u8
+#EXTINF:-1 tvg-id="The First 48 by A&E" tvg-name="The First 48 by A&E" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8e41f97eccbd8cd4b0ff.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",The First 48 by A&E
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951490.m3u8
+#EXTINF:-1 tvg-id="20/20" tvg-name="20/20" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/44436fdd5f82d301ef9b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",20/20
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951518.m3u8
+#EXTINF:-1 tvg-id="World's Wildest Police Videos" tvg-name="World's Wildest Police Videos" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d5be20868815327a9da6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",World's Wildest Police Videos
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951544.m3u8
+#EXTINF:-1 tvg-id="A&E Live PD: Greatest Shifts" tvg-name="A&E Live PD: Greatest Shifts" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d3e3e3cc5cf8e8cfa41a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",A&E Live PD: Greatest Shifts
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951550.m3u8
+#EXTINF:-1 tvg-id="A&E Alaska State Troopers" tvg-name="A&E Alaska State Troopers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7b381ce567a2e5dbaa27.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",A&E Alaska State Troopers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951555.m3u8
+#EXTINF:-1 tvg-id="Court TV" tvg-name="Court TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5ad3968c95f2a05f6208.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Court TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951559.m3u8
+#EXTINF:-1 tvg-id="Law&Crime" tvg-name="Law&Crime" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1f6892d7b69f8104540.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Law&Crime
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991320.m3u8
+#EXTINF:-1 tvg-id="Forensic Files" tvg-name="Forensic Files" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a8294827fe209d409ea0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Forensic Files
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991367.m3u8
+#EXTINF:-1 tvg-id="REELZ Famous & Infamous" tvg-name="REELZ Famous & Infamous" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e13376ec4843fa4c989e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",REELZ Famous & Infamous
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991368.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Crime TV" tvg-name="Xumo Free Crime TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4302d9d8c0b3c5c389f4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Xumo Free Crime TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991384.m3u8
+#EXTINF:-1 tvg-id="Dateline 24/7" tvg-name="Dateline 24/7" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a52eca4737e011701d22.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Dateline 24/7
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991626.m3u8
+#EXTINF:-1 tvg-id="Unsolved Mysteries" tvg-name="Unsolved Mysteries" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f1c477fd2d03d05cec44.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Unsolved Mysteries
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991680.m3u8
+#EXTINF:-1 tvg-id="Midsomer Murders" tvg-name="Midsomer Murders" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1896c91a766744abf3a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Crime TV",Midsomer Murders
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991698.m3u8
+#EXTINF:-1 tvg-id="Strongman Champions League" tvg-name="Strongman Champions League" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/95e404927705731a1bf4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Strongman Champions League
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951180.m3u8
+#EXTINF:-1 tvg-id="NBC Sports NOW" tvg-name="NBC Sports NOW" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7e4320ba75fa133fc270.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",NBC Sports NOW
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951253.m3u8
+#EXTINF:-1 tvg-id="Big 12 Studios" tvg-name="Big 12 Studios" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dbe4254fb2bd1e11b920.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Big 12 Studios
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951359.m3u8
+#EXTINF:-1 tvg-id="Unbeaten Sports Channel" tvg-name="Unbeaten Sports Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/158a888821c638bb2232.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Unbeaten Sports Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951369.m3u8
+#EXTINF:-1 tvg-id="Ryz Sports Network" tvg-name="Ryz Sports Network" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/83e7f3fdb3f26a139063.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Ryz Sports Network
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951373.m3u8
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-name="Real Madrid TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8dc59f5ab6835074680a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Real Madrid TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951381.m3u8
+#EXTINF:-1 tvg-id="The NBA Channel" tvg-name="The NBA Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ac425f1d6db5671459ad.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",The NBA Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951383.m3u8
+#EXTINF:-1 tvg-id="PBR RidePass" tvg-name="PBR RidePass" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d359c450ce0f44fa34d0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",PBR RidePass
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951388.m3u8
+#EXTINF:-1 tvg-id="TennisChannel 2" tvg-name="TennisChannel 2" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f4d4ea175462a98792a4.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",TennisChannel 2
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951389.m3u8
+#EXTINF:-1 tvg-id="PickleballTV" tvg-name="PickleballTV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/71743d48899d728cd5ed.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",PickleballTV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951390.m3u8
+#EXTINF:-1 tvg-id="Willow Sports" tvg-name="Willow Sports" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ce1c98ca3c2e6155552b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Willow Sports
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951406.m3u8
+#EXTINF:-1 tvg-id="GOLFPASS" tvg-name="GOLFPASS" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c034750648fb6b69d61a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",GOLFPASS
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951462.m3u8
+#EXTINF:-1 tvg-id="Bowling TV" tvg-name="Bowling TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d6942790553403e2599d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Bowling TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951510.m3u8
+#EXTINF:-1 tvg-id="Triton Poker" tvg-name="Triton Poker" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0f9504af58d2a3e32ad8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Triton Poker
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951531.m3u8
+#EXTINF:-1 tvg-id="Scripps Sports Network" tvg-name="Scripps Sports Network" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a10c53d9c9fbedfa4c21.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Scripps Sports Network
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951538.m3u8
+#EXTINF:-1 tvg-id="Fubo Sports Network" tvg-name="Fubo Sports Network" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/448ca7c052e7d9361ac8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Fubo Sports Network
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951548.m3u8
+#EXTINF:-1 tvg-id="Cowboy+ Sports" tvg-name="Cowboy+ Sports" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cea9e60dd6d57017c1ab.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Cowboy+ Sports
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951557.m3u8
+#EXTINF:-1 tvg-id="NESN NATION" tvg-name="NESN NATION" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6bc867b57488caf36e0f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",NESN NATION
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951569.m3u8
+#EXTINF:-1 tvg-id="SportsGrid" tvg-name="SportsGrid" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/088da049fde7d1449de5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",SportsGrid
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951586.m3u8
+#EXTINF:-1 tvg-id="SWAC TV" tvg-name="SWAC TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ccf62ece7d30efa09e90.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",SWAC TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951594.m3u8
+#EXTINF:-1 tvg-id="SI TV" tvg-name="SI TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/70801ddf70727cc8b8b1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",SI TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951601.m3u8
+#EXTINF:-1 tvg-id="FOX Sports" tvg-name="FOX Sports" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3fa04722f8ed3abdf87e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",FOX Sports
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991196.m3u8
+#EXTINF:-1 tvg-id="PGA TOUR" tvg-name="PGA TOUR" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a73a5fc7262dc368e116.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",PGA TOUR
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991281.m3u8
+#EXTINF:-1 tvg-id="ACC Digital Network" tvg-name="ACC Digital Network" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/84d9b16942a6cc2b59c8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",ACC Digital Network
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991315.m3u8
+#EXTINF:-1 tvg-id="World Poker Tour" tvg-name="World Poker Tour" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/315a83a56a20479e7a7a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",World Poker Tour
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991317.m3u8
+#EXTINF:-1 tvg-id="Waypoint TV" tvg-name="Waypoint TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/706745bbd1a684b1ceff.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Waypoint TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991358.m3u8
+#EXTINF:-1 tvg-id="Field & Stream TV" tvg-name="Field & Stream TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bd9c85e6ff0a530780d6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Field & Stream TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991374.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS XTRA" tvg-name="beIN SPORTS XTRA" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1feee503d97eb819e5c8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",beIN SPORTS XTRA
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991387.m3u8
+#EXTINF:-1 tvg-id="Billiard TV" tvg-name="Billiard TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1420c09be6d7754530c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",Billiard TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991627.m3u8
+#EXTINF:-1 tvg-id="PokerGO" tvg-name="PokerGO" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4eba2309523273fab622.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",PokerGO
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991633.m3u8
+#EXTINF:-1 tvg-id="CBS Sports HQ" tvg-name="CBS Sports HQ" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d6dcb7509a0e0f2d0c9a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",CBS Sports HQ
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991645.m3u8
+#EXTINF:-1 tvg-id="PursuitUp" tvg-name="PursuitUp" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8db3347eeb7ed248ed61.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",PursuitUp
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991648.m3u8
+#EXTINF:-1 tvg-id="NFL Channel" tvg-name="NFL Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/45073a9379264ffcb4a2.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Sports",NFL Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991738.m3u8
+#EXTINF:-1 tvg-id="PBS Nature" tvg-name="PBS Nature" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d553109fe1b656cbe46c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",PBS Nature
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951195.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Nature & Wildlife TV" tvg-name="Xumo Free Nature & Wildlife TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8db54ff9d05d3fdb172e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Xumo Free Nature & Wildlife TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951218.m3u8
+#EXTINF:-1 tvg-id="BBC Earth" tvg-name="BBC Earth" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d5d3b1a66731d8b6f64f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",BBC Earth
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951231.m3u8
+#EXTINF:-1 tvg-id="Dog Whisperer" tvg-name="Dog Whisperer" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1691796123b61331ce2f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Dog Whisperer
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951294.m3u8
+#EXTINF:-1 tvg-id="Love The Planet" tvg-name="Love The Planet" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e73a2432d0f8314415a0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Love The Planet
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951328.m3u8
+#EXTINF:-1 tvg-id="The Yorkshire Vet & Friends" tvg-name="The Yorkshire Vet & Friends" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1abb1dce883ea4ecda87.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",The Yorkshire Vet & Friends
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951347.m3u8
+#EXTINF:-1 tvg-id="EarthXtra" tvg-name="EarthXtra" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7fae97337de4a6593c3f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",EarthXtra
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951378.m3u8
+#EXTINF:-1 tvg-id="Bark TV" tvg-name="Bark TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e65c3370aaae917bbba1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Bark TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951409.m3u8
+#EXTINF:-1 tvg-id="Lucky Dog" tvg-name="Lucky Dog" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/96dbb3cb647a8c1f0fc5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Lucky Dog
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951444.m3u8
+#EXTINF:-1 tvg-id="The Jack Hanna Channel" tvg-name="The Jack Hanna Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f70508e435eefe27c8f6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",The Jack Hanna Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951491.m3u8
+#EXTINF:-1 tvg-id="Space Live Powered by Sen" tvg-name="Space Live Powered by Sen" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/81cb4d992698ef465f9f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Space Live Powered by Sen
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951545.m3u8
+#EXTINF:-1 tvg-id="The Pet Collective" tvg-name="The Pet Collective" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1df6055ab3fdb0b8a034.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",The Pet Collective
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991174.m3u8
+#EXTINF:-1 tvg-id="NatureVision" tvg-name="NatureVision" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c34025adcf3961148d96.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",NatureVision
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991197.m3u8
+#EXTINF:-1 tvg-id="Stingray Naturescape" tvg-name="Stingray Naturescape" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/797e3c8d02a414998378.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Stingray Naturescape
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991252.m3u8
+#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7997c5176fe741daca11.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",Love Nature
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991398.m3u8
+#EXTINF:-1 tvg-id="WildEarth" tvg-name="WildEarth" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dfa5f9e557a24a2e706e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Animals & Nature",WildEarth
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991628.m3u8
+#EXTINF:-1 tvg-id="Reuters 60" tvg-name="Reuters 60" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1add2fab2f3f6cdd704a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Reuters 60
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951197.m3u8
+#EXTINF:-1 tvg-id="Sky News" tvg-name="Sky News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/71e14d92f9d6d10ae010.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Sky News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951223.m3u8
+#EXTINF:-1 tvg-id="Salem News Channel" tvg-name="Salem News Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d738b2062d60a2c548ab.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Salem News Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951283.m3u8
+#EXTINF:-1 tvg-id="BBC News" tvg-name="BBC News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/56ae1d2f19bf1f07e95e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",BBC News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951298.m3u8
+#EXTINF:-1 tvg-id="Spectrum News+" tvg-name="Spectrum News+" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2cdcbc24c84f7ce764b1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Spectrum News+
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951337.m3u8
+#EXTINF:-1 tvg-id="CNN Headlines" tvg-name="CNN Headlines" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/73996d0e1d934c0c7cc3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",CNN Headlines
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951386.m3u8
+#EXTINF:-1 tvg-id="OAN Plus" tvg-name="OAN Plus" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/be7916d38b2bffd41ed6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",OAN Plus
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951404.m3u8
+#EXTINF:-1 tvg-id="ABC News Live" tvg-name="ABC News Live" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3c250514b1f947c41818.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",ABC News Live
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951517.m3u8
+#EXTINF:-1 tvg-id="Bloomberg TV+" tvg-name="Bloomberg TV+" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1a1068d17c050e7bee92.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Bloomberg TV+
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951533.m3u8
+#EXTINF:-1 tvg-id="Business Insider" tvg-name="Business Insider" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3ec0759273bcd8992175.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Business Insider
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951570.m3u8
+#EXTINF:-1 tvg-id="TYT" tvg-name="TYT" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/663c465a081c854a1e5a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",TYT
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991147.m3u8
+#EXTINF:-1 tvg-id="Scripps News" tvg-name="Scripps News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/75103971d9ab3fd77141.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Scripps News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991148.m3u8
+#EXTINF:-1 tvg-id="CBS News 24/7" tvg-name="CBS News 24/7" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/be155fc6d8a229320dfe.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",CBS News 24/7
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991158.m3u8
+#EXTINF:-1 tvg-id="Newsmax2" tvg-name="Newsmax2" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4a804b9a8c7f898bb6d8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Newsmax2
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991194.m3u8
+#EXTINF:-1 tvg-id="Cheddar News" tvg-name="Cheddar News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f212397d41a35b80c670.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Cheddar News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991220.m3u8
+#EXTINF:-1 tvg-id="TODAY All Day" tvg-name="TODAY All Day" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b0f35a4324ffea689fdc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",TODAY All Day
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991245.m3u8
+#EXTINF:-1 tvg-id="NBC News NOW" tvg-name="NBC News NOW" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/584fc6ec76872bea0622.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",NBC News NOW
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991247.m3u8
+#EXTINF:-1 tvg-id="CBC News" tvg-name="CBC News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/566ec1e5c7058fda2a8a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",CBC News
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991276.m3u8
+#EXTINF:-1 tvg-id="Local Now" tvg-name="Local Now" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3d6ecf84edac2b6122c3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Local Now
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991282.m3u8
+#EXTINF:-1 tvg-id="LiveNOW from FOX" tvg-name="LiveNOW from FOX" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/55618f23efec9f018fcc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",LiveNOW from FOX
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991635.m3u8
+#EXTINF:-1 tvg-id="AccuWeather NOW" tvg-name="AccuWeather NOW" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b744eabcfbb2bab09795.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",AccuWeather NOW
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991649.m3u8
+#EXTINF:-1 tvg-id="Fox Weather" tvg-name="Fox Weather" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7a1524e3186f7321d0ed.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · News",Fox Weather
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991694.m3u8
+#EXTINF:-1 tvg-id="Fifth Gear" tvg-name="Fifth Gear" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/59524e6a500ea16ff3cd.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",Fifth Gear
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951207.m3u8
+#EXTINF:-1 tvg-id="Top Gear" tvg-name="Top Gear" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d6f9144a97ae8c135ef0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",Top Gear
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951249.m3u8
+#EXTINF:-1 tvg-id="RACER Select" tvg-name="RACER Select" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6c7f15999b1a4d168da7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",RACER Select
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951269.m3u8
+#EXTINF:-1 tvg-id="NASCAR Channel" tvg-name="NASCAR Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/17b93b8e46e990754677.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",NASCAR Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951413.m3u8
+#EXTINF:-1 tvg-id="Discovery Turbo TV" tvg-name="Discovery Turbo TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7b34bbc8d30ade07197d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",Discovery Turbo TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951438.m3u8
+#EXTINF:-1 tvg-id="Classic Car Auctions by History" tvg-name="Classic Car Auctions by History" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6df0d5f5bb9eb304c83d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",Classic Car Auctions by History
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951486.m3u8
+#EXTINF:-1 tvg-id="Torque by History" tvg-name="Torque by History" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c1259d72b2385defa625.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",Torque by History
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951551.m3u8
+#EXTINF:-1 tvg-id="Monster Jam" tvg-name="Monster Jam" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9aeb3d76ea25cfe4820c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",Monster Jam
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951597.m3u8
+#EXTINF:-1 tvg-id="PowerNation" tvg-name="PowerNation" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/91485dec8572c08067d3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Automotive",PowerNation
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991291.m3u8
+#EXTINF:-1 tvg-id="Baby Shark TV" tvg-name="Baby Shark TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f36c3f40c37466e65226.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Baby Shark TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951209.m3u8
+#EXTINF:-1 tvg-id="Ninja Kidz TV" tvg-name="Ninja Kidz TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/16dfd2b382c5005d51f3.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Ninja Kidz TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951229.m3u8
+#EXTINF:-1 tvg-id="Sensical Jr." tvg-name="Sensical Jr." tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/648286360a139c07a81b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Sensical Jr.
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951280.m3u8
+#EXTINF:-1 tvg-id="Power Rangers" tvg-name="Power Rangers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ee62037f5c85b2e4f4a1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Power Rangers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951441.m3u8
+#EXTINF:-1 tvg-id="My Little Pony" tvg-name="My Little Pony" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/309618c9045f8fba0483.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",My Little Pony
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951442.m3u8
+#EXTINF:-1 tvg-id="Transformers" tvg-name="Transformers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/121fab02533265a9d2d6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Transformers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951443.m3u8
+#EXTINF:-1 tvg-id="Sesame Street" tvg-name="Sesame Street" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c877f4800f05453b0a3c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Sesame Street
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951595.m3u8
+#EXTINF:-1 tvg-id="Xumo Free Kids TV" tvg-name="Xumo Free Kids TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bc67d55182289d0a7938.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Xumo Free Kids TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991107.m3u8
+#EXTINF:-1 tvg-id="All Babies Channel" tvg-name="All Babies Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7d55446c9cc9d68178ab.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",All Babies Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991253.m3u8
+#EXTINF:-1 tvg-id="Toon Goggles" tvg-name="Toon Goggles" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ef55c9041fb76f03db5f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Toon Goggles
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991268.m3u8
+#EXTINF:-1 tvg-id="Rainbow Rangers" tvg-name="Rainbow Rangers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4ed2446cecd0eb345fba.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Rainbow Rangers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991283.m3u8
+#EXTINF:-1 tvg-id="Teletubbies" tvg-name="Teletubbies" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8e5f808daaba2dbd29df.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Kids",Teletubbies
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991761.m3u8
+#EXTINF:-1 tvg-id="Bravo Vault" tvg-name="Bravo Vault" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e502ef96aee4d8b0b445.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Bravo Vault
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951242.m3u8
+#EXTINF:-1 tvg-id="Real Housewives Vault" tvg-name="Real Housewives Vault" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0ae175429e09599bc346.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Real Housewives Vault
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951243.m3u8
+#EXTINF:-1 tvg-id="Cheaters" tvg-name="Cheaters" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/33e432740e81f46f7516.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Cheaters
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951252.m3u8
+#EXTINF:-1 tvg-id="Mayday: Air Disaster" tvg-name="Mayday: Air Disaster" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b15c3fc8b18c4e6480b7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Mayday: Air Disaster
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951262.m3u8
+#EXTINF:-1 tvg-id="Rig TV" tvg-name="Rig TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7ee8e409b5bde153b7a6.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Rig TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951338.m3u8
+#EXTINF:-1 tvg-id="Untold Stories of the ER" tvg-name="Untold Stories of the ER" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/05c8dd6150f5d79bceda.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Untold Stories of the ER
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951341.m3u8
+#EXTINF:-1 tvg-id="All Reality We TV" tvg-name="All Reality We TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/047df9a93c050223cf18.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",All Reality We TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951376.m3u8
+#EXTINF:-1 tvg-id="Bachelor Nation" tvg-name="Bachelor Nation" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c7ca7b9205fdfa1fd5dc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Bachelor Nation
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951384.m3u8
+#EXTINF:-1 tvg-id="Say Yes to the Dress" tvg-name="Say Yes to the Dress" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11fcc435d788a51032b8.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Say Yes to the Dress
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951394.m3u8
+#EXTINF:-1 tvg-id="MythBusters" tvg-name="MythBusters" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6db1fb6d54e314c9e056.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",MythBusters
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951396.m3u8
+#EXTINF:-1 tvg-id="The Osbournes" tvg-name="The Osbournes" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c95e212038b2decc44b2.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",The Osbournes
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951408.m3u8
+#EXTINF:-1 tvg-id="Extreme Jobs" tvg-name="Extreme Jobs" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5ca878cffa89ac4149d1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Extreme Jobs
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951432.m3u8
+#EXTINF:-1 tvg-id="E! Keeping Up" tvg-name="E! Keeping Up" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c6158ac24decc11a43b1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",E! Keeping Up
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951465.m3u8
+#EXTINF:-1 tvg-id="Bad Girls Club" tvg-name="Bad Girls Club" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/850137a3b942310f66e0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Bad Girls Club
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951467.m3u8
+#EXTINF:-1 tvg-id="Storage Wars by A&E" tvg-name="Storage Wars by A&E" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/537906a0109dc3718507.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Storage Wars by A&E
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951475.m3u8
+#EXTINF:-1 tvg-id="ALLBLK Gems" tvg-name="ALLBLK Gems" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/98a1fb1d2085e89b4ac0.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",ALLBLK Gems
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951477.m3u8
+#EXTINF:-1 tvg-id="Love After Lockup We TV" tvg-name="Love After Lockup We TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/69beffa70cfb854c4d9b.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Love After Lockup We TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951479.m3u8
+#EXTINF:-1 tvg-id="Growing Up Hip-Hop" tvg-name="Growing Up Hip-Hop" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e6884b7702a0765e5333.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Growing Up Hip-Hop
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951480.m3u8
+#EXTINF:-1 tvg-id="Ice Road Truckers by History" tvg-name="Ice Road Truckers by History" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f179fdc14ddd6132a859.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Ice Road Truckers by History
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951484.m3u8
+#EXTINF:-1 tvg-id="Dog the Bounty Hunter" tvg-name="Dog the Bounty Hunter" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/44b64dfecc8dc842748e.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Dog the Bounty Hunter
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951485.m3u8
+#EXTINF:-1 tvg-id="Matched Married Meet by Lifetime" tvg-name="Matched Married Meet by Lifetime" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ece7a56c4da7fc15d771.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Matched Married Meet by Lifetime
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951487.m3u8
+#EXTINF:-1 tvg-id="Dance Moms by Lifetime" tvg-name="Dance Moms by Lifetime" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d268d227fa8886410927.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Dance Moms by Lifetime
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951488.m3u8
+#EXTINF:-1 tvg-id="Highway Thru Hell" tvg-name="Highway Thru Hell" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f886ec36c75a6faa18aa.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Highway Thru Hell
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951509.m3u8
+#EXTINF:-1 tvg-id="Deal Zone by History" tvg-name="Deal Zone by History" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/de7362fd5263e4e2d122.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Deal Zone by History
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951553.m3u8
+#EXTINF:-1 tvg-id="Xtreme Outdoor by History" tvg-name="Xtreme Outdoor by History" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6367263b74433a680b82.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Xtreme Outdoor by History
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951554.m3u8
+#EXTINF:-1 tvg-id="Complex TV" tvg-name="Complex TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2a0e664685d94e5a70aa.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Complex TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991303.m3u8
+#EXTINF:-1 tvg-id="All Weddings We TV" tvg-name="All Weddings We TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d18529171e52e86f5ffa.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",All Weddings We TV
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991625.m3u8
+#EXTINF:-1 tvg-id="Hell's Kitchen" tvg-name="Hell's Kitchen" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1dd71464a51df8ebbd7d.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Reality TV",Hell's Kitchen
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991681.m3u8
+#EXTINF:-1 tvg-id="Cosmic Frontiers" tvg-name="Cosmic Frontiers" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9b9ba5f0ecaefba57fd1.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",Cosmic Frontiers
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951345.m3u8
+#EXTINF:-1 tvg-id="Curiosity Now" tvg-name="Curiosity Now" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a26651094622e172d539.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",Curiosity Now
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951358.m3u8
+#EXTINF:-1 tvg-id="CNN Originals" tvg-name="CNN Originals" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/17b58df1e6237b2cdc38.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",CNN Originals
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951387.m3u8
+#EXTINF:-1 tvg-id="How-To" tvg-name="How-To" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/221cd6abcdbf6d7fbf44.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",How-To
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951392.m3u8
+#EXTINF:-1 tvg-id="Modern Marvels by History" tvg-name="Modern Marvels by History" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/32fea713a6c59d0b3beb.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",Modern Marvels by History
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951473.m3u8
+#EXTINF:-1 tvg-id="History & Warfare" tvg-name="History & Warfare" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/45244402f3726c37e1d5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",History & Warfare
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951560.m3u8
+#EXTINF:-1 tvg-id="PBS Genealogy" tvg-name="PBS Genealogy" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e267bc2bc71ad39d4f32.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",PBS Genealogy
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951589.m3u8
+#EXTINF:-1 tvg-id="Secrets of War" tvg-name="Secrets of War" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3969910a0220c2fa8d61.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",Secrets of War
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951591.m3u8
+#EXTINF:-1 tvg-id="Combat War Channel" tvg-name="Combat War Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/51901a4928fc71a8ef01.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",Combat War Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991379.m3u8
+#EXTINF:-1 tvg-id="True History Channel" tvg-name="True History Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1bebd22723d0cc23ca72.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · History & Learning",True History Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991650.m3u8
+#EXTINF:-1 tvg-id="Dr. Phil" tvg-name="Dr. Phil" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/80c27ebaf17fdd93e3fd.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",Dr. Phil
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951370.m3u8
+#EXTINF:-1 tvg-id="Wendy Williams" tvg-name="Wendy Williams" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/12499267e3f6a71d9204.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",Wendy Williams
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951433.m3u8
+#EXTINF:-1 tvg-id="The Bold and the Beautiful" tvg-name="The Bold and the Beautiful" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/20ee3aa9cb6caa0ba3a5.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",The Bold and the Beautiful
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951476.m3u8
+#EXTINF:-1 tvg-id="Lauren Lake’s Paternity Court" tvg-name="Lauren Lake’s Paternity Court" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e4a8af617b81e1163a67.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",Lauren Lake’s Paternity Court
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951581.m3u8
+#EXTINF:-1 tvg-id="Divorce Court" tvg-name="Divorce Court" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/75ceb1bfb0c3de14736a.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",Divorce Court
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991346.m3u8
+#EXTINF:-1 tvg-id="Nosey" tvg-name="Nosey" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ce131d63a5f51e161d90.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",Nosey
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991366.m3u8
+#EXTINF:-1 tvg-id="Confess by Nosey" tvg-name="Confess by Nosey" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/866e1c15d64d6776f83f.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Daytime TV",Confess by Nosey
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991388.m3u8
+#EXTINF:-1 tvg-id="Urban TV + Movies by TV One" tvg-name="Urban TV + Movies by TV One" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f04777ce81fcf4591c31.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Pop Culture",Urban TV + Movies by TV One
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951379.m3u8
+#EXTINF:-1 tvg-id="The Graham Norton Show" tvg-name="The Graham Norton Show" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2d5c2af504f0df271914.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Pop Culture",The Graham Norton Show
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951450.m3u8
+#EXTINF:-1 tvg-id="Vice Entertainment" tvg-name="Vice Entertainment" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8d734d755ab65d2976c7.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Pop Culture",Vice Entertainment
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951453.m3u8
+#EXTINF:-1 tvg-id="Revry" tvg-name="Revry" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c2f9a93548d079fe3089.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Pop Culture",Revry
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991296.m3u8
+#EXTINF:-1 tvg-id="ET" tvg-name="ET" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3a103623530279a250dc.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Pop Culture",ET
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991670.m3u8
+#EXTINF:-1 tvg-id="SparkTV: Light & Love" tvg-name="SparkTV: Light & Love" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9b736fd2414814fcc89c.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Family Movies",SparkTV: Light & Love
+https://1905.wdnas.ccwu.cc/proxy/xumo-99951528.m3u8
+#EXTINF:-1 tvg-id="Dove Channel" tvg-name="Dove Channel" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/247e8f6b42565c96f061.png?v=1797643802778&from=source" catchup="none" group-title="Xumo · Family Movies",Dove Channel
+https://1905.wdnas.ccwu.cc/proxy/xumo-99991333.m3u8
 #EXTINF:-1 tvg-id="CH8" tvg-name="CH8" tvg-logo="https://epg.112114.xyz/logo/CH8.png" catchup="none" group-title="新加坡",CH8
 https://cdn.qd.je/163189/ch8
 #EXTINF:-1 tvg-id="CHU" tvg-name="CHU" tvg-logo="https://epg.112114.xyz/logo/CHU.png" catchup="none" group-title="新加坡",CHU
@@ -10382,6 +11299,8 @@ https://cdn3.indevs.in/stream/live/hxt/
 https://petclub-samsungaus.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Reality" tvg-name="Reality" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cf36fc7d3043f082187d.jpg?v=1797437411283&from=source" catchup="none" group-title="娱乐综艺",Reality
 https://reality-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/228208ef-d17f-4825-a278-eccf505de378/4.m3u8
+#EXTINF:-1 tvg-id="激活新就业群体 街巷有“骑”迹共治有新意" tvg-name="激活新就业群体 街巷有“骑”迹共治有新意" tvg-logo="" catchup="none" group-title="北京景观",激活新就业群体 街巷有“骑”迹共治有新意
+https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-53p7605rlj698joltpgcnf423pu.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜秦皇岛阿那亚 静听潮起潮落
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-536g49bha3q96ar1nt070le15sd.m3u8
 #EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
@@ -10394,14 +11313,12 @@ https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-5087c9a9o3083op1213nt59thfm.m3u8
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-56810pss3q09fiaquj8l5qsb760.m3u8
 #EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜我把故宫带回家2026
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-55dfaoelha693jo8puppdm6s812.m3u8
-#EXTINF:-1 tvg-id="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-name="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜跟着课本去旅行《迷人的张家界》
-https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-56pj9p5c2gc8us80gf4itugprga.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="吉林风景",看敦化
 https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-22e49b8a07.m3u8
-#EXTINF:-1 tvg-id="长春市·生态广场立交桥" tvg-name="长春市·生态广场立交桥" tvg-logo="" catchup="none" group-title="吉林风景",长春市·生态广场立交桥
-https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-7baa8c144f.m3u8
-#EXTINF:-1 tvg-id="长春市·文化广场" tvg-name="长春市·文化广场" tvg-logo="" catchup="none" group-title="吉林风景",长春市·文化广场
-https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-b194bc6da9.m3u8
+#EXTINF:-1 tvg-id="长春市·仙台立交桥" tvg-name="长春市·仙台立交桥" tvg-logo="" catchup="none" group-title="吉林风景",长春市·仙台立交桥
+https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-c8f7055632.m3u8
+#EXTINF:-1 tvg-id="吉林市·临江门大桥" tvg-name="吉林市·临江门大桥" tvg-logo="" catchup="none" group-title="吉林风景",吉林市·临江门大桥
+https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-ed867e7d61.m3u8
 #EXTINF:-1 tvg-id="吉林市·松花江江湾" tvg-name="吉林市·松花江江湾" tvg-logo="" catchup="none" group-title="吉林风景",吉林市·松花江江湾
 https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-fd8537d494.m3u8
 #EXTINF:-1 tvg-id="临江市·江心岛" tvg-name="临江市·江心岛" tvg-logo="" catchup="none" group-title="吉林风景",临江市·江心岛
@@ -10468,6 +11385,18 @@ http://php.jdshipin.com:8880/TVOD/iptv.php?id=j1
 http://php.jdshipin.com/TVOD/iptv.php?id=huali2
 #EXTINF:-1 tvg-id="澳门莲花卫视" tvg-name="澳门莲花卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1242e84a70c624c85f42.png?v=1797267879561&from=source" catchup="none" group-title="澳门",澳门莲花卫视
 https://1905.wdnas.ccwu.cc/relay/lotustv-live.m3u8
+#EXTINF:-1 tvg-id="澳视澳门" tvg-name="澳视澳门" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%BE%B3%E8%A7%86%E6%BE%B3%E9%97%A8.png?v=8d188a598e" catchup="none" group-title="澳门",澳视澳门
+https://1905.wdnas.ccwu.cc/tdm-ctvp
+#EXTINF:-1 tvg-id="澳视葡文" tvg-name="澳视葡文" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%BE%B3%E8%A7%86%E8%91%A1%E6%96%87.png?v=5fc0192428" catchup="none" group-title="澳门",澳视葡文
+https://1905.wdnas.ccwu.cc/tdm-ptvp
+#EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%BE%B3%E9%97%A8%E4%BD%93%E8%82%B2.png?v=230b85c060" catchup="none" group-title="澳门",澳门体育
+https://1905.wdnas.ccwu.cc/tdm-sports
+#EXTINF:-1 tvg-id="澳门资讯" tvg-name="澳门资讯" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%BE%B3%E9%97%A8%E8%B5%84%E8%AE%AF.png?v=36fee14e6b" catchup="none" group-title="澳门",澳门资讯
+https://1905.wdnas.ccwu.cc/tdm-info
+#EXTINF:-1 tvg-id="澳门综艺" tvg-name="澳门综艺" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%BE%B3%E9%97%A8%E7%BB%BC%E8%89%BA.png?v=ac9cd900b4" catchup="none" group-title="澳门",澳门综艺
+https://1905.wdnas.ccwu.cc/tdm-variety
+#EXTINF:-1 tvg-id="澳门-Macau" tvg-name="澳门-Macau" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%BE%B3%E9%97%A8-Macau.png?v=a1d2270154" catchup="none" group-title="澳门",澳门-Macau
+https://1905.wdnas.ccwu.cc/tdm-satellite
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4076c690ba5b399dbb1d.png?v=1797325478609&from=source" catchup="none" group-title="安徽",安徽卫视
 https://1905.wdnas.ccwu.cc/proxy/anhui-ahwssx.m3u8
 #EXTINF:-1 tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/de6f77136172f07be05f.png?v=1797325478609&from=source" catchup="none" group-title="安徽",安徽经济生活
@@ -10481,6 +11410,8 @@ https://1905.wdnas.ccwu.cc/proxy/anhui-ggtv.m3u8
 https://1905.wdnas.ccwu.cc/proxy/anhui-zytytv.m3u8
 #EXTINF:-1 tvg-id="安徽国际" tvg-name="安徽国际" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6eb07c8eccf5be0488a4.png?v=1797325478609&from=source" catchup="none" group-title="安徽",安徽国际
 https://1905.wdnas.ccwu.cc/proxy/anhui-gjtv.m3u8
+#EXTINF:-1 tvg-id="加速源" tvg-name="加速源" tvg-logo="" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="安徽",加速源
+https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
 #EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3628e27ccafd22199cd0.jpg?v=1797325478609&from=source" catchup="none" group-title="重庆",CQTV新闻
 https://1905.wdnas.ccwu.cc/proxy/chongqing-6.m3u8
 #EXTINF:-1 tvg-id="成都新闻综合" tvg-name="成都新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5075a718119f0e1812a4.png?v=1797325478609&from=source" catchup="none" group-title="四川",成都新闻综合
