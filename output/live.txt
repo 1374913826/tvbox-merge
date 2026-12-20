@@ -9170,10 +9170,6 @@ https://1905.wdnas.ccwu.cc/738910914
 https://1905.wdnas.ccwu.cc/961023778
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dff711496f3a5a1526d1.webp?v=1797325478609&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="卫视",黑龙江卫视
 https://1905.wdnas.ccwu.cc/738906901
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png?v=4ef167dc0d" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="卫视",湖南卫视4K
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png?v=0aaa78a90a" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="卫视",浙江卫视4K
-http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/CNA.png?v=b871c6752c" catchup="none" group-title="国际",CNA
 https://1905.wdnas.ccwu.cc/asian-live-cna
 #EXTINF:-1 tvg-id="France 24 English" tvg-name="France 24 English" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/France%2024%20English.png?v=8ccd65dbec" catchup="none" group-title="国际",France 24 English
@@ -9368,7 +9364,7 @@ https://1905.wdnas.ccwu.cc/proxy/heilongjiang-hljgg_hd.m3u8
 https://live.lytv.com.cn/live/LYTV2.m3u8
 #EXTINF:-1 tvg-id="浙江教科影视" tvg-name="浙江教科影视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3260ce9482525dad36a0.png?v=1797325478609&from=source" catchup="none" group-title="教育",浙江教科影视
 https://1905.wdnas.ccwu.cc/relay/cztv-104.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797154517255&from=source" catchup="none" group-title="教育",青岛教育
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797782965908&from=source" catchup="none" group-title="教育",青岛教育
 https://1905.wdnas.ccwu.cc/proxy/qingdao-5.m3u8
 #EXTINF:-1 tvg-id="天津教育" tvg-name="天津教育" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/85bde19fc110ec138a4a.png?v=1797325478609&from=source" catchup="none" group-title="教育",天津教育
 https://1905.wdnas.ccwu.cc/proxy/tianjin-education.m3u8
@@ -9430,52 +9426,52 @@ https://1905.wdnas.ccwu.cc/overseas-gusto-tv
 https://1905.wdnas.ccwu.cc/relay/huya-333003.m3u8
 #EXTINF:-1 tvg-id="和平小店来啦！！" tvg-name="和平小店来啦！！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3ef81b12e1c42d6fb16c.jpg?v=1797754165106&from=source" catchup="none" group-title="斗鱼",和平小店来啦！！
 https://1905.wdnas.ccwu.cc/douyu-9263298
-#EXTINF:-1 tvg-id="2833今日安全～Oo3～" tvg-name="2833今日安全～Oo3～" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/11073934_src_1932.avif/dy1" catchup="none" group-title="斗鱼",2833今日安全～Oo3～
-https://1905.wdnas.ccwu.cc/douyu-11073934
-#EXTINF:-1 tvg-id="黄金大奖赛线上突围赛D3" tvg-name="黄金大奖赛线上突围赛D3" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a8e959f4a5977f539149.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",黄金大奖赛线上突围赛D3
-https://1905.wdnas.ccwu.cc/douyu-100
 #EXTINF:-1 tvg-id="Gemini：全能杯决赛！" tvg-name="Gemini：全能杯决赛！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0c579b0f16a2955f9648.jpg?v=1797351004062&from=source" catchup="none" group-title="斗鱼",Gemini：全能杯决赛！
 https://1905.wdnas.ccwu.cc/douyu-36252
-#EXTINF:-1 tvg-id="马场冲星大赛！~~" tvg-name="马场冲星大赛！~~" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/793400_src_1936.avif/dy1" catchup="none" group-title="斗鱼",马场冲星大赛！~~
-https://1905.wdnas.ccwu.cc/douyu-793400
-#EXTINF:-1 tvg-id="鱼姚妹JOR3 day5" tvg-name="鱼姚妹JOR3 day5" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/63136_src_1936.avif/dy1" catchup="none" group-title="斗鱼",鱼姚妹JOR3 day5
+#EXTINF:-1 tvg-id="鱼姚妹JOR3 day5" tvg-name="鱼姚妹JOR3 day5" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/63136_src_0105.avif/dy1" catchup="none" group-title="斗鱼",鱼姚妹JOR3 day5
 https://1905.wdnas.ccwu.cc/douyu-63136
+#EXTINF:-1 tvg-id="小众宝藏结晶直播间 6657" tvg-name="小众宝藏结晶直播间 6657" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/6979222_src_0105.avif/dy1" catchup="none" group-title="斗鱼",小众宝藏结晶直播间 6657
+https://1905.wdnas.ccwu.cc/douyu-6979222
+#EXTINF:-1 tvg-id="最强幼稚园训练！！" tvg-name="最强幼稚园训练！！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/178432_src_0105.avif/dy1" catchup="none" group-title="斗鱼",最强幼稚园训练！！
+https://1905.wdnas.ccwu.cc/douyu-178432
 #EXTINF:-1 tvg-id="快乐直播 !!!!!!!!!!!!" tvg-name="快乐直播 !!!!!!!!!!!!" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/fc809e36cd1bda939bb1.jpg?v=1797672427661&from=source" catchup="none" group-title="斗鱼",快乐直播 !!!!!!!!!!!!
 https://1905.wdnas.ccwu.cc/douyu-252140
-#EXTINF:-1 tvg-id="陪伴每一天！" tvg-name="陪伴每一天！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8ade51aaddbbfbe94932.jpg?v=1797672427661&from=source" catchup="none" group-title="斗鱼",陪伴每一天！
-https://1905.wdnas.ccwu.cc/douyu-9999
-#EXTINF:-1 tvg-id="天禄对阵GOSH" tvg-name="天禄对阵GOSH" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/178432_src_1936.avif/dy1" catchup="none" group-title="斗鱼",天禄对阵GOSH
-https://1905.wdnas.ccwu.cc/douyu-178432
-#EXTINF:-1 tvg-id="欢乐时光已经开始了！" tvg-name="欢乐时光已经开始了！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/138243_src_1936.avif/dy1" catchup="none" group-title="斗鱼",欢乐时光已经开始了！
-https://1905.wdnas.ccwu.cc/douyu-138243
-#EXTINF:-1 tvg-id="【双倍+钻粉限时活动】素质帅哥玩耍直播" tvg-name="【双倍+钻粉限时活动】素质帅哥玩耍直播" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/3168536_src_1936.avif/dy1" catchup="none" group-title="斗鱼",【双倍+钻粉限时活动】素质帅哥玩耍直播
-https://1905.wdnas.ccwu.cc/douyu-3168536
-#EXTINF:-1 tvg-id="【冲亚服第一】疯狗式全程找人杀不停！" tvg-name="【冲亚服第一】疯狗式全程找人杀不停！" tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/12/20/86502bcb037277e7d3b15126906446d3.png/dy1" catchup="none" group-title="斗鱼",【冲亚服第一】疯狗式全程找人杀不停！
+#EXTINF:-1 tvg-id="挑战吃10鸡！鸡王之王就是我！" tvg-name="挑战吃10鸡！鸡王之王就是我！" tvg-logo="https://rpic.douyucdn.cn/live-cover/roomCover/2026/12/20/e6a4584a4abcdff71a7b712cdd016b42.png/dy1" catchup="none" group-title="斗鱼",挑战吃10鸡！鸡王之王就是我！
 https://1905.wdnas.ccwu.cc/douyu-5720533
-#EXTINF:-1 tvg-id="冷宴华的直播间" tvg-name="冷宴华的直播间" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/12898842_src_1937.avif/dy1" catchup="none" group-title="斗鱼",冷宴华的直播间
-https://1905.wdnas.ccwu.cc/douyu-12898842
-#EXTINF:-1 tvg-id="直播|刺激杯-主播年度总决赛Day2" tvg-name="直播|刺激杯-主播年度总决赛Day2" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ac7baf968614f9c6caac.jpg?v=1797325478609&from=source" catchup="none" group-title="斗鱼",直播|刺激杯-主播年度总决赛Day2
-https://1905.wdnas.ccwu.cc/douyu-999
-#EXTINF:-1 tvg-id="DNFU嘉年华直播盛典，玩点新动作！" tvg-name="DNFU嘉年华直播盛典，玩点新动作！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5b91267497a9a268072.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",DNFU嘉年华直播盛典，玩点新动作！
+#EXTINF:-1 tvg-id="欢乐时光已经开始了！" tvg-name="欢乐时光已经开始了！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/138243_src_0105.avif/dy1" catchup="none" group-title="斗鱼",欢乐时光已经开始了！
+https://1905.wdnas.ccwu.cc/douyu-138243
+#EXTINF:-1 tvg-id="PUBG全新版本现已开启，" tvg-name="PUBG全新版本现已开启，" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/24422_src_0105.avif/dy1" catchup="none" group-title="斗鱼",PUBG全新版本现已开启，
+https://1905.wdnas.ccwu.cc/douyu-24422
+#EXTINF:-1 tvg-id="轰轰：757团播 day14" tvg-name="轰轰：757团播 day14" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/29aed5a382883f171983.jpg?v=1797239068373&from=source" catchup="none" group-title="斗鱼",轰轰：757团播 day14
+https://1905.wdnas.ccwu.cc/douyu-6925114
+#EXTINF:-1 tvg-id="DNFU嘉年华直播盛典，玩点新动作！" tvg-name="DNFU嘉年华直播盛典，玩点新动作！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ec7084ac9fe29cfcadfc.jpg?v=1796400622382&from=source" catchup="none" group-title="斗鱼",DNFU嘉年华直播盛典，玩点新动作！
 https://1905.wdnas.ccwu.cc/douyu-8727119
-#EXTINF:-1 tvg-id="龙人练习生巅峰赛冲冲冲 10040721" tvg-name="龙人练习生巅峰赛冲冲冲 10040721" tvg-logo="https://rpic.douyucdn.cn/asrpic/261220/10040721_src_1937.avif/dy1" catchup="none" group-title="斗鱼",龙人练习生巅峰赛冲冲冲 10040721
+#EXTINF:-1 tvg-id="龙人练习生巅峰赛冲冲冲 10040721" tvg-name="龙人练习生巅峰赛冲冲冲 10040721" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/10040721_src_0105.avif/dy1" catchup="none" group-title="斗鱼",龙人练习生巅峰赛冲冲冲 10040721
 https://1905.wdnas.ccwu.cc/douyu-10040721
+#EXTINF:-1 tvg-id="欢迎7758下周团建" tvg-name="欢迎7758下周团建" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/7003279_src_0105.avif/dy1" catchup="none" group-title="斗鱼",欢迎7758下周团建
+https://1905.wdnas.ccwu.cc/douyu-7003279
+#EXTINF:-1 tvg-id="认真冲巅峰 88801" tvg-name="认真冲巅峰 88801" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0eac9b4b39ef7a1a1222.jpg?v=1797701197367&from=source" catchup="none" group-title="斗鱼",认真冲巅峰 88801
+https://1905.wdnas.ccwu.cc/douyu-10233650
+#EXTINF:-1 tvg-id="《潇潇客栈》嗨翻周末铲铲大赛" tvg-name="《潇潇客栈》嗨翻周末铲铲大赛" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/9495657_src_0105.avif/dy1" catchup="none" group-title="斗鱼",《潇潇客栈》嗨翻周末铲铲大赛
+https://1905.wdnas.ccwu.cc/douyu-9495657
+#EXTINF:-1 tvg-id="挑战一下10连鸡。冲" tvg-name="挑战一下10连鸡。冲" tvg-logo="https://rpic.douyucdn.cn/asrpic/261221/3014399_src_0105.avif/dy1" catchup="none" group-title="斗鱼",挑战一下10连鸡。冲
+https://1905.wdnas.ccwu.cc/douyu-3014399
+#EXTINF:-1 tvg-id="可爱又迷人的正派角色～" tvg-name="可爱又迷人的正派角色～" tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/11/24/71c1dad8a2013c97bf0c80446430f47c.png/dy1" catchup="none" group-title="斗鱼",可爱又迷人的正派角色～
+https://1905.wdnas.ccwu.cc/douyu-12195609
+#EXTINF:-1 tvg-id="我来了，铁铁们！" tvg-name="我来了，铁铁们！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9db69df3e10296107f56.jpg?v=1797183316747&from=source" catchup="none" group-title="斗鱼",我来了，铁铁们！
+https://1905.wdnas.ccwu.cc/douyu-3866447
+#EXTINF:-1 tvg-id="s11天天加油呀" tvg-name="s11天天加油呀" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/44fb5d9f192e0ac7770b.jpg?v=1795669371063&from=source" catchup="none" group-title="斗鱼",s11天天加油呀
+https://1905.wdnas.ccwu.cc/douyu-8727436
 #EXTINF:-1 tvg-id="山林从不向四季起誓&nbsp;枯荣随缘" tvg-name="山林从不向四季起誓&nbsp;枯荣随缘" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4e50e19c0a95cdcb27ce.jpg?v=1797586211238&from=source" catchup="none" group-title="斗鱼",山林从不向四季起誓&nbsp;枯荣随缘
 https://1905.wdnas.ccwu.cc/douyu-6496945
+#EXTINF:-1 tvg-id="我不一样！" tvg-name="我不一样！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/deff4ff9112e86642730.jpg?v=1797437411283&from=source" catchup="none" group-title="斗鱼",我不一样！
+https://1905.wdnas.ccwu.cc/douyu-12836439
+#EXTINF:-1 tvg-id="晚上8点天才杯！欢迎收看！" tvg-name="晚上8点天才杯！欢迎收看！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/eb9afb1c51d8c8e43fe6.jpg?v=1796573410590&from=source" catchup="none" group-title="斗鱼",晚上8点天才杯！欢迎收看！
+https://1905.wdnas.ccwu.cc/douyu-941266
+#EXTINF:-1 tvg-id="哎呀 我要晕倒啦 哥哥" tvg-name="哎呀 我要晕倒啦 哥哥" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/89fa7764f0bdc3150e2f.jpg?v=1797523385489&from=source" catchup="none" group-title="斗鱼",哎呀 我要晕倒啦 哥哥
+https://1905.wdnas.ccwu.cc/douyu-1769784
 #EXTINF:-1 tvg-id="非常757女团 S11 龙门-灵脉重聚" tvg-name="非常757女团 S11 龙门-灵脉重聚" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/90b77671a610db75276e.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",非常757女团 S11 龙门-灵脉重聚
 https://1905.wdnas.ccwu.cc/douyu-757122
-#EXTINF:-1 tvg-id="祝我大哥26号生日快乐" tvg-name="祝我大哥26号生日快乐" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b63976dbbbe23fac382c.jpg?v=1797523385489&from=source" catchup="none" group-title="斗鱼",祝我大哥26号生日快乐
-https://1905.wdnas.ccwu.cc/douyu-4386404
-#EXTINF:-1 tvg-id="170小空姐在线应聘" tvg-name="170小空姐在线应聘" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f0f779ba946272d7d0b6.jpg?v=1797696603058&from=source" catchup="none" group-title="斗鱼",170小空姐在线应聘
-https://1905.wdnas.ccwu.cc/douyu-6999879
-#EXTINF:-1 tvg-id="21号语言锐评局正式开始！" tvg-name="21号语言锐评局正式开始！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11711d9493dbee3bbf4b.jpg?v=1797296716265&from=source" catchup="none" group-title="斗鱼",21号语言锐评局正式开始！
-https://1905.wdnas.ccwu.cc/douyu-12658511
-#EXTINF:-1 tvg-id="标题随意想象" tvg-name="标题随意想象" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8747d8d2b999a257e704.jpg?v=1797754165106&from=source" catchup="none" group-title="斗鱼",标题随意想象
-https://1905.wdnas.ccwu.cc/douyu-7624425
-#EXTINF:-1 tvg-id="伤害男人的事我做不到 12433528" tvg-name="伤害男人的事我做不到 12433528" tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2026/08/07/12433528_20260807133258_small.jpg/dy1" catchup="none" group-title="斗鱼",伤害男人的事我做不到 12433528
-https://1905.wdnas.ccwu.cc/douyu-12433528
-#EXTINF:-1 tvg-id="小冉冉生日快乐 阿玛睡个好觉天天开心" tvg-name="小冉冉生日快乐 阿玛睡个好觉天天开心" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f40cd8bca36200766f2d.jpg?v=1797557424966&from=source" catchup="none" group-title="斗鱼",小冉冉生日快乐 阿玛睡个好觉天天开心
-https://1905.wdnas.ccwu.cc/douyu-4365727
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/07e431de3d9ad3a9daa9.png?v=1797325478609&from=source" catchup="none" group-title="上海",东方卫视
 https://1905.wdnas.ccwu.cc/proxy/kankanews-1.m3u8
 #EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5e3bc7a49fd62f48975.png?v=1797325478609&from=source" catchup="none" group-title="上海",上海新闻综合
@@ -9638,14 +9634,8 @@ https://1905.wdnas.ccwu.cc/proxy/dalian-7.m3u8
 https://1905.wdnas.ccwu.cc/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1797325478609&from=source" catchup="none" group-title="辽宁",大连文体
 https://1905.wdnas.ccwu.cc/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3e9f8210a1ab404b8e28.jpg?v=1797725371331&from=source" catchup="none" group-title="辽宁",辽宁都市
-https://1905.wdnas.ccwu.cc/proxy/liaoning-10d3de0d03c62e85a1a281bbde8b6952.m3u8
 #EXTINF:-1 tvg-id="辽宁影视剧" tvg-name="辽宁影视剧" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a0e4c07403eccc043c01.jpg?v=1797552188774&from=source" catchup="none" group-title="辽宁",辽宁影视剧
 https://1905.wdnas.ccwu.cc/proxy/liaoning-918510749a0f319ec12ff695b1c95230.m3u8
-#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8dfb80be107a5474ea6d.jpg?v=1797610202909&from=source" catchup="none" group-title="辽宁",辽宁生活
-https://1905.wdnas.ccwu.cc/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
-#EXTINF:-1 tvg-id="辽宁北方" tvg-name="辽宁北方" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a1954f56cf92a5c31f98.jpg?v=1795536610243&from=source" catchup="none" group-title="辽宁",辽宁北方
-https://1905.wdnas.ccwu.cc/proxy/liaoning-8e95535378bd3e5f7494bc23ab1cb117.m3u8
 #EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d20982fa32498971bf7f.jpg?v=1797552188774&from=source" catchup="none" group-title="辽宁",家庭理财
 https://1905.wdnas.ccwu.cc/proxy/liaoning-7e29bde4f41ca08642b7fc3ce4eb1ae4.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ee0f41de53b57fed32d6.png?v=1797325478609&from=source" catchup="none" group-title="广东",广东卫视
@@ -9742,21 +9732,21 @@ https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b0a740ca9074581f516e.jpg?v=1797325478609&from=source" catchup="none" group-title="福建",福州少儿
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5f7042f9511c48bf09c.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=ee1a2dce1797757258
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=d926250d1797779169
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=067f6e331797757258
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=17cafd1a1797779169
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5d28759b9d15461e5330.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=b23193071797757258
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=7e5b68b41797779169
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/963a3a386481159c03d9.png?v=1797183316747&from=source" catchup="none" group-title="福建",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=525367d61797757258
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=6a2aaa2d1797779169
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=0bfcf9931797757258
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=a8ea83e91797779169
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/14367d692af06b1d9e12.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=8343b43d1797757258
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=599aaa661797779169
 #EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11c2f38ecec0146bed38.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=16003e7b1797757258
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=38c339651797779169
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/72ea501ea3fa7786cf79.jpg?v=1797183316747&from=source" catchup="none" group-title="福建",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=3cf7ba681797757258
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=b811b5f81797779169
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/33f3595e54bb29198114.jpg?v=1797494584789&from=source" catchup="none" group-title="福建",泉州新闻综合
 https://1905.wdnas.ccwu.cc/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9f643d30362fbf92ae55.jpg?v=1797325478609&from=source" catchup="none" group-title="福建",泉州闽南语
@@ -9926,15 +9916,15 @@ https://1905.wdnas.ccwu.cc/iqilu-nkpd
 #EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/65a4d6017c0bbd651807.png?v=1797325478609&from=source" catchup="none" group-title="山东",山东文旅
 https://1905.wdnas.ccwu.cc/iqilu-yspd
 #EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cfec6bcf4b8dba4be9de.png?v=1797325478609&from=source" catchup="none" group-title="山东",山东少儿
-#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797154517255&from=source" catchup="none" group-title="山东",青岛新闻综合
+#EXTINF:-1 tvg-id="青岛新闻综合" tvg-name="青岛新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797782965908&from=source" catchup="none" group-title="山东",青岛新闻综合
 https://1905.wdnas.ccwu.cc/proxy/qingdao-1.m3u8
-#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797154517255&from=source" catchup="none" group-title="山东",青岛生活服务
+#EXTINF:-1 tvg-id="青岛生活服务" tvg-name="青岛生活服务" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797782965908&from=source" catchup="none" group-title="山东",青岛生活服务
 https://1905.wdnas.ccwu.cc/proxy/qingdao-2.m3u8
-#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797154517255&from=source" catchup="none" group-title="山东",青岛影视
+#EXTINF:-1 tvg-id="青岛影视" tvg-name="青岛影视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797782965908&from=source" catchup="none" group-title="山东",青岛影视
 https://1905.wdnas.ccwu.cc/proxy/qingdao-3.m3u8
-#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797154517255&from=source" catchup="none" group-title="山东",青岛都市
+#EXTINF:-1 tvg-id="青岛都市" tvg-name="青岛都市" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797782965908&from=source" catchup="none" group-title="山东",青岛都市
 https://1905.wdnas.ccwu.cc/proxy/qingdao-4.m3u8
-#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797154517255&from=source" catchup="none" group-title="山东",青岛教育
+#EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/200ac7529d8d0e866b96.png?v=1797782965908&from=source" catchup="none" group-title="山东",青岛教育
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4951bad78718aa688cdd.jpg?v=1797325478609&from=source" catchup="none" group-title="湖南",金鹰卡通
 #EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/488112d00dd4e257c914.jpg?v=1797325478609&from=source" catchup="none" group-title="湖南",湖南经视
 https://1905.wdnas.ccwu.cc/proxy/mgtv-280.m3u8
@@ -10150,354 +10140,291 @@ https://1905.wdnas.ccwu.cc/proxy/livechina-hsptgy.m3u8
 https://1905.wdnas.ccwu.cc/proxy/livechina-drs01.m3u8
 #EXTINF:-1 tvg-id="陕西｜西安钟楼" tvg-name="陕西｜西安钟楼" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/65d8039db9f27f744e0e.jpg?v=1797325478609&from=source" catchup="none" group-title="央视景观",陕西｜西安钟楼
 https://1905.wdnas.ccwu.cc/proxy/livechina-blg03.m3u8
-#EXTINF:-1 tvg-id="普卡率博戈里亚3-0圣特克拉努尔维闯入8强" tvg-name="乒乓球欧冠 普卡率博戈里亚3-0圣特克拉努尔维闯入8强 全场回放（张靖松） 01:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 普卡率博戈里亚3-0圣特克拉努尔维闯入8强 全场回放（张靖松） 01:00
-https://1905.wdnas.ccwu.cc/970535844
-#EXTINF:-1 tvg-id="普卡率博戈里亚3-0圣特克拉努尔维闯入8强" tvg-name="乒乓球欧冠 普卡率博戈里亚3-0圣特克拉努尔维闯入8强 全场回放 01:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 普卡率博戈里亚3-0圣特克拉努尔维闯入8强 全场回放 01:00
-https://1905.wdnas.ccwu.cc/970536316
-#EXTINF:-1 tvg-id="弗罗西诺内VS拉齐奥" tvg-name="意甲 弗罗西诺内VS拉齐奥 全场回放（鲁靖明） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 弗罗西诺内VS拉齐奥 全场回放（鲁靖明） 01:25
-https://1905.wdnas.ccwu.cc/970536376
-#EXTINF:-1 tvg-id="弗罗西诺内VS拉齐奥" tvg-name="意甲 弗罗西诺内VS拉齐奥 全场回放（AI智慧观赛） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 弗罗西诺内VS拉齐奥 全场回放（AI智慧观赛） 01:25
-https://1905.wdnas.ccwu.cc/970536355
-#EXTINF:-1 tvg-id="弗罗西诺内VS拉齐奥" tvg-name="意甲 弗罗西诺内VS拉齐奥 全场回放（智能解说） 01:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 弗罗西诺内VS拉齐奥 全场回放（智能解说） 01:25
-https://1905.wdnas.ccwu.cc/970536358
-#EXTINF:-1 tvg-id="告辞叔3-1胜、西多伦科横扫助队晋级8强" tvg-name="乒乓球欧冠 告辞叔3-1胜、西多伦科横扫助队晋级8强 全场回放（徐儒叶） 02:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 告辞叔3-1胜、西多伦科横扫助队晋级8强 全场回放（徐儒叶） 02:00
-https://1905.wdnas.ccwu.cc/970536537
-#EXTINF:-1 tvg-id="告辞叔3-1胜、西多伦科横扫助队晋级8强" tvg-name="乒乓球欧冠 告辞叔3-1胜、西多伦科横扫助队晋级8强 全场回放 02:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 告辞叔3-1胜、西多伦科横扫助队晋级8强 全场回放 02:00
-https://1905.wdnas.ccwu.cc/970537413
-#EXTINF:-1 tvg-id="樊振东、邱党皆横扫 杜塞锁定8强" tvg-name="乒乓球欧冠 樊振东、邱党皆横扫 杜塞锁定8强 全场回放（周冠达） 02:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 樊振东、邱党皆横扫 杜塞锁定8强 全场回放（周冠达） 02:00
-https://1905.wdnas.ccwu.cc/970535205
-#EXTINF:-1 tvg-id="樊振东、邱党皆横扫 杜塞锁定8强" tvg-name="乒乓球欧冠 樊振东、邱党皆横扫 杜塞锁定8强 全场回放 02:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 樊振东、邱党皆横扫 杜塞锁定8强 全场回放 02:00
-https://1905.wdnas.ccwu.cc/970536296
-#EXTINF:-1 tvg-id="加时赛决胜负！小布率蒙彼利埃挺进八强" tvg-name="乒乓球欧冠 加时赛决胜负！小布率蒙彼利埃挺进八强 全场回放（李柯鑫） 02:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 加时赛决胜负！小布率蒙彼利埃挺进八强 全场回放（李柯鑫） 02:30
-https://1905.wdnas.ccwu.cc/970539300
-#EXTINF:-1 tvg-id="加时赛决胜负！小布率蒙彼利埃挺进八强" tvg-name="乒乓球欧冠 加时赛决胜负！小布率蒙彼利埃挺进八强 全场回放 02:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 加时赛决胜负！小布率蒙彼利埃挺进八强 全场回放 02:30
-https://1905.wdnas.ccwu.cc/970539834
-#EXTINF:-1 tvg-id="吴宜泽6-3吕昊天 斯佳辉4-6希金斯" tvg-name="斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】吕昊天3-6吴宜泽（秦正） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】吕昊天3-6吴宜泽（秦正） 03:00
-https://1905.wdnas.ccwu.cc/970537199
-#EXTINF:-1 tvg-id="吴宜泽6-3吕昊天 斯佳辉4-6希金斯" tvg-name="斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】斯佳辉4-6约翰·希金斯（朱峰立） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】斯佳辉4-6约翰·希金斯（朱峰立） 03:00
-https://1905.wdnas.ccwu.cc/970539745
-#EXTINF:-1 tvg-id="吴宜泽6-3吕昊天 斯佳辉4-6希金斯" tvg-name="斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】吕昊天3-6吴宜泽（赛场原声） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】吕昊天3-6吴宜泽（赛场原声） 03:00
-https://1905.wdnas.ccwu.cc/970537623
-#EXTINF:-1 tvg-id="吴宜泽6-3吕昊天 斯佳辉4-6希金斯" tvg-name="斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】斯佳辉4-6约翰·希金斯（赛场原声） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】斯佳辉4-6约翰·希金斯（赛场原声） 03:00
-https://1905.wdnas.ccwu.cc/970548460
-#EXTINF:-1 tvg-id="吴宜泽6-3吕昊天 斯佳辉4-6希金斯" tvg-name="斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】斯佳辉4-6约翰·希金斯（AI智慧观赛） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 吴宜泽6-3吕昊天 斯佳辉4-6希金斯 【回放】斯佳辉4-6约翰·希金斯（AI智慧观赛） 03:00
-https://1905.wdnas.ccwu.cc/970548678
-#EXTINF:-1 tvg-id="拜仁慕尼黑VS云达不莱梅" tvg-name="德甲 拜仁慕尼黑VS云达不莱梅 全场回放（李霄、王宇） 03:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 拜仁慕尼黑VS云达不莱梅 全场回放（李霄、王宇） 03:25
-https://1905.wdnas.ccwu.cc/970539196
-#EXTINF:-1 tvg-id="拜仁慕尼黑VS云达不莱梅" tvg-name="德甲 拜仁慕尼黑VS云达不莱梅 全场回放（AI智慧观赛） 03:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 拜仁慕尼黑VS云达不莱梅 全场回放（AI智慧观赛） 03:25
-https://1905.wdnas.ccwu.cc/970539204
-#EXTINF:-1 tvg-id="拜仁慕尼黑VS云达不莱梅" tvg-name="德甲 拜仁慕尼黑VS云达不莱梅 全场回放（智能解说） 03:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 拜仁慕尼黑VS云达不莱梅 全场回放（智能解说） 03:25
-https://1905.wdnas.ccwu.cc/970539235
-#EXTINF:-1 tvg-id="莱切VS国际米兰" tvg-name="意甲 莱切VS国际米兰 全场回放（刘腾、贺宇） 03:40" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 莱切VS国际米兰 全场回放（刘腾、贺宇） 03:40
-https://1905.wdnas.ccwu.cc/970539341
-#EXTINF:-1 tvg-id="莱切VS国际米兰" tvg-name="意甲 莱切VS国际米兰 全场回放（AI智慧观赛） 03:40" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 莱切VS国际米兰 全场回放（AI智慧观赛） 03:40
-https://1905.wdnas.ccwu.cc/970539421
-#EXTINF:-1 tvg-id="莱切VS国际米兰" tvg-name="意甲 莱切VS国际米兰 全场回放（智能解说） 03:40" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 莱切VS国际米兰 全场回放（智能解说） 03:40
-https://1905.wdnas.ccwu.cc/970539440
-#EXTINF:-1 tvg-id="奇才VS尼克斯" tvg-name="NBA 奇才VS尼克斯 全场回放（王凯） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 奇才VS尼克斯 全场回放（王凯） 07:55
-https://1905.wdnas.ccwu.cc/970544868
-#EXTINF:-1 tvg-id="奇才VS尼克斯" tvg-name="NBA 奇才VS尼克斯 全场回放（英文原声） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 奇才VS尼克斯 全场回放（英文原声） 07:55
-https://1905.wdnas.ccwu.cc/970544426
-#EXTINF:-1 tvg-id="黄蜂VS雷霆" tvg-name="NBA 黄蜂VS雷霆 全场回放（罗森） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 黄蜂VS雷霆 全场回放（罗森） 07:55
-https://1905.wdnas.ccwu.cc/970544306
-#EXTINF:-1 tvg-id="黄蜂VS雷霆" tvg-name="NBA 黄蜂VS雷霆 全场回放（英文原声） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 黄蜂VS雷霆 全场回放（英文原声） 07:55
-https://1905.wdnas.ccwu.cc/970543983
-#EXTINF:-1 tvg-id="NBA精彩重播：勇士vs猛龙" tvg-name="NBA经典赛事 NBA精彩重播：勇士vs猛龙 全场回放（孙博、曾令旭、拜月宁） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA经典赛事 NBA精彩重播：勇士vs猛龙 全场回放（孙博、曾令旭、拜月宁） 18:00
-https://1905.wdnas.ccwu.cc/970545388
-#EXTINF:-1 tvg-id="猛龙VS勇士" tvg-name="NBA 猛龙VS勇士 全场回放（董倡硕） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 猛龙VS勇士 全场回放（董倡硕） 07:55
-https://1905.wdnas.ccwu.cc/970545358
-#EXTINF:-1 tvg-id="猛龙VS勇士" tvg-name="NBA 猛龙VS勇士 全场回放（朱立宇） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 猛龙VS勇士 全场回放（朱立宇） 07:55
-https://1905.wdnas.ccwu.cc/970547784
-#EXTINF:-1 tvg-id="猛龙VS勇士" tvg-name="NBA 猛龙VS勇士 全场回放（洪荒） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 猛龙VS勇士 全场回放（洪荒） 07:55
-https://1905.wdnas.ccwu.cc/970545490
-#EXTINF:-1 tvg-id="猛龙VS勇士" tvg-name="NBA 猛龙VS勇士 全场回放（英文原声） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 猛龙VS勇士 全场回放（英文原声） 07:55
-https://1905.wdnas.ccwu.cc/970545654
-#EXTINF:-1 tvg-id="篮网VS魔术" tvg-name="NBA 篮网VS魔术 全场回放（张泽欣） 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 篮网VS魔术 全场回放（张泽欣） 08:25
-https://1905.wdnas.ccwu.cc/970545351
-#EXTINF:-1 tvg-id="篮网VS魔术" tvg-name="NBA 篮网VS魔术 全场回放（英文原声） 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 篮网VS魔术 全场回放（英文原声） 08:25
-https://1905.wdnas.ccwu.cc/970545421
-#EXTINF:-1 tvg-id="凯尔特人VS爵士" tvg-name="NBA 凯尔特人VS爵士 全场回放（季孟年） 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 凯尔特人VS爵士 全场回放（季孟年） 08:25
-https://1905.wdnas.ccwu.cc/970546751
-#EXTINF:-1 tvg-id="凯尔特人VS爵士" tvg-name="NBA 凯尔特人VS爵士 全场回放（英文原声） 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 凯尔特人VS爵士 全场回放（英文原声） 08:25
-https://1905.wdnas.ccwu.cc/970545360
-#EXTINF:-1 tvg-id="活塞VS骑士" tvg-name="NBA 活塞VS骑士 全场回放（姜帆、霍楠、盛哲、李雨桐） 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 活塞VS骑士 全场回放（姜帆、霍楠、盛哲、李雨桐） 08:25
-https://1905.wdnas.ccwu.cc/970546769
-#EXTINF:-1 tvg-id="活塞VS骑士" tvg-name="NBA 活塞VS骑士 全场回放（英文原声） 08:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 活塞VS骑士 全场回放（英文原声） 08:25
-https://1905.wdnas.ccwu.cc/970545738
-#EXTINF:-1 tvg-id="全国自由式滑雪空中技巧青少年锦标赛" tvg-name="滑雪系列赛 全国自由式滑雪空中技巧青少年锦标赛 26/27赛季全国自由式滑雪空中技巧青少年锦标赛Day2全场回放（官方解说） 08:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",滑雪系列赛 全国自由式滑雪空中技巧青少年锦标赛 26/27赛季全国自由式滑雪空中技巧青少年锦标赛Day2全场回放（官方解说） 08:30
-https://1905.wdnas.ccwu.cc/970548378
-#EXTINF:-1 tvg-id="热火VS快船" tvg-name="NBA 热火VS快船 全场回放（邵化谦） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 热火VS快船 全场回放（邵化谦） 08:55
-https://1905.wdnas.ccwu.cc/970546772
-#EXTINF:-1 tvg-id="热火VS快船" tvg-name="NBA 热火VS快船 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 热火VS快船 全场回放（英文原声） 08:55
-https://1905.wdnas.ccwu.cc/970546605
-#EXTINF:-1 tvg-id="鹈鹕VS国王" tvg-name="NBA 鹈鹕VS国王 全场回放（刘沛元） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 鹈鹕VS国王 全场回放（刘沛元） 08:55
-https://1905.wdnas.ccwu.cc/970546402
-#EXTINF:-1 tvg-id="鹈鹕VS国王" tvg-name="NBA 鹈鹕VS国王 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 鹈鹕VS国王 全场回放（英文原声） 08:55
-https://1905.wdnas.ccwu.cc/970546602
-#EXTINF:-1 tvg-id="森林狼VS湖人" tvg-name="NBA 森林狼VS湖人 全场回放（徐秦威、徐咏、郭维盛、王羽希） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 森林狼VS湖人 全场回放（徐秦威、徐咏、郭维盛、王羽希） 08:55
-https://1905.wdnas.ccwu.cc/970546587
-#EXTINF:-1 tvg-id="森林狼VS湖人" tvg-name="NBA 森林狼VS湖人 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 森林狼VS湖人 全场回放（英文原声） 08:55
-https://1905.wdnas.ccwu.cc/970546712
-#EXTINF:-1 tvg-id="灰熊VS火箭" tvg-name="NBA 灰熊VS火箭 全场回放（连睿、刘铁、周鹏、佳依） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 灰熊VS火箭 全场回放（连睿、刘铁、周鹏、佳依） 08:55
-https://1905.wdnas.ccwu.cc/970546813
-#EXTINF:-1 tvg-id="灰熊VS火箭" tvg-name="NBA 灰熊VS火箭 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 灰熊VS火箭 全场回放（英文原声） 08:55
-https://1905.wdnas.ccwu.cc/970546231
-#EXTINF:-1 tvg-id="雄鹿VS太阳" tvg-name="NBA 雄鹿VS太阳 全场回放（王琰博） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 雄鹿VS太阳 全场回放（王琰博） 08:55
-https://1905.wdnas.ccwu.cc/970546195
-#EXTINF:-1 tvg-id="雄鹿VS太阳" tvg-name="NBA 雄鹿VS太阳 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 雄鹿VS太阳 全场回放（英文原声） 08:55
-https://1905.wdnas.ccwu.cc/970546001
-#EXTINF:-1 tvg-id="马刺VS公牛" tvg-name="NBA 马刺VS公牛 全场回放（吴博文） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 马刺VS公牛 全场回放（吴博文） 08:55
-https://1905.wdnas.ccwu.cc/970546197
-#EXTINF:-1 tvg-id="马刺VS公牛" tvg-name="NBA 马刺VS公牛 全场回放（王晓晨） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 马刺VS公牛 全场回放（王晓晨） 08:55
-https://1905.wdnas.ccwu.cc/970546389
-#EXTINF:-1 tvg-id="马刺VS公牛" tvg-name="NBA 马刺VS公牛 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 马刺VS公牛 全场回放（英文原声） 08:55
-https://1905.wdnas.ccwu.cc/970546464
-#EXTINF:-1 tvg-id="分站赛·安徽全椒站Day1" tvg-name="江湖狂想·咪咕自制垂钓IP 分站赛·安徽全椒站Day1 2026江湖狂想·咪咕自制垂钓分站赛·安徽全椒站Day1全场回放（官方解说）#江湖狂想 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/25/100000001575106d077e.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",江湖狂想·咪咕自制垂钓IP 分站赛·安徽全椒站Day1 2026江湖狂想·咪咕自制垂钓分站赛·安徽全椒站Day1全场回放（官方解说）#江湖狂想 09:00
-https://1905.wdnas.ccwu.cc/970553698
-#EXTINF:-1 tvg-id="中国街舞联赛总决赛" tvg-name="中国体育舞蹈联合会系列赛 中国街舞联赛总决赛 2026中国街舞联赛总决赛全场回放（官方解说）（一） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",中国体育舞蹈联合会系列赛 中国街舞联赛总决赛 2026中国街舞联赛总决赛全场回放（官方解说）（一） 09:30
-https://1905.wdnas.ccwu.cc/970552877
-#EXTINF:-1 tvg-id="中国街舞联赛总决赛" tvg-name="中国体育舞蹈联合会系列赛 中国街舞联赛总决赛 2026中国街舞联赛总决赛全场回放（官方解说）（三） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",中国体育舞蹈联合会系列赛 中国街舞联赛总决赛 2026中国街舞联赛总决赛全场回放（官方解说）（三） 09:30
-https://1905.wdnas.ccwu.cc/970568352
-#EXTINF:-1 tvg-id="中国街舞联赛总决赛" tvg-name="中国体育舞蹈联合会系列赛 中国街舞联赛总决赛 2026中国街舞联赛总决赛全场回放（官方解说）（二） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/14/1000000014681066d65b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",中国体育舞蹈联合会系列赛 中国街舞联赛总决赛 2026中国街舞联赛总决赛全场回放（官方解说）（二） 09:30
-https://1905.wdnas.ccwu.cc/970588905
-#EXTINF:-1 tvg-id="ONE巅峰系列赛50：布拉沃VS库亚特" tvg-name="ONE冠军赛 ONE巅峰系列赛50：布拉沃VS库亚特 全场回放（赵凡尘） 09:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 ONE巅峰系列赛50：布拉沃VS库亚特 全场回放（赵凡尘） 09:55
-https://1905.wdnas.ccwu.cc/970551216
-#EXTINF:-1 tvg-id="ONE巅峰系列赛50：布拉沃VS库亚特" tvg-name="ONE冠军赛 ONE巅峰系列赛50：布拉沃VS库亚特 全场回放（英文原声） 09:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/16/1000000015101065ca9b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",ONE冠军赛 ONE巅峰系列赛50：布拉沃VS库亚特 全场回放（英文原声） 09:55
-https://1905.wdnas.ccwu.cc/970550414
-#EXTINF:-1 tvg-id="高尔夫尊中国公开赛Day3" tvg-name="高尔夫尊中国公开赛 高尔夫尊中国公开赛Day3 2026高尔夫尊中国公开赛Day3全场回放（赛场原声） 10:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/100000001613106111f3.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",高尔夫尊中国公开赛 高尔夫尊中国公开赛Day3 2026高尔夫尊中国公开赛Day3全场回放（赛场原声） 10:50
-https://1905.wdnas.ccwu.cc/970555569
-#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 卡恰诺夫" tvg-name="美国网球公开赛 精彩回顾：兹维列夫 vs 卡恰诺夫 【回放】兹维列夫3-0卡恰诺夫（鸿昆、胡力涛） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",美国网球公开赛 精彩回顾：兹维列夫 vs 卡恰诺夫 【回放】兹维列夫3-0卡恰诺夫（鸿昆、胡力涛） 12:00
-https://1905.wdnas.ccwu.cc/967517046
-#EXTINF:-1 tvg-id="决战到天亮·长沙站" tvg-name="决战到天亮 决战到天亮·长沙站 【全场回放】（赛场原声）（一） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/1000000016141066d277.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",决战到天亮 决战到天亮·长沙站 【全场回放】（赛场原声）（一） 12:00
-https://1905.wdnas.ccwu.cc/970555138
-#EXTINF:-1 tvg-id="决战到天亮·长沙站" tvg-name="决战到天亮 决战到天亮·长沙站 【全场回放】（官方解说）（一） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/1000000016141066d277.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",决战到天亮 决战到天亮·长沙站 【全场回放】（官方解说）（一） 12:00
-https://1905.wdnas.ccwu.cc/970556791
-#EXTINF:-1 tvg-id="决战到天亮·长沙站" tvg-name="决战到天亮 决战到天亮·长沙站 2026决战到天亮·长沙站全场回放（赛场原声）（二） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/1000000016141066d277.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",决战到天亮 决战到天亮·长沙站 2026决战到天亮·长沙站全场回放（赛场原声）（二） 12:00
-https://1905.wdnas.ccwu.cc/970564373
-#EXTINF:-1 tvg-id="决战到天亮·长沙站" tvg-name="决战到天亮 决战到天亮·长沙站 2026决战到天亮·长沙站全场回放（官方解说）（二） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/1000000016141066d277.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",决战到天亮 决战到天亮·长沙站 2026决战到天亮·长沙站全场回放（官方解说）（二） 12:00
-https://1905.wdnas.ccwu.cc/970569291
-#EXTINF:-1 tvg-id="21-22赛季第17轮 辽粤大战" tvg-name="CBA经典赛事 21-22赛季第17轮 辽粤大战 全场回放（杨健、杨毅、金佳悦） 13:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 21-22赛季第17轮 辽粤大战 全场回放（杨健、杨毅、金佳悦） 13:00
-https://1905.wdnas.ccwu.cc/720774864
+#EXTINF:-1 tvg-id="拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳" tvg-name="PFL 拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳 全场回放（何鹏） 23:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/3/31/100000001408106a8f70.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",PFL 拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳 全场回放（何鹏） 23:55
+https://1905.wdnas.ccwu.cc/970577772
+#EXTINF:-1 tvg-id="拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳" tvg-name="PFL 拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳 全场回放（英文原声） 23:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/3/31/100000001408106a8f70.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",PFL 拉皮吕斯KO麦基 巴特尔绞杀阿坦加纳 全场回放（英文原声） 23:55
+https://1905.wdnas.ccwu.cc/970583895
+#EXTINF:-1 tvg-id="AC米兰VS科莫" tvg-name="意甲 AC米兰VS科莫 全场回放（石庆圣、李彦） 00:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 AC米兰VS科莫 全场回放（石庆圣、李彦） 00:45
+https://1905.wdnas.ccwu.cc/970572383
+#EXTINF:-1 tvg-id="利物浦VS托特纳姆热刺" tvg-name="英超 利物浦VS托特纳姆热刺 全场回放（詹俊、张路、李国旭、林梦鸽） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 利物浦VS托特纳姆热刺 全场回放（詹俊、张路、李国旭、林梦鸽） 01:15
+https://1905.wdnas.ccwu.cc/970573185
+#EXTINF:-1 tvg-id="利物浦VS托特纳姆热刺" tvg-name="英超 利物浦VS托特纳姆热刺 全场回放（涂远、刘越、邵凌霄） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 利物浦VS托特纳姆热刺 全场回放（涂远、刘越、邵凌霄） 01:15
+https://1905.wdnas.ccwu.cc/970574655
+#EXTINF:-1 tvg-id="利物浦VS托特纳姆热刺" tvg-name="英超 利物浦VS托特纳姆热刺 全场回放（陆毅隽、何辉） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 利物浦VS托特纳姆热刺 全场回放（陆毅隽、何辉） 01:15
+https://1905.wdnas.ccwu.cc/970576664
+#EXTINF:-1 tvg-id="利物浦VS托特纳姆热刺" tvg-name="英超 利物浦VS托特纳姆热刺 全场回放（洪荒） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 利物浦VS托特纳姆热刺 全场回放（洪荒） 01:15
+https://1905.wdnas.ccwu.cc/970573385
+#EXTINF:-1 tvg-id="利物浦VS托特纳姆热刺" tvg-name="英超 利物浦VS托特纳姆热刺 全场回放（AI智慧观赛） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 利物浦VS托特纳姆热刺 全场回放（AI智慧观赛） 01:15
+https://1905.wdnas.ccwu.cc/970573597
+#EXTINF:-1 tvg-id="奥萨苏纳VS比利亚雷亚尔" tvg-name="西甲 奥萨苏纳VS比利亚雷亚尔 全场回放（李霄） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 奥萨苏纳VS比利亚雷亚尔 全场回放（李霄） 01:15
+https://1905.wdnas.ccwu.cc/970573386
+#EXTINF:-1 tvg-id="RB莱比锡VS多特蒙德" tvg-name="德甲 RB莱比锡VS多特蒙德 全场回放（沈云怡、秦游夏） 01:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 RB莱比锡VS多特蒙德 全场回放（沈云怡、秦游夏） 01:15
+https://1905.wdnas.ccwu.cc/970573836
+#EXTINF:-1 tvg-id="大翻盘！普列戈金球盘2-0索卡霍博肯" tvg-name="乒乓球欧冠 大翻盘！普列戈金球盘2-0索卡霍博肯 全场回放（李柯鑫） 02:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 大翻盘！普列戈金球盘2-0索卡霍博肯 全场回放（李柯鑫） 02:00
+https://1905.wdnas.ccwu.cc/970578187
+#EXTINF:-1 tvg-id="大翻盘！普列戈金球盘2-0索卡霍博肯" tvg-name="乒乓球欧冠 大翻盘！普列戈金球盘2-0索卡霍博肯 全场回放 02:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 大翻盘！普列戈金球盘2-0索卡霍博肯 全场回放 02:00
+https://1905.wdnas.ccwu.cc/970580887
+#EXTINF:-1 tvg-id="约翰·希金斯VS吴宜泽" tvg-name="斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（杨江源） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（杨江源） 03:00
+https://1905.wdnas.ccwu.cc/970579163
+#EXTINF:-1 tvg-id="约翰·希金斯VS吴宜泽" tvg-name="斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（麦特威） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（麦特威） 03:00
+https://1905.wdnas.ccwu.cc/970579212
+#EXTINF:-1 tvg-id="约翰·希金斯VS吴宜泽" tvg-name="斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（AI智慧观赛） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（AI智慧观赛） 03:00
+https://1905.wdnas.ccwu.cc/970585574
+#EXTINF:-1 tvg-id="约翰·希金斯VS吴宜泽" tvg-name="斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（赛场原声） 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 约翰·希金斯VS吴宜泽 【回放】约翰·希金斯5-6吴宜泽（赛场原声） 03:00
+https://1905.wdnas.ccwu.cc/970585773
+#EXTINF:-1 tvg-id="罗马VS尤文图斯" tvg-name="意甲 罗马VS尤文图斯 全场回放（孙雨轩、刘腾） 03:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 罗马VS尤文图斯 全场回放（孙雨轩、刘腾） 03:30
+https://1905.wdnas.ccwu.cc/970577259
+#EXTINF:-1 tvg-id="巴塞罗那VS皇家社会" tvg-name="西甲 巴塞罗那VS皇家社会 全场回放（张昊泽、李欣） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 巴塞罗那VS皇家社会 全场回放（张昊泽、李欣） 03:55
+https://1905.wdnas.ccwu.cc/970577726
+#EXTINF:-1 tvg-id="巴塞罗那VS皇家社会" tvg-name="西甲 巴塞罗那VS皇家社会 全场回放（智能解说） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 巴塞罗那VS皇家社会 全场回放（智能解说） 03:55
+https://1905.wdnas.ccwu.cc/970578020
+#EXTINF:-1 tvg-id="巴塞罗那VS皇家社会" tvg-name="西甲 巴塞罗那VS皇家社会 全场回放（AI智慧观赛） 03:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 巴塞罗那VS皇家社会 全场回放（AI智慧观赛） 03:55
+https://1905.wdnas.ccwu.cc/970577709
+#EXTINF:-1 tvg-id="黄蜂VS开拓者" tvg-name="NBA 黄蜂VS开拓者 全场回放（王冠证、郭维盛、魏欣怡） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 黄蜂VS开拓者 全场回放（王冠证、郭维盛、魏欣怡） 06:55
+https://1905.wdnas.ccwu.cc/970583579
+#EXTINF:-1 tvg-id="黄蜂VS开拓者" tvg-name="NBA 黄蜂VS开拓者 全场回放（邢晨） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 黄蜂VS开拓者 全场回放（邢晨） 06:55
+https://1905.wdnas.ccwu.cc/970583515
+#EXTINF:-1 tvg-id="黄蜂VS开拓者" tvg-name="NBA 黄蜂VS开拓者 全场回放（英文原声） 06:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 黄蜂VS开拓者 全场回放（英文原声） 06:55
+https://1905.wdnas.ccwu.cc/970583437
+#EXTINF:-1 tvg-id="2026广汽丰田广州马拉松赛" tvg-name="逐马计划 2026广汽丰田广州马拉松赛 2026广汽丰田广州马拉松赛全场回放（赛场原声） 06:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/9/28/1000000011111066d90b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",逐马计划 2026广汽丰田广州马拉松赛 2026广汽丰田广州马拉松赛全场回放（赛场原声） 06:45
+https://1905.wdnas.ccwu.cc/970589173
+#EXTINF:-1 tvg-id="2026君乐宝江门马拉松赛" tvg-name="马拉松系列赛 2026君乐宝江门马拉松赛 2026君乐宝江门马拉松赛全场回放（赛场原声） 06:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/4/12/1000000010301069e12a.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",马拉松系列赛 2026君乐宝江门马拉松赛 2026君乐宝江门马拉松赛全场回放（赛场原声） 06:45
+https://1905.wdnas.ccwu.cc/970588510
+#EXTINF:-1 tvg-id="2026深圳南山半程马拉松" tvg-name="逐马计划 2026深圳南山半程马拉松 2026深圳南山半程马拉松全场回放（官方解说） 07:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/9/28/1000000011111066d90b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",逐马计划 2026深圳南山半程马拉松 2026深圳南山半程马拉松全场回放（官方解说） 07:15
+https://1905.wdnas.ccwu.cc/970587087
+#EXTINF:-1 tvg-id="2026汕头马拉松" tvg-name="马拉松系列赛 2026汕头马拉松 2026汕头马拉松全场回放（赛场原声） 07:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/4/12/1000000010301069e12a.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",马拉松系列赛 2026汕头马拉松 2026汕头马拉松全场回放（赛场原声） 07:15
+https://1905.wdnas.ccwu.cc/970588378
+#EXTINF:-1 tvg-id="2026特步厦门环东半程马拉松" tvg-name="马拉松系列赛 2026特步厦门环东半程马拉松 2026特步厦门环东半程马拉松全场回放（官方解说） 07:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/4/12/1000000010301069e12a.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",马拉松系列赛 2026特步厦门环东半程马拉松 2026特步厦门环东半程马拉松全场回放（官方解说） 07:15
+https://1905.wdnas.ccwu.cc/970584245
+#EXTINF:-1 tvg-id="2026南宁马拉松" tvg-name="跑步系列赛 2026南宁马拉松 2026广西北部湾银行.南宁马拉松全场回放（官方解说） 07:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/4/10000000157810680041.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",跑步系列赛 2026南宁马拉松 2026广西北部湾银行.南宁马拉松全场回放（官方解说） 07:30
+https://1905.wdnas.ccwu.cc/970590026
+#EXTINF:-1 tvg-id="老鹰VS魔术" tvg-name="NBA 老鹰VS魔术 全场回放（刘沛元） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 老鹰VS魔术 全场回放（刘沛元） 07:55
+https://1905.wdnas.ccwu.cc/970586506
+#EXTINF:-1 tvg-id="老鹰VS魔术" tvg-name="NBA 老鹰VS魔术 全场回放（英文原声） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 老鹰VS魔术 全场回放（英文原声） 07:55
+https://1905.wdnas.ccwu.cc/970586537
+#EXTINF:-1 tvg-id="环云南国际公路自行车赛-大理站" tvg-name="中国自行车运动协会系列赛 环云南国际公路自行车赛-大理站 2026“环云南”国际公路自行车赛大理站全场回放（官方解说） 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/6/25/100000001499106b6db1.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",中国自行车运动协会系列赛 环云南国际公路自行车赛-大理站 2026“环云南”国际公路自行车赛大理站全场回放（官方解说） 08:00
+https://1905.wdnas.ccwu.cc/970591003
+#EXTINF:-1 tvg-id="独行侠VS公牛" tvg-name="NBA 独行侠VS公牛 全场回放（李嘉伟） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 独行侠VS公牛 全场回放（李嘉伟） 08:55
+https://1905.wdnas.ccwu.cc/970586740
+#EXTINF:-1 tvg-id="独行侠VS公牛" tvg-name="NBA 独行侠VS公牛 全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 独行侠VS公牛 全场回放（英文原声） 08:55
+https://1905.wdnas.ccwu.cc/970586743
+#EXTINF:-1 tvg-id="分站赛·安徽全椒站Day2" tvg-name="江湖狂想·咪咕自制垂钓IP 分站赛·安徽全椒站Day2 2026江湖狂想·咪咕自制垂钓分站赛·安徽全椒站Day2全场回放（官方解说）#江湖狂想 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/25/100000001575106d077e.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",江湖狂想·咪咕自制垂钓IP 分站赛·安徽全椒站Day2 2026江湖狂想·咪咕自制垂钓分站赛·安徽全椒站Day2全场回放（官方解说）#江湖狂想 09:00
+https://1905.wdnas.ccwu.cc/970591154
+#EXTINF:-1 tvg-id="中国田径协会10公里精英赛总决赛眉山" tvg-name="逐马计划 中国田径协会10公里精英赛总决赛眉山 2026中国田径协会10公里精英赛总决赛（眉山）全场回放（赛场原声） 08:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/9/28/1000000011111066d90b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",逐马计划 中国田径协会10公里精英赛总决赛眉山 2026中国田径协会10公里精英赛总决赛（眉山）全场回放（赛场原声） 08:45
+https://1905.wdnas.ccwu.cc/970587745
+#EXTINF:-1 tvg-id="全国自由式滑雪空中技巧青少年锦标赛" tvg-name="滑雪系列赛 全国自由式滑雪空中技巧青少年锦标赛 26/27赛季全国自由式滑雪空中技巧青少年锦标赛Day3全场回放（官方解说） 09:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",滑雪系列赛 全国自由式滑雪空中技巧青少年锦标赛 26/27赛季全国自由式滑雪空中技巧青少年锦标赛Day3全场回放（官方解说） 09:00
+https://1905.wdnas.ccwu.cc/970587933
+#EXTINF:-1 tvg-id="奇马耶夫摔跤6连胜 尼卡尔技优罗梅罗" tvg-name="RAF 奇马耶夫摔跤6连胜 尼卡尔技优罗梅罗 全场回放（陈瑞阳） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/23/100000001597106629a3.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",RAF 奇马耶夫摔跤6连胜 尼卡尔技优罗梅罗 全场回放（陈瑞阳） 08:55
+https://1905.wdnas.ccwu.cc/970588133
+#EXTINF:-1 tvg-id="奇马耶夫摔跤6连胜 尼卡尔技优罗梅罗" tvg-name="RAF 奇马耶夫摔跤6连胜 尼卡尔技优罗梅罗 RAF16：奇马耶夫VS埃文斯全场回放（英文原声） 08:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/23/100000001597106629a3.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",RAF 奇马耶夫摔跤6连胜 尼卡尔技优罗梅罗 RAF16：奇马耶夫VS埃文斯全场回放（英文原声） 08:55
+https://1905.wdnas.ccwu.cc/970590940
+#EXTINF:-1 tvg-id="NBA精彩重播：湖人vs掘金" tvg-name="NBA经典赛事 NBA精彩重播：湖人vs掘金 全场回放（蔡凯臣、苏群、霍楠、秋童） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA经典赛事 NBA精彩重播：湖人vs掘金 全场回放（蔡凯臣、苏群、霍楠、秋童） 18:00
+https://1905.wdnas.ccwu.cc/970588264
+#EXTINF:-1 tvg-id="掘金VS湖人" tvg-name="NBA 掘金VS湖人 全场回放（粤语） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 掘金VS湖人 全场回放（粤语） 09:30
+https://1905.wdnas.ccwu.cc/970588289
+#EXTINF:-1 tvg-id="掘金VS湖人" tvg-name="NBA 掘金VS湖人 全场回放（闽南语） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 掘金VS湖人 全场回放（闽南语） 09:30
+https://1905.wdnas.ccwu.cc/970588291
+#EXTINF:-1 tvg-id="掘金VS湖人" tvg-name="NBA 掘金VS湖人 全场回放（英文原声） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 掘金VS湖人 全场回放（英文原声） 09:30
+https://1905.wdnas.ccwu.cc/970588431
+#EXTINF:-1 tvg-id="掘金VS湖人" tvg-name="NBA 掘金VS湖人 全场回放（智能字幕） 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",NBA 掘金VS湖人 全场回放（智能字幕） 09:30
+https://1905.wdnas.ccwu.cc/970588436
+#EXTINF:-1 tvg-id="第五届高尔夫尊中国公开赛 决赛轮" tvg-name="高尔夫尊中国公开赛 第五届高尔夫尊中国公开赛 决赛轮 2026高尔夫尊中国公开赛Day4全场回放（赛场原声） 10:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/14/100000001613106111f3.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",高尔夫尊中国公开赛 第五届高尔夫尊中国公开赛 决赛轮 2026高尔夫尊中国公开赛Day4全场回放（赛场原声） 10:50
+https://1905.wdnas.ccwu.cc/970594791
+#EXTINF:-1 tvg-id="大阪埃维萨VS宇都宫皇者" tvg-name="日本B联赛 大阪埃维萨VS宇都宫皇者 全场回放（赛场原声） 11:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 大阪埃维萨VS宇都宫皇者 全场回放（赛场原声） 11:05
+https://1905.wdnas.ccwu.cc/970590127
+#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 莱巴金娜" tvg-name="美国网球公开赛 精彩回顾：萨巴伦卡 vs 莱巴金娜 【回放】萨巴伦卡1-2莱巴金娜（邱超、李宁） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",美国网球公开赛 精彩回顾：萨巴伦卡 vs 莱巴金娜 【回放】萨巴伦卡1-2莱巴金娜（邱超、李宁） 12:00
+https://1905.wdnas.ccwu.cc/967558801
+#EXTINF:-1 tvg-id="23-24赛季第4轮 辽粤大战" tvg-name="CBA经典赛事 23-24赛季第4轮 辽粤大战 全场回放（杨健、苏群、李根、金佳悦） 13:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 23-24赛季第4轮 辽粤大战 全场回放（杨健、苏群、李根、金佳悦） 13:00
+https://1905.wdnas.ccwu.cc/879585480
+#EXTINF:-1 tvg-id="北海道风神VS川崎雷霆勇者" tvg-name="日本B联赛 北海道风神VS川崎雷霆勇者 全场回放（赛场原声） 13:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 北海道风神VS川崎雷霆勇者 全场回放（赛场原声） 13:05
+https://1905.wdnas.ccwu.cc/970591371
 #EXTINF:-1 tvg-id="千叶阿尔提里VS滋贺湖星" tvg-name="日本B联赛 千叶阿尔提里VS滋贺湖星 全场回放（赛场原声） 13:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 千叶阿尔提里VS滋贺湖星 全场回放（赛场原声） 13:05
-https://1905.wdnas.ccwu.cc/970553047
+https://1905.wdnas.ccwu.cc/970593048
+#EXTINF:-1 tvg-id="千叶喷射机VS横滨海盗" tvg-name="日本B联赛 千叶喷射机VS横滨海盗 全场回放（赛场原声） 13:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 千叶喷射机VS横滨海盗 全场回放（赛场原声） 13:05
+https://1905.wdnas.ccwu.cc/970591289
+#EXTINF:-1 tvg-id="富山松鸡VS长崎维尔卡" tvg-name="日本B联赛 富山松鸡VS长崎维尔卡 全场回放（赛场原声） 13:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 富山松鸡VS长崎维尔卡 全场回放（赛场原声） 13:05
+https://1905.wdnas.ccwu.cc/970592219
 #EXTINF:-1 tvg-id="广岛蜻蜓VS信州勇士" tvg-name="日本B联赛 广岛蜻蜓VS信州勇士 全场回放（赛场原声） 13:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 广岛蜻蜓VS信州勇士 全场回放（赛场原声） 13:05
-https://1905.wdnas.ccwu.cc/970562118
+https://1905.wdnas.ccwu.cc/970591990
 #EXTINF:-1 tvg-id="佐贺气球人VS京都汉纳利兹" tvg-name="日本B联赛 佐贺气球人VS京都汉纳利兹 全场回放（赛场原声） 13:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 佐贺气球人VS京都汉纳利兹 全场回放（赛场原声） 13:05
-https://1905.wdnas.ccwu.cc/970562104
-#EXTINF:-1 tvg-id="阿坝州雪山雄鹰队VS凉山好医生队" tvg-name="川超 阿坝州雪山雄鹰队VS凉山好医生队 全场回放 13:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",川超 阿坝州雪山雄鹰队VS凉山好医生队 全场回放 13:30
-https://1905.wdnas.ccwu.cc/970553984
-#EXTINF:-1 tvg-id="三远新凤凰VS名古屋钻石海豚" tvg-name="日本B联赛 三远新凤凰VS名古屋钻石海豚 全场回放（赛场原声） 14:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 三远新凤凰VS名古屋钻石海豚 全场回放（赛场原声） 14:00
-https://1905.wdnas.ccwu.cc/970554684
-#EXTINF:-1 tvg-id="北海道风神VS川崎雷霆勇者" tvg-name="日本B联赛 北海道风神VS川崎雷霆勇者 全场回放（赛场原声） 14:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 北海道风神VS川崎雷霆勇者 全场回放（赛场原声） 14:05
-https://1905.wdnas.ccwu.cc/970554463
-#EXTINF:-1 tvg-id="茨城机器人VS秋田北部喜悦" tvg-name="日本B联赛 茨城机器人VS秋田北部喜悦 全场回放（赛场原声） 14:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 茨城机器人VS秋田北部喜悦 全场回放（赛场原声） 14:05
-https://1905.wdnas.ccwu.cc/970554688
-#EXTINF:-1 tvg-id="群马雷鹤VS东京太阳摇滚" tvg-name="日本B联赛 群马雷鹤VS东京太阳摇滚 全场回放（赛场原声） 14:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 群马雷鹤VS东京太阳摇滚 全场回放（赛场原声） 14:05
-https://1905.wdnas.ccwu.cc/970554454
-#EXTINF:-1 tvg-id="运动员的双面人生——吴向东对谈田亮" tvg-name="逐马计划 运动员的双面人生——吴向东对谈田亮 2026逐马计划：运动员的双面人生——吴向东对谈田亮全场回放（赛场原声） 14:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/9/28/1000000011111066d90b.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",逐马计划 运动员的双面人生——吴向东对谈田亮 2026逐马计划：运动员的双面人生——吴向东对谈田亮全场回放（赛场原声） 14:15
-https://1905.wdnas.ccwu.cc/970551314
-#EXTINF:-1 tvg-id="男足 U16/3-4名 广东vs山东" tvg-name="全国青少年三大球运动会 男足 U16/3-4名 广东vs山东 2026全国青少年三大球运动会男足U16/3-4名排位赛全场回放：广东3:1山东（赛场原声） 14:50" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",全国青少年三大球运动会 男足 U16/3-4名 广东vs山东 2026全国青少年三大球运动会男足U16/3-4名排位赛全场回放：广东3:1山东（赛场原声） 14:50
-https://1905.wdnas.ccwu.cc/970554520
-#EXTINF:-1 tvg-id="男足 U16/7-8名 重庆vs浙江" tvg-name="全国青少年三大球运动会 男足 U16/7-8名 重庆vs浙江 2026全国青少年三大球运动会男足U16/7-8名排位赛全场回放：重庆2:2浙江（点球2:4）（赛场原声） 14:50" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",全国青少年三大球运动会 男足 U16/7-8名 重庆vs浙江 2026全国青少年三大球运动会男足U16/7-8名排位赛全场回放：重庆2:2浙江（点球2:4）（赛场原声） 14:50
-https://1905.wdnas.ccwu.cc/970554793
-#EXTINF:-1 tvg-id="永劫无间世界冠军赛决赛Day2" tvg-name="永劫无间世界冠军赛 永劫无间世界冠军赛决赛Day2 【全场回放】2026永劫无间世界冠军赛决赛Day2（官方解说） 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",永劫无间世界冠军赛 永劫无间世界冠军赛决赛Day2 【全场回放】2026永劫无间世界冠军赛决赛Day2（官方解说） 15:00
-https://1905.wdnas.ccwu.cc/970573662
-#EXTINF:-1 tvg-id="决赛第二轮" tvg-name="中国乒乓球城市联赛 决赛第二轮 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/12/100000000209106ff653.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",中国乒乓球城市联赛 决赛第二轮 全场回放 15:30
-https://1905.wdnas.ccwu.cc/970554678
-#EXTINF:-1 tvg-id="海口VS临高" tvg-name="琼超 海口VS临高 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 海口VS临高 全场回放 15:30
-https://1905.wdnas.ccwu.cc/970554976
-#EXTINF:-1 tvg-id="三亚VS陵水" tvg-name="琼超 三亚VS陵水 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 三亚VS陵水 全场回放 15:30
-https://1905.wdnas.ccwu.cc/970555120
-#EXTINF:-1 tvg-id="三沙VS万宁" tvg-name="琼超 三沙VS万宁 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 三沙VS万宁 全场回放 15:30
-https://1905.wdnas.ccwu.cc/970554934
-#EXTINF:-1 tvg-id="昌江VS乐东" tvg-name="琼超 昌江VS乐东 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 昌江VS乐东 全场回放 15:30
-https://1905.wdnas.ccwu.cc/970555814
-#EXTINF:-1 tvg-id="21-22赛季第22轮 辽粤大战" tvg-name="CBA经典赛事 21-22赛季第22轮 辽粤大战 全场回放（李天宇、陈正昊、刘炜、魏欣怡） 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 21-22赛季第22轮 辽粤大战 全场回放（李天宇、陈正昊、刘炜、魏欣怡） 15:30
-https://1905.wdnas.ccwu.cc/721330866
-#EXTINF:-1 tvg-id="东京电击VS仙台89人" tvg-name="日本B联赛 东京电击VS仙台89人 全场回放（赛场原声） 16:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 东京电击VS仙台89人 全场回放（赛场原声） 16:05
-https://1905.wdnas.ccwu.cc/970555929
-#EXTINF:-1 tvg-id="精彩回顾：蒂亚福 vs 谢尔顿" tvg-name="美国网球公开赛 精彩回顾：蒂亚福 vs 谢尔顿 【回放】蒂亚福1-3谢尔顿（鸿昆、胡力涛） 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",美国网球公开赛 精彩回顾：蒂亚福 vs 谢尔顿 【回放】蒂亚福1-3谢尔顿（鸿昆、胡力涛） 17:00
-https://1905.wdnas.ccwu.cc/967520248
-#EXTINF:-1 tvg-id="琉球黄金帝王VS神户鹳鸟" tvg-name="日本B联赛 琉球黄金帝王VS神户鹳鸟 全场回放（赛场原声） 17:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 琉球黄金帝王VS神户鹳鸟 全场回放（赛场原声） 17:05
-https://1905.wdnas.ccwu.cc/970556725
-#EXTINF:-1 tvg-id="开幕式+男足 U16/决赛 上海vs江苏" tvg-name="全国青少年三大球运动会 开幕式+男足 U16/决赛 上海vs江苏 2026全国青少年三大球运动会开幕式全场回放 18:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",全国青少年三大球运动会 开幕式+男足 U16/决赛 上海vs江苏 2026全国青少年三大球运动会开幕式全场回放 18:20
-https://1905.wdnas.ccwu.cc/970556398
-#EXTINF:-1 tvg-id="开幕式+男足 U16/决赛 上海vs江苏" tvg-name="全国青少年三大球运动会 开幕式+男足 U16/决赛 上海vs江苏 2026全国青少年三大球运动会男足U16/决赛全场回放：上海0:0江苏（点球4:2）（赛场原声） 18:20" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",全国青少年三大球运动会 开幕式+男足 U16/决赛 上海vs江苏 2026全国青少年三大球运动会男足U16/决赛全场回放：上海0:0江苏（点球4:2）（赛场原声） 18:20
-https://1905.wdnas.ccwu.cc/970569016
-#EXTINF:-1 tvg-id="自贡灯城燊龙队VS广安板楯蛮队" tvg-name="川超 自贡灯城燊龙队VS广安板楯蛮队 全场回放 18:35" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",川超 自贡灯城燊龙队VS广安板楯蛮队 全场回放 18:35
-https://1905.wdnas.ccwu.cc/970565462
-#EXTINF:-1 tvg-id="绵阳九洲长虹队VS攀枝花阳光钢城队" tvg-name="川超 绵阳九洲长虹队VS攀枝花阳光钢城队 全场回放 18:35" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",川超 绵阳九洲长虹队VS攀枝花阳光钢城队 全场回放 18:35
-https://1905.wdnas.ccwu.cc/970569092
-#EXTINF:-1 tvg-id="成都锦城队VS眉山射天狼队" tvg-name="川超 成都锦城队VS眉山射天狼队 全场回放 18:35" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",川超 成都锦城队VS眉山射天狼队 全场回放 18:35
-https://1905.wdnas.ccwu.cc/970567502
-#EXTINF:-1 tvg-id="遂宁沱牌舍得队VS德阳重装队" tvg-name="川超 遂宁沱牌舍得队VS德阳重装队 全场回放 18:35" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001331106965f8.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",川超 遂宁沱牌舍得队VS德阳重装队 全场回放 18:35
-https://1905.wdnas.ccwu.cc/970568465
-#EXTINF:-1 tvg-id="男足 U16/5-6名 贵州vs四川" tvg-name="全国青少年三大球运动会 男足 U16/5-6名 贵州vs四川 2026全国青少年三大球运动会男足U16/5-6名排位赛全场回放：贵州3:2四川（赛场原声） 18:50" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",全国青少年三大球运动会 男足 U16/5-6名 贵州vs四川 2026全国青少年三大球运动会男足U16/5-6名排位赛全场回放：贵州3:2四川（赛场原声） 18:50
-https://1905.wdnas.ccwu.cc/970560064
-#EXTINF:-1 tvg-id="大连文体旅VS新疆天山" tvg-name="WCBA 大连文体旅VS新疆天山 全场回放（官方解说） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 大连文体旅VS新疆天山 全场回放（官方解说） 19:20
-https://1905.wdnas.ccwu.cc/970564817
-#EXTINF:-1 tvg-id="大连文体旅VS新疆天山" tvg-name="WCBA 大连文体旅VS新疆天山 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 大连文体旅VS新疆天山 全场回放（赛场原声） 19:20
-https://1905.wdnas.ccwu.cc/970562601
-#EXTINF:-1 tvg-id="合肥文旅VS广东奥普特" tvg-name="WCBA 合肥文旅VS广东奥普特 全场回放（官方解说） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 合肥文旅VS广东奥普特 全场回放（官方解说） 19:20
-https://1905.wdnas.ccwu.cc/970562770
-#EXTINF:-1 tvg-id="合肥文旅VS广东奥普特" tvg-name="WCBA 合肥文旅VS广东奥普特 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 合肥文旅VS广东奥普特 全场回放（赛场原声） 19:20
-https://1905.wdnas.ccwu.cc/970562186
-#EXTINF:-1 tvg-id="河南豫光金铅VS石家庄英励" tvg-name="WCBA 河南豫光金铅VS石家庄英励 全场回放（官方解说） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 河南豫光金铅VS石家庄英励 全场回放（官方解说） 19:20
-https://1905.wdnas.ccwu.cc/970566414
-#EXTINF:-1 tvg-id="河南豫光金铅VS石家庄英励" tvg-name="WCBA 河南豫光金铅VS石家庄英励 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 河南豫光金铅VS石家庄英励 全场回放（赛场原声） 19:20
-https://1905.wdnas.ccwu.cc/970563810
-#EXTINF:-1 tvg-id="江苏南钢VS山西竹叶青酒" tvg-name="WCBA 江苏南钢VS山西竹叶青酒 全场回放（官方解说） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 江苏南钢VS山西竹叶青酒 全场回放（官方解说） 19:20
-https://1905.wdnas.ccwu.cc/970566969
-#EXTINF:-1 tvg-id="江苏南钢VS山西竹叶青酒" tvg-name="WCBA 江苏南钢VS山西竹叶青酒 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 江苏南钢VS山西竹叶青酒 全场回放（赛场原声） 19:20
-https://1905.wdnas.ccwu.cc/970562932
-#EXTINF:-1 tvg-id="福建晋江文旅VS浙江稠州金租" tvg-name="CBA 福建晋江文旅VS浙江稠州金租 全场回放（庄宁宇、刘炜） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 福建晋江文旅VS浙江稠州金租 全场回放（庄宁宇、刘炜） 19:25
-https://1905.wdnas.ccwu.cc/970560329
-#EXTINF:-1 tvg-id="福建晋江文旅VS浙江稠州金租" tvg-name="CBA 福建晋江文旅VS浙江稠州金租 全场回放（洪荒） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 福建晋江文旅VS浙江稠州金租 全场回放（洪荒） 19:25
-https://1905.wdnas.ccwu.cc/970560084
-#EXTINF:-1 tvg-id="福建晋江文旅VS浙江稠州金租" tvg-name="CBA 福建晋江文旅VS浙江稠州金租 全场回放（金哲豪） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 福建晋江文旅VS浙江稠州金租 全场回放（金哲豪） 19:25
-https://1905.wdnas.ccwu.cc/970560199
-#EXTINF:-1 tvg-id="福建晋江文旅VS浙江稠州金租" tvg-name="CBA 福建晋江文旅VS浙江稠州金租 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 福建晋江文旅VS浙江稠州金租 全场回放（赛场原声） 19:25
-https://1905.wdnas.ccwu.cc/970560258
-#EXTINF:-1 tvg-id="广东东阳光VS北京控股" tvg-name="CBA 广东东阳光VS北京控股 全场回放（李天宇、陈正昊） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 广东东阳光VS北京控股 全场回放（李天宇、陈正昊） 19:25
-https://1905.wdnas.ccwu.cc/970560504
-#EXTINF:-1 tvg-id="广东东阳光VS北京控股" tvg-name="CBA 广东东阳光VS北京控股 全场回放（吕程、王仕鹏） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 广东东阳光VS北京控股 全场回放（吕程、王仕鹏） 19:25
-https://1905.wdnas.ccwu.cc/970560373
-#EXTINF:-1 tvg-id="广东东阳光VS北京控股" tvg-name="CBA 广东东阳光VS北京控股 全场回放（莫俊祺） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 广东东阳光VS北京控股 全场回放（莫俊祺） 19:25
-https://1905.wdnas.ccwu.cc/970560243
-#EXTINF:-1 tvg-id="广东东阳光VS北京控股" tvg-name="CBA 广东东阳光VS北京控股 全场回放（周赫） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 广东东阳光VS北京控股 全场回放（周赫） 19:25
-https://1905.wdnas.ccwu.cc/970560266
-#EXTINF:-1 tvg-id="广东东阳光VS北京控股" tvg-name="CBA 广东东阳光VS北京控股 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 广东东阳光VS北京控股 全场回放（赛场原声） 19:25
-https://1905.wdnas.ccwu.cc/970567639
-#EXTINF:-1 tvg-id="浙江浙商证券VS四川锦城" tvg-name="CBA 浙江浙商证券VS四川锦城 全场回放（寇逸豪） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 浙江浙商证券VS四川锦城 全场回放（寇逸豪） 19:25
-https://1905.wdnas.ccwu.cc/970559430
-#EXTINF:-1 tvg-id="浙江浙商证券VS四川锦城" tvg-name="CBA 浙江浙商证券VS四川锦城 全场回放（赵天熠） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 浙江浙商证券VS四川锦城 全场回放（赵天熠） 19:25
-https://1905.wdnas.ccwu.cc/970559622
-#EXTINF:-1 tvg-id="浙江浙商证券VS四川锦城" tvg-name="CBA 浙江浙商证券VS四川锦城 全场回放（字诚） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 浙江浙商证券VS四川锦城 全场回放（字诚） 19:25
-https://1905.wdnas.ccwu.cc/970559470
-#EXTINF:-1 tvg-id="浙江浙商证券VS四川锦城" tvg-name="CBA 浙江浙商证券VS四川锦城 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 浙江浙商证券VS四川锦城 全场回放（赛场原声） 19:25
-https://1905.wdnas.ccwu.cc/970563538
-#EXTINF:-1 tvg-id="琼中VS五指山" tvg-name="琼超 琼中VS五指山 全场回放 19:35" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 琼中VS五指山 全场回放 19:35
-https://1905.wdnas.ccwu.cc/970562922
-#EXTINF:-1 tvg-id="布伦特福德VS纽卡斯尔联" tvg-name="英超 布伦特福德VS纽卡斯尔联 全场回放（林梦鸽） 20:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 布伦特福德VS纽卡斯尔联 全场回放（林梦鸽） 20:15
-https://1905.wdnas.ccwu.cc/970561942
-#EXTINF:-1 tvg-id="布伦特福德VS纽卡斯尔联" tvg-name="英超 布伦特福德VS纽卡斯尔联 全场回放（AI观赛） 20:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 布伦特福德VS纽卡斯尔联 全场回放（AI观赛） 20:15
-https://1905.wdnas.ccwu.cc/970563152
-#EXTINF:-1 tvg-id="布伦特福德VS纽卡斯尔联" tvg-name="英超 布伦特福德VS纽卡斯尔联 全场回放（智能解说） 20:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 布伦特福德VS纽卡斯尔联 全场回放（智能解说） 20:15
-https://1905.wdnas.ccwu.cc/970563239
-#EXTINF:-1 tvg-id="阿斯顿维拉女足VS伦敦城雌狮女足" tvg-name="英女超 阿斯顿维拉女足VS伦敦城雌狮女足 全场回放（魏欣怡） 20:40" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 阿斯顿维拉女足VS伦敦城雌狮女足 全场回放（魏欣怡） 20:40
-https://1905.wdnas.ccwu.cc/970564218
-#EXTINF:-1 tvg-id="阿斯顿维拉女足VS伦敦城雌狮女足" tvg-name="英女超 阿斯顿维拉女足VS伦敦城雌狮女足 全场回放 20:40" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 阿斯顿维拉女足VS伦敦城雌狮女足 全场回放 20:40
-https://1905.wdnas.ccwu.cc/970578102
-#EXTINF:-1 tvg-id="布莱顿女足VS切尔西女足" tvg-name="英女超 布莱顿女足VS切尔西女足 全场回放（刘焕） 20:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 布莱顿女足VS切尔西女足 全场回放（刘焕） 20:30
-https://1905.wdnas.ccwu.cc/970561804
-#EXTINF:-1 tvg-id="布莱顿女足VS切尔西女足" tvg-name="英女超 布莱顿女足VS切尔西女足 全场回放 20:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 布莱顿女足VS切尔西女足 全场回放 20:30
-https://1905.wdnas.ccwu.cc/970561778
-#EXTINF:-1 tvg-id="塞维利亚VS桑坦德竞技" tvg-name="西甲 塞维利亚VS桑坦德竞技 全场回放（张天翼、王宇） 20:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 塞维利亚VS桑坦德竞技 全场回放（张天翼、王宇） 20:45
-https://1905.wdnas.ccwu.cc/970563130
-#EXTINF:-1 tvg-id="塞维利亚VS桑坦德竞技" tvg-name="西甲 塞维利亚VS桑坦德竞技 全场回放（AI观赛） 20:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 塞维利亚VS桑坦德竞技 全场回放（AI观赛） 20:45
-https://1905.wdnas.ccwu.cc/970563118
-#EXTINF:-1 tvg-id="周跃龙VS庞俊旭" tvg-name="斯诺克 周跃龙VS庞俊旭 【回放】周跃龙6-4庞俊旭（罗明阳） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙VS庞俊旭 【回放】周跃龙6-4庞俊旭（罗明阳） 21:00
-https://1905.wdnas.ccwu.cc/970571762
-#EXTINF:-1 tvg-id="周跃龙VS庞俊旭" tvg-name="斯诺克 周跃龙VS庞俊旭 【回放】周跃龙6-4庞俊旭（AI智慧观赛） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙VS庞俊旭 【回放】周跃龙6-4庞俊旭（AI智慧观赛） 21:00
-https://1905.wdnas.ccwu.cc/970577854
-#EXTINF:-1 tvg-id="周跃龙VS庞俊旭" tvg-name="斯诺克 周跃龙VS庞俊旭 【回放】周跃龙6-4庞俊旭（赛场原声） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙VS庞俊旭 【回放】周跃龙6-4庞俊旭（赛场原声） 21:00
-https://1905.wdnas.ccwu.cc/970578242
-#EXTINF:-1 tvg-id="19-20赛季总决赛G3 辽粤大战" tvg-name="CBA经典赛事 19-20赛季总决赛G3 辽粤大战 全场回放（小黑、汪译男、陈正昊） 21:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 19-20赛季总决赛G3 辽粤大战 全场回放（小黑、汪译男、陈正昊） 21:30
-https://1905.wdnas.ccwu.cc/684383152
-#EXTINF:-1 tvg-id="《球你别说了》什么？！老板正在指挥换人！" tvg-name="CBA 《球你别说了》什么？！老板正在指挥换人！ 全场回放 21:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 《球你别说了》什么？！老板正在指挥换人！ 全场回放 21:30
-https://1905.wdnas.ccwu.cc/970562743
-#EXTINF:-1 tvg-id="萨索洛VS帕尔马" tvg-name="意甲 萨索洛VS帕尔马 全场回放（乔迁） 21:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 萨索洛VS帕尔马 全场回放（乔迁） 21:45
-https://1905.wdnas.ccwu.cc/970565577
-#EXTINF:-1 tvg-id="埃尔沃斯贝格VS汉堡" tvg-name="德甲 埃尔沃斯贝格VS汉堡 全场回放（刘洋） 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 埃尔沃斯贝格VS汉堡 全场回放（刘洋） 22:15
-https://1905.wdnas.ccwu.cc/970567113
-#EXTINF:-1 tvg-id="美因茨VS科隆" tvg-name="德甲 美因茨VS科隆 全场回放（刘洪新） 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 美因茨VS科隆 全场回放（刘洪新） 22:15
-https://1905.wdnas.ccwu.cc/970566505
-#EXTINF:-1 tvg-id="奥格斯堡VS帕德博恩" tvg-name="德甲 奥格斯堡VS帕德博恩 全场回放（马延峰） 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 奥格斯堡VS帕德博恩 全场回放（马延峰） 22:15
-https://1905.wdnas.ccwu.cc/970567013
-#EXTINF:-1 tvg-id="勒沃库森VS法兰克福" tvg-name="德甲 勒沃库森VS法兰克福 全场回放（胡小凡、涂远） 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 勒沃库森VS法兰克福 全场回放（胡小凡、涂远） 22:15
-https://1905.wdnas.ccwu.cc/970567734
-#EXTINF:-1 tvg-id="曼城VS赫尔城" tvg-name="英超 曼城VS赫尔城 全场回放（苏东、徐阳、郭小仙儿） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 曼城VS赫尔城 全场回放（苏东、徐阳、郭小仙儿） 22:45
-https://1905.wdnas.ccwu.cc/970569486
-#EXTINF:-1 tvg-id="曼城VS赫尔城" tvg-name="英超 曼城VS赫尔城 全场回放（娄一晨、孙继海、丁伟杰） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 曼城VS赫尔城 全场回放（娄一晨、孙继海、丁伟杰） 22:45
-https://1905.wdnas.ccwu.cc/970572564
-#EXTINF:-1 tvg-id="曼城VS赫尔城" tvg-name="英超 曼城VS赫尔城 全场回放（叶紫辰、梁柏翘） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 曼城VS赫尔城 全场回放（叶紫辰、梁柏翘） 22:45
-https://1905.wdnas.ccwu.cc/970572265
-#EXTINF:-1 tvg-id="曼城VS赫尔城" tvg-name="英超 曼城VS赫尔城 全场回放（AI智慧观赛） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 曼城VS赫尔城 全场回放（AI智慧观赛） 22:45
-https://1905.wdnas.ccwu.cc/970569004
-#EXTINF:-1 tvg-id="曼城VS赫尔城" tvg-name="英超 曼城VS赫尔城 全场回放（智能解说） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 曼城VS赫尔城 全场回放（智能解说） 22:45
-https://1905.wdnas.ccwu.cc/970567983
-#EXTINF:-1 tvg-id="利兹联VS富勒姆" tvg-name="英超 利兹联VS富勒姆 全场回放（兰子非） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 利兹联VS富勒姆 全场回放（兰子非） 22:45
-https://1905.wdnas.ccwu.cc/970568397
-#EXTINF:-1 tvg-id="伯恩茅斯VS考文垂" tvg-name="英超 伯恩茅斯VS考文垂 全场回放（刘焕） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 伯恩茅斯VS考文垂 全场回放（刘焕） 22:45
-https://1905.wdnas.ccwu.cc/970567939
-#EXTINF:-1 tvg-id="伯恩茅斯VS考文垂" tvg-name="英超 伯恩茅斯VS考文垂 全场回放（AI智慧观赛） 22:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/51067f839.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英超 伯恩茅斯VS考文垂 全场回放（AI智慧观赛） 22:45
-https://1905.wdnas.ccwu.cc/970574084
-#EXTINF:-1 tvg-id="瓦伦西亚VS西班牙人" tvg-name="西甲 瓦伦西亚VS西班牙人 全场回放（周楚雄） 23:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 瓦伦西亚VS西班牙人 全场回放（周楚雄） 23:00
-https://1905.wdnas.ccwu.cc/970568998
-#EXTINF:-1 tvg-id="[原画] 一木imhsc-唱见版 · 【吧台叔音】叔音，对，叔音。征集助力官签续签" tvg-name="[原画] 一木imhsc-唱见版 · 【吧台叔音】叔音，对，叔音。征集助力官签续签" tvg-logo="https://i1.hdslb.com/bfs/face/ad9c1c331d66e48b04372f3897b1f3d99e5519e2.jpg" catchup="none" group-title="B站",[原画] 一木imhsc-唱见版 · 【吧台叔音】叔音，对，叔音。征集助力官签续签
-https://1905.wdnas.ccwu.cc/relay/bili-1750970383.m3u8
-#EXTINF:-1 tvg-id="[超清] 老黄游钓中国 · 初来报道，关注一下吧~" tvg-name="[超清] 老黄游钓中国 · 初来报道，关注一下吧~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0672ac499ae3a0f8917e.jpg?v=1797331430892&from=source" catchup="none" group-title="B站",[超清] 老黄游钓中国 · 初来报道，关注一下吧~
-https://1905.wdnas.ccwu.cc/relay/bili-25490398.m3u8
-#EXTINF:-1 tvg-id="[超清] 美食作家王刚R · 店铺直播！" tvg-name="[超清] 美食作家王刚R · 店铺直播！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/231554b4625b597fcd49.jpg?v=1794467170835&from=source" catchup="none" group-title="B站",[超清] 美食作家王刚R · 店铺直播！
-https://1905.wdnas.ccwu.cc/relay/bili-11245894.m3u8
-#EXTINF:-1 tvg-id="[原画] 慢慢XYW · 偏瘫10年零12个月" tvg-name="[原画] 慢慢XYW · 偏瘫10年零12个月" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d01a0eaf22a70f22a5e0.jpg?v=1794125580289&from=source" catchup="none" group-title="B站",[原画] 慢慢XYW · 偏瘫10年零12个月
-https://1905.wdnas.ccwu.cc/relay/bili-23187506.m3u8
-#EXTINF:-1 tvg-id="[超清] 月见兔 · 广州派庄园嘻米鹿漫展" tvg-name="[超清] 月见兔 · 广州派庄园嘻米鹿漫展" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0ffe8d7faaf94ff5255c.jpg?v=1797672427661&from=source" catchup="none" group-title="B站",[超清] 月见兔 · 广州派庄园嘻米鹿漫展
-https://1905.wdnas.ccwu.cc/relay/bili-286893.m3u8
-#EXTINF:-1 tvg-id="[原画] 小尤钱满兜 · 宿舍啵啵" tvg-name="[原画] 小尤钱满兜 · 宿舍啵啵" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/7fde27d0334b4bd23173.jpg?v=1797610202909&from=source" catchup="none" group-title="B站",[原画] 小尤钱满兜 · 宿舍啵啵
-https://1905.wdnas.ccwu.cc/relay/bili-1740577915.m3u8
-#EXTINF:-1 tvg-id="[超清] 杀心成焚酱 · 赛博生存抵御尸潮" tvg-name="[超清] 杀心成焚酱 · 赛博生存抵御尸潮" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6e2dcaffaeae27f90716.jpg?v=1797096932522&from=source" catchup="none" group-title="B站",[超清] 杀心成焚酱 · 赛博生存抵御尸潮
-https://1905.wdnas.ccwu.cc/relay/bili-26122598.m3u8
-#EXTINF:-1 tvg-id="[超清] 一只恶魔妈咪 · 蓝纹章鱼  魔法阿姨" tvg-name="[超清] 一只恶魔妈咪 · 蓝纹章鱼  魔法阿姨" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/753a44605d3f6fcf55f0.jpg?v=1797325478609&from=source" catchup="none" group-title="B站",[超清] 一只恶魔妈咪 · 蓝纹章鱼  魔法阿姨
-https://1905.wdnas.ccwu.cc/relay/bili-1922178818.m3u8
-#EXTINF:-1 tvg-id="[超清] 盖世甜甜 · 最初的神 黑长直甜妹" tvg-name="[超清] 盖世甜甜 · 最初的神 黑长直甜妹" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d0aee4cf2065de4a2e56.jpg?v=1794240620157&from=source" catchup="none" group-title="B站",[超清] 盖世甜甜 · 最初的神 黑长直甜妹
-https://1905.wdnas.ccwu.cc/relay/bili-1892451617.m3u8
-#EXTINF:-1 tvg-id="[超清] 妙呀妙 · 感性主播，第245不断播~" tvg-name="[超清] 妙呀妙 · 感性主播，第245不断播~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/23e8e8da61eb8da0d4e1.jpg?v=1796573410590&from=source" catchup="none" group-title="B站",[超清] 妙呀妙 · 感性主播，第245不断播~
-https://1905.wdnas.ccwu.cc/relay/bili-10498155.m3u8
-#EXTINF:-1 tvg-id="[超清] 热爱cat · 五排出击！" tvg-name="[超清] 热爱cat · 五排出击！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a64f285e1832c3f79f98.jpg?v=1796832608190&from=source" catchup="none" group-title="B站",[超清] 热爱cat · 五排出击！
-https://1905.wdnas.ccwu.cc/relay/bili-1772921202.m3u8
-#EXTINF:-1 tvg-id="[原画] 奶萌小奶糕 · 天津甜橙软妹" tvg-name="[原画] 奶萌小奶糕 · 天津甜橙软妹" tvg-logo="https://i2.hdslb.com/bfs/face/773a189b83a74d3252454d04cb089f7847f95da5.jpg" catchup="none" group-title="B站",[原画] 奶萌小奶糕 · 天津甜橙软妹
-https://1905.wdnas.ccwu.cc/relay/bili-1911881260.m3u8
-#EXTINF:-1 tvg-id="[超清] 瀚林栖年度团队赛 · 翰林栖2026年末团队赛" tvg-name="[超清] 瀚林栖年度团队赛 · 翰林栖2026年末团队赛" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/720109416677693f1ce2.jpg?v=1797557424966&from=source" catchup="none" group-title="B站",[超清] 瀚林栖年度团队赛 · 翰林栖2026年末团队赛
-https://1905.wdnas.ccwu.cc/relay/bili-1887756092.m3u8
-#EXTINF:-1 tvg-id="[超清] 爱-恋季 · 这个团播白天能看吗~" tvg-name="[超清] 爱-恋季 · 这个团播白天能看吗~" tvg-logo="https://i2.hdslb.com/bfs/face/ae15b81163733955ec5bca6bc68896dae714a654.jpg" catchup="none" group-title="B站",[超清] 爱-恋季 · 这个团播白天能看吗~
-https://1905.wdnas.ccwu.cc/relay/bili-1975607694.m3u8
-#EXTINF:-1 tvg-id="[原画] FW-1995 · 天老爷~就没有一个和我对眼的吗" tvg-name="[原画] FW-1995 · 天老爷~就没有一个和我对眼的吗" tvg-logo="https://i2.hdslb.com/bfs/face/121f8399a0c5bf0c00d28093919c13fd597c5667.jpg" catchup="none" group-title="B站",[原画] FW-1995 · 天老爷~就没有一个和我对眼的吗
-https://1905.wdnas.ccwu.cc/relay/bili-1881330727.m3u8
-#EXTINF:-1 tvg-id="[原画] 桃桃枕月 · 热舞跳到全身出汗还在咬牙坚持" tvg-name="[原画] 桃桃枕月 · 热舞跳到全身出汗还在咬牙坚持" tvg-logo="https://i2.hdslb.com/bfs/face/e6de3d0162eef421acedb450ac8bf0830ff5b175.jpg" catchup="none" group-title="B站",[原画] 桃桃枕月 · 热舞跳到全身出汗还在咬牙坚持
-https://1905.wdnas.ccwu.cc/relay/bili-1886949792.m3u8
+https://1905.wdnas.ccwu.cc/970591653
+#EXTINF:-1 tvg-id="经典回顾-年终总决赛 陈雨菲出战" tvg-name="BWF 经典回顾-年终总决赛 陈雨菲出战 26/27赛季英女超第13轮全场回放：利物浦女足1:1水晶宫女足（涂远） 14:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",BWF 经典回顾-年终总决赛 陈雨菲出战 26/27赛季英女超第13轮全场回放：利物浦女足1:1水晶宫女足（涂远） 14:00
+https://1905.wdnas.ccwu.cc/970603235
+#EXTINF:-1 tvg-id="三河海马VS岛根须佐之男魔术" tvg-name="日本B联赛 三河海马VS岛根须佐之男魔术 全场回放（赛场原声） 14:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 三河海马VS岛根须佐之男魔术 全场回放（赛场原声） 14:05
+https://1905.wdnas.ccwu.cc/970591991
+#EXTINF:-1 tvg-id="东京电击VS仙台89人" tvg-name="日本B联赛 东京电击VS仙台89人 全场回放（赛场原声） 14:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/1000000016061067c75b.jpeg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",日本B联赛 东京电击VS仙台89人 全场回放（赛场原声） 14:05
+https://1905.wdnas.ccwu.cc/970592426
+#EXTINF:-1 tvg-id="咪咕3x3石家庄大区赛决赛" tvg-name="咪咕3X3篮球联赛 咪咕3x3石家庄大区赛决赛 2026咪咕3x3篮球联赛石家庄大区赛决赛全场回放（赛场原声） 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/14/10000000156410635321.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",咪咕3X3篮球联赛 咪咕3x3石家庄大区赛决赛 2026咪咕3x3篮球联赛石家庄大区赛决赛全场回放（赛场原声） 15:00
+https://1905.wdnas.ccwu.cc/970603183
+#EXTINF:-1 tvg-id="永劫无间世界冠军赛决赛Day3" tvg-name="永劫无间世界冠军赛 永劫无间世界冠军赛决赛Day3 2026 永劫无间世界冠军赛决赛 Day 3 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/22/1000000015951067768d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",永劫无间世界冠军赛 永劫无间世界冠军赛决赛Day3 2026 永劫无间世界冠军赛决赛 Day 3 15:00
+https://1905.wdnas.ccwu.cc/970403878
+#EXTINF:-1 tvg-id="琼海VS白沙" tvg-name="琼超 琼海VS白沙 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 琼海VS白沙 全场回放 15:30
+https://1905.wdnas.ccwu.cc/970593015
+#EXTINF:-1 tvg-id="澄迈VS屯昌" tvg-name="琼超 澄迈VS屯昌 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 澄迈VS屯昌 全场回放 15:30
+https://1905.wdnas.ccwu.cc/970593119
+#EXTINF:-1 tvg-id="文昌VS定安" tvg-name="琼超 文昌VS定安 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 文昌VS定安 全场回放 15:30
+https://1905.wdnas.ccwu.cc/970593069
+#EXTINF:-1 tvg-id="东方VS保亭" tvg-name="琼超 东方VS保亭 全场回放 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/17/1000000015661067b865.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",琼超 东方VS保亭 全场回放 15:30
+https://1905.wdnas.ccwu.cc/970592751
+#EXTINF:-1 tvg-id="23-24赛季第24轮 辽粤大战" tvg-name="CBA经典赛事 23-24赛季第24轮 辽粤大战 全场回放（杨健、李根、曾令旭、佳依） 15:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 23-24赛季第24轮 辽粤大战 全场回放（杨健、李根、曾令旭、佳依） 15:30
+https://1905.wdnas.ccwu.cc/895824510
+#EXTINF:-1 tvg-id="太原理工大学VS建国大学" tvg-name="亚洲大学生篮球联赛 太原理工大学VS建国大学 全场回放（官方解说） 16:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/8/17/100000001312106e3de6.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",亚洲大学生篮球联赛 太原理工大学VS建国大学 全场回放（官方解说） 16:45
+https://1905.wdnas.ccwu.cc/970595915
+#EXTINF:-1 tvg-id="太原理工大学VS建国大学" tvg-name="亚洲大学生篮球联赛 太原理工大学VS建国大学 全场回放（英文解说） 16:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/8/17/100000001312106e3de6.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",亚洲大学生篮球联赛 太原理工大学VS建国大学 全场回放（英文解说） 16:45
+https://1905.wdnas.ccwu.cc/970595940
+#EXTINF:-1 tvg-id="太原理工大学VS建国大学" tvg-name="亚洲大学生篮球联赛 太原理工大学VS建国大学 全场回放（赛场原声） 16:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/8/17/100000001312106e3de6.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",亚洲大学生篮球联赛 太原理工大学VS建国大学 全场回放（赛场原声） 16:45
+https://1905.wdnas.ccwu.cc/970594243
+#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 谢尔顿" tvg-name="美国网球公开赛 精彩回顾：兹维列夫 vs 谢尔顿 【回放】兹维列夫3-1谢尔顿（刘钟鸣、李宁） 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",美国网球公开赛 精彩回顾：兹维列夫 vs 谢尔顿 【回放】兹维列夫3-1谢尔顿（刘钟鸣、李宁） 17:00
+https://1905.wdnas.ccwu.cc/967596422
+#EXTINF:-1 tvg-id="达科、科祖尔各砍一分助队晋级八强" tvg-name="乒乓球欧冠 达科、科祖尔各砍一分助队晋级八强 全场回放（徐儒叶） 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 达科、科祖尔各砍一分助队晋级八强 全场回放（徐儒叶） 19:00
+https://1905.wdnas.ccwu.cc/970598771
+#EXTINF:-1 tvg-id="达科、科祖尔各砍一分助队晋级八强" tvg-name="乒乓球欧冠 达科、科祖尔各砍一分助队晋级八强 26/27赛季乒乓球欧冠1/8决赛第二回合全场回放：苏赫德纽夫奥利奇兹2-3比亚韦斯托克多（赛场原声） 19:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 达科、科祖尔各砍一分助队晋级八强 26/27赛季乒乓球欧冠1/8决赛第二回合全场回放：苏赫德纽夫奥利奇兹2-3比亚韦斯托克多（赛场原声） 19:00
+https://1905.wdnas.ccwu.cc/970602509
+#EXTINF:-1 tvg-id="佛罗伦萨VS博洛尼亚" tvg-name="意甲 佛罗伦萨VS博洛尼亚 全场回放（张昊泽） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 佛罗伦萨VS博洛尼亚 全场回放（张昊泽） 19:25
+https://1905.wdnas.ccwu.cc/970597846
+#EXTINF:-1 tvg-id="佛罗伦萨VS博洛尼亚" tvg-name="意甲 佛罗伦萨VS博洛尼亚 全场回放（AI智慧观赛） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 佛罗伦萨VS博洛尼亚 全场回放（AI智慧观赛） 19:25
+https://1905.wdnas.ccwu.cc/970597867
+#EXTINF:-1 tvg-id="广西中桂金海VS晋江众腾" tvg-name="WCBA 广西中桂金海VS晋江众腾 全场回放 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 广西中桂金海VS晋江众腾 全场回放 19:20
+https://1905.wdnas.ccwu.cc/970602875
+https://1905.wdnas.ccwu.cc/970603260
+#EXTINF:-1 tvg-id="北京首钢VS浙江稠州银行" tvg-name="WCBA 北京首钢VS浙江稠州银行 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 北京首钢VS浙江稠州银行 全场回放（赛场原声） 19:20
+https://1905.wdnas.ccwu.cc/970601784
+#EXTINF:-1 tvg-id="陕西榆林天泽VS贵州三力" tvg-name="WCBA 陕西榆林天泽VS贵州三力 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 陕西榆林天泽VS贵州三力 全场回放（赛场原声） 19:20
+https://1905.wdnas.ccwu.cc/970601262
+#EXTINF:-1 tvg-id="上海久事VS江苏肯帝亚" tvg-name="CBA 上海久事VS江苏肯帝亚 全场回放（石楷文） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 上海久事VS江苏肯帝亚 全场回放（石楷文） 19:25
+https://1905.wdnas.ccwu.cc/970598325
+#EXTINF:-1 tvg-id="上海久事VS江苏肯帝亚" tvg-name="CBA 上海久事VS江苏肯帝亚 全场回放（张俊卿） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 上海久事VS江苏肯帝亚 全场回放（张俊卿） 19:25
+https://1905.wdnas.ccwu.cc/970598400
+#EXTINF:-1 tvg-id="上海久事VS江苏肯帝亚" tvg-name="CBA 上海久事VS江苏肯帝亚 全场回放（洪超） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 上海久事VS江苏肯帝亚 全场回放（洪超） 19:25
+https://1905.wdnas.ccwu.cc/970598416
+#EXTINF:-1 tvg-id="上海久事VS江苏肯帝亚" tvg-name="CBA 上海久事VS江苏肯帝亚 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 上海久事VS江苏肯帝亚 全场回放（赛场原声） 19:25
+https://1905.wdnas.ccwu.cc/970598679
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS宁波町渥" tvg-name="CBA 青岛崂山啤酒VS宁波町渥 全场回放（姜帆） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 青岛崂山啤酒VS宁波町渥 全场回放（姜帆） 19:25
+https://1905.wdnas.ccwu.cc/970600728
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS宁波町渥" tvg-name="CBA 青岛崂山啤酒VS宁波町渥 全场回放（刘沛元） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 青岛崂山啤酒VS宁波町渥 全场回放（刘沛元） 19:25
+https://1905.wdnas.ccwu.cc/970598188
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS宁波町渥" tvg-name="CBA 青岛崂山啤酒VS宁波町渥 全场回放（林国雄） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 青岛崂山啤酒VS宁波町渥 全场回放（林国雄） 19:25
+https://1905.wdnas.ccwu.cc/970597864
+#EXTINF:-1 tvg-id="青岛崂山啤酒VS宁波町渥" tvg-name="CBA 青岛崂山啤酒VS宁波町渥 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 青岛崂山啤酒VS宁波町渥 全场回放（赛场原声） 19:25
+https://1905.wdnas.ccwu.cc/970602922
+#EXTINF:-1 tvg-id="山东高速VS深圳马可波罗" tvg-name="CBA 山东高速VS深圳马可波罗 全场回放（王冠证、刘炜、郭维盛、王羽希） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 山东高速VS深圳马可波罗 全场回放（王冠证、刘炜、郭维盛、王羽希） 19:25
+https://1905.wdnas.ccwu.cc/970597478
+#EXTINF:-1 tvg-id="山东高速VS深圳马可波罗" tvg-name="CBA 山东高速VS深圳马可波罗 全场回放（罗森） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 山东高速VS深圳马可波罗 全场回放（罗森） 19:25
+https://1905.wdnas.ccwu.cc/970597465
+#EXTINF:-1 tvg-id="山东高速VS深圳马可波罗" tvg-name="CBA 山东高速VS深圳马可波罗 全场回放（李嘉伟） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 山东高速VS深圳马可波罗 全场回放（李嘉伟） 19:25
+https://1905.wdnas.ccwu.cc/970597756
+#EXTINF:-1 tvg-id="山东高速VS深圳马可波罗" tvg-name="CBA 山东高速VS深圳马可波罗 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 山东高速VS深圳马可波罗 全场回放（赛场原声） 19:25
+https://1905.wdnas.ccwu.cc/970597489
+#EXTINF:-1 tvg-id="北京首钢VS辽宁本钢" tvg-name="CBA 北京首钢VS辽宁本钢 全场回放（杨健、刘铁、焦健、佳依） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 北京首钢VS辽宁本钢 全场回放（杨健、刘铁、焦健、佳依） 19:25
+https://1905.wdnas.ccwu.cc/970598230
+#EXTINF:-1 tvg-id="北京首钢VS辽宁本钢" tvg-name="CBA 北京首钢VS辽宁本钢 全场回放（贾磊） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 北京首钢VS辽宁本钢 全场回放（贾磊） 19:25
+https://1905.wdnas.ccwu.cc/970598047
+#EXTINF:-1 tvg-id="北京首钢VS辽宁本钢" tvg-name="CBA 北京首钢VS辽宁本钢 全场回放（哈秋） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 北京首钢VS辽宁本钢 全场回放（哈秋） 19:25
+https://1905.wdnas.ccwu.cc/970598002
+#EXTINF:-1 tvg-id="天津先行者VS长白山恩都里" tvg-name="CBA 天津先行者VS长白山恩都里 全场回放（连睿、周鹏） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 天津先行者VS长白山恩都里 全场回放（连睿、周鹏） 19:25
+https://1905.wdnas.ccwu.cc/970598744
+#EXTINF:-1 tvg-id="天津先行者VS长白山恩都里" tvg-name="CBA 天津先行者VS长白山恩都里 全场回放（房峰浩） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 天津先行者VS长白山恩都里 全场回放（房峰浩） 19:25
+https://1905.wdnas.ccwu.cc/970597658
+#EXTINF:-1 tvg-id="天津先行者VS长白山恩都里" tvg-name="CBA 天津先行者VS长白山恩都里 全场回放（孙锐） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 天津先行者VS长白山恩都里 全场回放（孙锐） 19:25
+https://1905.wdnas.ccwu.cc/970597653
+#EXTINF:-1 tvg-id="天津先行者VS长白山恩都里" tvg-name="CBA 天津先行者VS长白山恩都里 全场回放（赛场原声） 19:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/5a49fc90-e34e-4dfd-9556-3e3895a3fd78.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 天津先行者VS长白山恩都里 全场回放（赛场原声） 19:25
+https://1905.wdnas.ccwu.cc/970599480
+#EXTINF:-1 tvg-id="曼城女足VS埃弗顿女足" tvg-name="英女超 曼城女足VS埃弗顿女足 全场回放（沈云怡） 19:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 曼城女足VS埃弗顿女足 全场回放（沈云怡） 19:45
+https://1905.wdnas.ccwu.cc/970598683
+#EXTINF:-1 tvg-id="查尔顿女足VS阿森纳女足" tvg-name="英女超 查尔顿女足VS阿森纳女足 全场回放（兰子非） 19:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 查尔顿女足VS阿森纳女足 全场回放（兰子非） 19:45
+https://1905.wdnas.ccwu.cc/970598516
+#EXTINF:-1 tvg-id="小弗横扫、雨果3-1 萨尔锁定八强" tvg-name="乒乓球欧冠 小弗横扫、雨果3-1 萨尔锁定八强 全场回放（肖扬） 20:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 小弗横扫、雨果3-1 萨尔锁定八强 全场回放（肖扬） 20:00
+https://1905.wdnas.ccwu.cc/970598410
+#EXTINF:-1 tvg-id="小弗横扫、雨果3-1 萨尔锁定八强" tvg-name="乒乓球欧冠 小弗横扫、雨果3-1 萨尔锁定八强 26/27赛季乒乓球欧冠1/8决赛第二回合全场回放：萨尔布吕肯3-0里尔大都会（赛场原声） 20:00" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/12/78030N0OE8B4.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",乒乓球欧冠 小弗横扫、雨果3-1 萨尔锁定八强 26/27赛季乒乓球欧冠1/8决赛第二回合全场回放：萨尔布吕肯3-0里尔大都会（赛场原声） 20:00
+https://1905.wdnas.ccwu.cc/970602664
+#EXTINF:-1 tvg-id="巴列卡诺VS马拉加" tvg-name="西甲 巴列卡诺VS马拉加 全场回放（鹿中原） 20:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 巴列卡诺VS马拉加 全场回放（鹿中原） 20:45
+https://1905.wdnas.ccwu.cc/970601099
+#EXTINF:-1 tvg-id="周跃龙VS吴宜泽" tvg-name="斯诺克 周跃龙VS吴宜泽 26/27赛季斯诺克苏格兰公开赛决赛第一阶段回放：周跃龙2-6吴宜泽（柏林） 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 周跃龙VS吴宜泽 26/27赛季斯诺克苏格兰公开赛决赛第一阶段回放：周跃龙2-6吴宜泽（柏林） 21:00
+https://1905.wdnas.ccwu.cc/970603243
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970483276" tvg-id="20-21赛季总决赛G2 辽粤大战" tvg-name="CBA经典赛事 20-21赛季总决赛G2 辽粤大战 解说 21:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/c8067363-371e-49f9-8bdb-3e1a18ac0f7d.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA经典赛事 20-21赛季总决赛G2 辽粤大战 解说 21:30
+https://1905.wdnas.ccwu.cc/970483276
+#EXTINF:-1 tvg-id="《球你别说了》这是历史最强首钢吗？" tvg-name="CBA 《球你别说了》这是历史最强首钢吗？ 全场回放 21:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 《球你别说了》这是历史最强首钢吗？ 全场回放 21:30
+https://1905.wdnas.ccwu.cc/970600705
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970482951" tvg-id="都灵VS卡利亚里" tvg-name="意甲 都灵VS卡利亚里 刘焕 21:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 都灵VS卡利亚里 刘焕 21:45
+https://1905.wdnas.ccwu.cc/970482951
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970482946" tvg-id="都灵VS卡利亚里" tvg-name="意甲 都灵VS卡利亚里 赛场原声 21:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/7106d6fbf.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",意甲 都灵VS卡利亚里 赛场原声 21:45
+https://1905.wdnas.ccwu.cc/970482946
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970466742" tvg-id="弗赖堡VS斯图加特" tvg-name="德甲 弗赖堡VS斯图加特 吴子越 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 弗赖堡VS斯图加特 吴子越 22:15
+https://1905.wdnas.ccwu.cc/970466742
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970466790" tvg-id="弗赖堡VS斯图加特" tvg-name="德甲 弗赖堡VS斯图加特 赛场原声 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2021/3/3/610655860.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",德甲 弗赖堡VS斯图加特 赛场原声 22:15
+https://1905.wdnas.ccwu.cc/970466790
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970467256" tvg-id="曼联女足VS托特纳姆热刺女足" tvg-name="英女超 曼联女足VS托特纳姆热刺女足 胡小凡 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 曼联女足VS托特纳姆热刺女足 胡小凡 22:15
+https://1905.wdnas.ccwu.cc/970467256
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970467264" tvg-id="曼联女足VS托特纳姆热刺女足" tvg-name="英女超 曼联女足VS托特纳姆热刺女足 赛场原声 22:15" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/18/100000001333106f7427.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",英女超 曼联女足VS托特纳姆热刺女足 赛场原声 22:15
+https://1905.wdnas.ccwu.cc/970467264
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970467186" tvg-id="塞尔塔VS马德里竞技" tvg-name="西甲 塞尔塔VS马德里竞技 林梦鸽 孙雷 23:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 塞尔塔VS马德里竞技 林梦鸽 孙雷 23:00
+https://1905.wdnas.ccwu.cc/970467186
+#EXTINF:-1 danmaku-url="https://1905.wdnas.ccwu.cc/danmaku/migu/970466635" tvg-id="塞尔塔VS马德里竞技" tvg-name="西甲 塞尔塔VS马德里竞技 赛场原声 23:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",西甲 塞尔塔VS马德里竞技 赛场原声 23:00
+https://1905.wdnas.ccwu.cc/970466635
+#EXTINF:-1 tvg-id="[超清] 战术睡衣 · 曼联不做倒数第一" tvg-name="[超清] 战术睡衣 · 曼联不做倒数第一" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/088322917fadb1f1fd16.jpg?v=1797701197367&from=source" catchup="none" group-title="B站",[超清] 战术睡衣 · 曼联不做倒数第一
+https://1905.wdnas.ccwu.cc/relay/bili-1916507034.m3u8
+#EXTINF:-1 tvg-id="[超清] Mr迷瞪 · 迷住双十二家装节" tvg-name="[超清] Mr迷瞪 · 迷住双十二家装节" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a4b0baa1b99bf22d7f6c.jpg?v=1797643802778&from=source" catchup="none" group-title="B站",[超清] Mr迷瞪 · 迷住双十二家装节
+https://1905.wdnas.ccwu.cc/relay/bili-22491717.m3u8
+#EXTINF:-1 tvg-id="[超清] 王楚淇 · 解说曼联vs阿森纳" tvg-name="[超清] 王楚淇 · 解说曼联vs阿森纳" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d3fcd0207eb1d6e59521.jpg?v=1796487004736&from=source" catchup="none" group-title="B站",[超清] 王楚淇 · 解说曼联vs阿森纳
+https://1905.wdnas.ccwu.cc/relay/bili-24078537.m3u8
+#EXTINF:-1 tvg-id="[超清] 爱足球的谢宇宁 · 阿森纳VS曼联" tvg-name="[超清] 爱足球的谢宇宁 · 阿森纳VS曼联" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e94b961ee4144c24ef09.jpg?v=1797096932522&from=source" catchup="none" group-title="B站",[超清] 爱足球的谢宇宁 · 阿森纳VS曼联
+https://1905.wdnas.ccwu.cc/relay/bili-13937450.m3u8
+#EXTINF:-1 tvg-id="[超清] 真实球迷汇 · 《真实看球》阿森纳VS曼联" tvg-name="[超清] 真实球迷汇 · 《真实看球》阿森纳VS曼联" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/543f05002d0dc61616a8.jpg?v=1797701197367&from=source" catchup="none" group-title="B站",[超清] 真实球迷汇 · 《真实看球》阿森纳VS曼联
+https://1905.wdnas.ccwu.cc/relay/bili-12289362.m3u8
+#EXTINF:-1 tvg-id="[超清] 柔韧杏子 · b站顶流抽象主播" tvg-name="[超清] 柔韧杏子 · b站顶流抽象主播" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8a35aee50293cfbb8842.jpg?v=1797351004062&from=source" catchup="none" group-title="B站",[超清] 柔韧杏子 · b站顶流抽象主播
+https://1905.wdnas.ccwu.cc/relay/bili-1937837095.m3u8
+#EXTINF:-1 tvg-id="[超清] 厂君助眠抽象助眠神 · 睡着算我输" tvg-name="[超清] 厂君助眠抽象助眠神 · 睡着算我输" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0b4c214d1cd5517ebb1d.jpg?v=1797183316747&from=source" catchup="none" group-title="B站",[超清] 厂君助眠抽象助眠神 · 睡着算我输
+https://1905.wdnas.ccwu.cc/relay/bili-31758600.m3u8
+#EXTINF:-1 tvg-id="[超清] 桃园夫特ball · 【桃园相声】阿森纳vs曼联" tvg-name="[超清] 桃园夫特ball · 【桃园相声】阿森纳vs曼联" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5e0926d5fda74c58df50.jpg?v=1797178206326&from=source" catchup="none" group-title="B站",[超清] 桃园夫特ball · 【桃园相声】阿森纳vs曼联
+https://1905.wdnas.ccwu.cc/relay/bili-26797317.m3u8
+#EXTINF:-1 tvg-id="[超清] 余多多Dudu · 太好了，是姐姐" tvg-name="[超清] 余多多Dudu · 太好了，是姐姐" tvg-logo="https://i0.hdslb.com/bfs/garb/3e0f9a62b3a97d69ee420707481b4829dd40e3d4.png" catchup="none" group-title="B站",[超清] 余多多Dudu · 太好了，是姐姐
+https://1905.wdnas.ccwu.cc/relay/bili-22820500.m3u8
+#EXTINF:-1 tvg-id="[原画] 椰椰蛋卷oxO · 比封面好看" tvg-name="[原画] 椰椰蛋卷oxO · 比封面好看" tvg-logo="https://i0.hdslb.com/bfs/face/1b0e393aace68b584ff79c6eddbdc4383e5ace09.jpg" catchup="none" group-title="B站",[原画] 椰椰蛋卷oxO · 比封面好看
+https://1905.wdnas.ccwu.cc/relay/bili-1879290764.m3u8
+#EXTINF:-1 tvg-id="[原画] 爪金金 · 边睡边唱" tvg-name="[原画] 爪金金 · 边睡边唱" tvg-logo="https://i2.hdslb.com/bfs/face/f67682fbd0062a5e46eb7f927fe40434e72f340a.jpg" catchup="none" group-title="B站",[原画] 爪金金 · 边睡边唱
+https://1905.wdnas.ccwu.cc/relay/bili-1746174083.m3u8
+#EXTINF:-1 tvg-id="[原画] 给怡送朵玫瑰吧 · 纯御看着不烧心" tvg-name="[原画] 给怡送朵玫瑰吧 · 纯御看着不烧心" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c8ce99eeeabd27078e44.jpg?v=1791404549237&from=source" catchup="none" group-title="B站",[原画] 给怡送朵玫瑰吧 · 纯御看着不烧心
+https://1905.wdnas.ccwu.cc/relay/bili-1777438756.m3u8
+#EXTINF:-1 tvg-id="[超清] 系福小洁椰 · 没出道成功 来直播!" tvg-name="[超清] 系福小洁椰 · 没出道成功 来直播!" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cff3379d5e0f37581a01.jpg?v=1796227803774&from=source" catchup="none" group-title="B站",[超清] 系福小洁椰 · 没出道成功 来直播!
+https://1905.wdnas.ccwu.cc/relay/bili-1827738185.m3u8
+#EXTINF:-1 tvg-id="[超清] 灌注大白菜20号生日会 · 白菜姐姐开课啦" tvg-name="[超清] 灌注大白菜20号生日会 · 白菜姐姐开课啦" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0360ecd4268e2b9bef2c.webp?v=1797701197367&from=source" catchup="none" group-title="B站",[超清] 灌注大白菜20号生日会 · 白菜姐姐开课啦
+https://1905.wdnas.ccwu.cc/relay/bili-32232237.m3u8
+#EXTINF:-1 tvg-id="[原画] 姜清怡- · 农村 老公开大车的" tvg-name="[原画] 姜清怡- · 农村 老公开大车的" tvg-logo="https://i2.hdslb.com/bfs/face/3da08705e412c979f0e70b6de446532194e55af5.jpg" catchup="none" group-title="B站",[原画] 姜清怡- · 农村 老公开大车的
+https://1905.wdnas.ccwu.cc/relay/bili-1731835377.m3u8
+#EXTINF:-1 tvg-id="[超清] 吃个荔枝8 · 我的才艺xx。本场最大的x喜" tvg-name="[超清] 吃个荔枝8 · 我的才艺xx。本场最大的x喜" tvg-logo="https://i1.hdslb.com/bfs/face/01a5a3ee31b97e644040b847b8ee16787bfdb75c.jpg" catchup="none" group-title="B站",[超清] 吃个荔枝8 · 我的才艺xx。本场最大的x喜
+https://1905.wdnas.ccwu.cc/relay/bili-25796368.m3u8
 #EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c8301cf8822717f3a48e.jpg?v=1797361930037&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
 https://1905.wdnas.ccwu.cc/douyinfilm-232551178364
-#EXTINF:-1 tvg-id="单依纯 · 单依纯“纯妹妹 2.0”演唱会北京站" tvg-name="单依纯 · 单依纯“纯妹妹 2.0”演唱会北京站" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_37d824ea0ee896883629e7c7224277f2.jpeg?from=3067671334" catchup="none" group-title="抖音",单依纯 · 单依纯“纯妹妹 2.0”演唱会北京站
-https://1905.wdnas.ccwu.cc/douyin-801141235854
-#EXTINF:-1 tvg-id="阿 康 · 临高第28场路演" tvg-name="阿 康 · 临高第28场路演" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_650d4327de7be3520cae80cbfb77f313.jpeg?from=3067671334" catchup="none" group-title="抖音",阿 康 · 临高第28场路演
-https://1905.wdnas.ccwu.cc/douyin-979084808335
-#EXTINF:-1 tvg-id="上官小贤⁶¹⁹新歌《我到底差在了哪里》 · 2026嘉年华年度赛冲刺啦！" tvg-name="上官小贤⁶¹⁹新歌《我到底差在了哪里》 · 2026嘉年华年度赛冲刺啦！" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_b954b902f965a0b22628940ef7653bfd.jpeg?from=3067671334" catchup="none" group-title="抖音",上官小贤⁶¹⁹新歌《我到底差在了哪里》 · 2026嘉年华年度赛冲刺啦！
-https://1905.wdnas.ccwu.cc/douyin-98222413098
-#EXTINF:-1 tvg-id="乡村燕子和洋洋 · 农村一家人开播了" tvg-name="乡村燕子和洋洋 · 农村一家人开播了" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_b46adf3d2a44db43e2c7770a81ef68f6.jpeg?from=3067671334" catchup="none" group-title="抖音",乡村燕子和洋洋 · 农村一家人开播了
-https://1905.wdnas.ccwu.cc/douyin-547571228415
-#EXTINF:-1 tvg-id="𝑇.姜添ᴶᵀ · 初雪" tvg-name="𝑇.姜添ᴶᵀ · 初雪" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_6315b78cae25cd28301958add9397c5c.jpeg?from=3067671334" catchup="none" group-title="抖音",𝑇.姜添ᴶᵀ · 初雪
-https://1905.wdnas.ccwu.cc/douyin-374557012334
-#EXTINF:-1 tvg-id="&&燕子 · 新人首播，大家多多关照" tvg-name="&&燕子 · 新人首播，大家多多关照" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_65251a8687432e2f2bca7c023e2008b9.jpeg?from=3067671334" catchup="none" group-title="抖音",&&燕子 · 新人首播，大家多多关照
-https://1905.wdnas.ccwu.cc/douyin-346777869347
-#EXTINF:-1 tvg-id="张永军（卷土重来) · 想你们了来吧" tvg-name="张永军（卷土重来) · 想你们了来吧" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813_0989fe57f8ae429394838829db29ef44.jpeg?from=3067671334" catchup="none" group-title="抖音",张永军（卷土重来) · 想你们了来吧
-https://1905.wdnas.ccwu.cc/douyin-284105001019
-#EXTINF:-1 tvg-id="严少辰中华郡Live秀 · 来中华郡看严少辰演唱会" tvg-name="严少辰中华郡Live秀 · 来中华郡看严少辰演唱会" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_003aeab76f0b0dd25f5d4c13d5dd9ae5.jpeg?from=3067671334" catchup="none" group-title="抖音",严少辰中华郡Live秀 · 来中华郡看严少辰演唱会
-https://1905.wdnas.ccwu.cc/douyin-824891499015
-#EXTINF:-1 tvg-id="唐龙坚守本心 · 他的人生有故事" tvg-name="唐龙坚守本心 · 他的人生有故事" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_0f24f84764a5489765dd97e023e15a3c.jpeg?from=3067671334" catchup="none" group-title="抖音",唐龙坚守本心 · 他的人生有故事
-https://1905.wdnas.ccwu.cc/douyin-117206475690
-#EXTINF:-1 tvg-id="唱响宜春 · 唱响宜春正在直播" tvg-name="唱响宜春 · 唱响宜春正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_oYjPtqEEnAaiAhBM3aBRM9wa7MEAzvliAAInS.jpeg?from=3067671334" catchup="none" group-title="抖音",唱响宜春 · 唱响宜春正在直播
-https://1905.wdnas.ccwu.cc/douyin-729330920073
-#EXTINF:-1 tvg-id="～小玥玥 · 腾讯星光大赏现场" tvg-name="～小玥玥 · 腾讯星光大赏现场" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_109d3724d26a5d2dc772ae0cc3d440d5.jpeg?from=3067671334" catchup="none" group-title="抖音",～小玥玥 · 腾讯星光大赏现场
-https://1905.wdnas.ccwu.cc/douyin-793852615036
-#EXTINF:-1 tvg-id="围巾哥-大成¹²¹³（永冲锋大舞台） · 千年文脉，源来永州！永冲锋大舞台欢迎你！" tvg-name="围巾哥-大成¹²¹³（永冲锋大舞台） · 千年文脉，源来永州！永冲锋大舞台欢迎你！" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_acd7726d68ad8f718d39b1d5f4f25f8d.jpeg?from=3067671334" catchup="none" group-title="抖音",围巾哥-大成¹²¹³（永冲锋大舞台） · 千年文脉，源来永州！永冲锋大舞台欢迎你！
-https://1905.wdnas.ccwu.cc/douyin-146960296846
-#EXTINF:-1 tvg-id="斯外戈 · 夜探无忧传媒" tvg-name="斯外戈 · 夜探无忧传媒" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_a1f51754b0c0c28057b9f6bf9cc3641d.jpeg?from=3067671334" catchup="none" group-title="抖音",斯外戈 · 夜探无忧传媒
-https://1905.wdnas.ccwu.cc/douyin-192565612524
-#EXTINF:-1 tvg-id="阿军(保家阿军之家) · 阿军大舞台 每天下午18：30不见不散" tvg-name="阿军(保家阿军之家) · 阿军大舞台 每天下午18：30不见不散" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813_o46KGe0RBI4aQpzQ2AVALEUqIe7sAAseEBGA0N.jpeg?from=3067671334" catchup="none" group-title="抖音",阿军(保家阿军之家) · 阿军大舞台 每天下午18：30不见不散
-https://1905.wdnas.ccwu.cc/douyin-12858752718
-#EXTINF:-1 tvg-id="互涨1000粉🔥交个朋友 · 新人直播，助力1000" tvg-name="互涨1000粉🔥交个朋友 · 新人直播，助力1000" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_oIlhGiTIAygqEBJBIjaiPWMMEA2AivbABAvAo.jpeg?from=3067671334" catchup="none" group-title="抖音",互涨1000粉🔥交个朋友 · 新人直播，助力1000
-https://1905.wdnas.ccwu.cc/douyin-201420218800
+#EXTINF:-1 tvg-id="小团团一条OvO · 你的导航正在为你直播...." tvg-name="小团团一条OvO · 你的导航正在为你直播...." tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_c3ca40e6c4f4e6bb127ab9d55cb25172.jpeg?from=3067671334" catchup="none" group-title="抖音",小团团一条OvO · 你的导航正在为你直播....
+https://1905.wdnas.ccwu.cc/douyin-982595022284
+#EXTINF:-1 tvg-id="星洛电台✨ · 失眠者请进，666开启催眠模式（故事电台）" tvg-name="星洛电台✨ · 失眠者请进，666开启催眠模式（故事电台）" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813_owM9bdDDIAa1fuN4ACXHycgInbA3eAAgzCAl2Q.jpeg?from=3067671334" catchup="none" group-title="抖音",星洛电台✨ · 失眠者请进，666开启催眠模式（故事电台）
+https://1905.wdnas.ccwu.cc/douyin-407600774076
+#EXTINF:-1 tvg-id="Rc.林 · 不见不离开！" tvg-name="Rc.林 · 不见不离开！" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_bb5485b5bf6abec77f2a8cae31a38749.jpeg?from=3067671334" catchup="none" group-title="抖音",Rc.林 · 不见不离开！
+https://1905.wdnas.ccwu.cc/douyin-138791097776
+#EXTINF:-1 tvg-id="黑妞 2.0 · 黑妞 2.0正在直播" tvg-name="黑妞 2.0 · 黑妞 2.0正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_1a14ed13bc3c465a7176885e48a73ad3.jpeg?from=3067671334" catchup="none" group-title="抖音",黑妞 2.0 · 黑妞 2.0正在直播
+https://1905.wdnas.ccwu.cc/douyin-64722741862
+#EXTINF:-1 tvg-id="偏暖的少年(声控助眠) · 声控助眠，正在直播" tvg-name="偏暖的少年(声控助眠) · 声控助眠，正在直播" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/bb40e87dc6aece2511dd.jpg?v=1797782965908&from=source" catchup="none" group-title="抖音",偏暖的少年(声控助眠) · 声控助眠，正在直播
+https://1905.wdnas.ccwu.cc/douyin-78092960160
+#EXTINF:-1 tvg-id="观野 · 🔥来聊聊天，喜欢就关注～" tvg-name="观野 · 🔥来聊聊天，喜欢就关注～" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c001_oQvHTpaa8TQ7PIjAmcAKARKA7iAAwBUiIEPAA.jpeg?from=3067671334" catchup="none" group-title="抖音",观野 · 🔥来聊聊天，喜欢就关注～
+https://1905.wdnas.ccwu.cc/douyin-67588608155
+#EXTINF:-1 tvg-id="盘子大仙 · 你的睡眠搭子回来了" tvg-name="盘子大仙 · 你的睡眠搭子回来了" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_9fc8c3cfda0a02922196e05f8d1aa89c.jpeg?from=3067671334" catchup="none" group-title="抖音",盘子大仙 · 你的睡眠搭子回来了
+https://1905.wdnas.ccwu.cc/douyin-786472860545
+#EXTINF:-1 tvg-id="面团团的助眠小窝 · 大学生助眠挑战24小时不下班" tvg-name="面团团的助眠小窝 · 大学生助眠挑战24小时不下班" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/58dd2df3e010772bd0c9.jpg?v=1797725371331&from=source" catchup="none" group-title="抖音",面团团的助眠小窝 · 大学生助眠挑战24小时不下班
+https://1905.wdnas.ccwu.cc/douyin-620721916808
+#EXTINF:-1 tvg-id="南昌五月花酒吧【直播版】一号 · 无损音质！五月花酒吧现场直播中" tvg-name="南昌五月花酒吧【直播版】一号 · 无损音质！五月花酒吧现场直播中" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ee675da5571a4aee8b46.jpg?v=1797696603058&from=source" catchup="none" group-title="抖音",南昌五月花酒吧【直播版】一号 · 无损音质！五月花酒吧现场直播中
+https://1905.wdnas.ccwu.cc/douyin-563131311591
+#EXTINF:-1 tvg-id="奶昔-Nancy · Nancy_奶昔正在直播" tvg-name="奶昔-Nancy · Nancy_奶昔正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_dd70149174bce2d1365b65a1bf01750d.jpeg?from=3067671334" catchup="none" group-title="抖音",奶昔-Nancy · Nancy_奶昔正在直播
+https://1905.wdnas.ccwu.cc/douyin-483996429950
+#EXTINF:-1 tvg-id="六月🎙 · 等风等雪在等你，求守护" tvg-name="六月🎙 · 等风等雪在等你，求守护" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_oAWAIb3BADEPWgAAkf8FfFi54JQcjQNF7fGaCA.jpeg?from=3067671334" catchup="none" group-title="抖音",六月🎙 · 等风等雪在等你，求守护
+https://1905.wdnas.ccwu.cc/douyin-963583694205
+#EXTINF:-1 tvg-id="跟屁虫冲冲(助眠 · 跟屁虫冲冲(解压助眠)正在直播" tvg-name="跟屁虫冲冲(助眠 · 跟屁虫冲冲(解压助眠)正在直播" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_aa7c9ea63b30600a308405e73e1d91c5.jpeg?from=3067671334" catchup="none" group-title="抖音",跟屁虫冲冲(助眠 · 跟屁虫冲冲(解压助眠)正在直播
+https://1905.wdnas.ccwu.cc/douyin-230977032951
+#EXTINF:-1 tvg-id="OnlyCrush R&B Bar昌吉店 · 12月20号特邀嘉宾黑妞" tvg-name="OnlyCrush R&B Bar昌吉店 · 12月20号特邀嘉宾黑妞" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_1543fce3103c899568a3b7e5fa35ed1b.jpeg?from=3067671334" catchup="none" group-title="抖音",OnlyCrush R&B Bar昌吉店 · 12月20号特邀嘉宾黑妞
+https://1905.wdnas.ccwu.cc/douyin-817957854310
+#EXTINF:-1 tvg-id="挠个痒 · 进来挠痒睡觉了" tvg-name="挠个痒 · 进来挠痒睡觉了" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_89d176323da9c4eaa49978e4521b3147.jpeg?from=3067671334" catchup="none" group-title="抖音",挠个痒 · 进来挠痒睡觉了
+https://1905.wdnas.ccwu.cc/douyin-60678391352
+#EXTINF:-1 tvg-id="郑哥🔥互1000新人主播(焦朋友) · 新人助力" tvg-name="郑哥🔥互1000新人主播(焦朋友) · 新人助力" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_9981974acf56080a996565c99fd01691.jpeg?from=3067671334" catchup="none" group-title="抖音",郑哥🔥互1000新人主播(焦朋友) · 新人助力
+https://1905.wdnas.ccwu.cc/douyin-226070531106
 #EXTINF:-1 tvg-id="小雅" tvg-name="小雅" tvg-logo="" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="抖音",小雅
 https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt
 #EXTINF:-1 tvg-id="YTN News" tvg-name="YTN News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e0822ac6bd8d8917288e.jpg?v=1797325478609&from=source" catchup="none" group-title="韩国",YTN News
@@ -10522,10 +10449,6 @@ https://cdn3.indevs.in/stream/live/hxt/
 https://petclub-samsungaus.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Reality" tvg-name="Reality" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cf36fc7d3043f082187d.jpg?v=1797437411283&from=source" catchup="none" group-title="娱乐综艺",Reality
 https://reality-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/228208ef-d17f-4825-a278-eccf505de378/4.m3u8
-#EXTINF:-1 tvg-id="2026-27赛季AUBL亚洲大学生篮球联赛小组赛：太原理工大学-建国大学" tvg-name="2026-27赛季AUBL亚洲大学生篮球联赛小组赛：太原理工大学-建国大学" tvg-logo="" catchup="none" group-title="北京景观",2026-27赛季AUBL亚洲大学生篮球联赛小组赛：太原理工大学-建国大学
-https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-530n13lrma787ebi7mdl9efrd4f.m3u8
-#EXTINF:-1 tvg-id="北京时间陪你看CBA 北京首钢 vs 辽宁本钢" tvg-name="北京时间陪你看CBA 北京首钢 vs 辽宁本钢" tvg-logo="" catchup="none" group-title="北京景观",北京时间陪你看CBA 北京首钢 vs 辽宁本钢
-https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-55mkrkrm61295d879ldt4li025b.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜秦皇岛阿那亚 静听潮起潮落
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-536g49bha3q96ar1nt070le15sd.m3u8
 #EXTINF:-1 tvg-id="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-name="慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜最美中轴线钟鼓楼慢直播/我在最美中轴线祈愿2026
@@ -10536,6 +10459,8 @@ https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-5087c9a9o3083op1213nt59thfm.m3u8
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-56810pss3q09fiaquj8l5qsb760.m3u8
 #EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜我把故宫带回家2026
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-55dfaoelha693jo8puppdm6s812.m3u8
+#EXTINF:-1 tvg-id="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-name="慢直播｜跟着课本去旅行《迷人的张家界》" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜跟着课本去旅行《迷人的张家界》
+https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-56pj9p5c2gc8us80gf4itugprga.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="吉林风景",看敦化
 https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-22e49b8a07.m3u8
 #EXTINF:-1 tvg-id="吉林市·松花江江湾" tvg-name="吉林市·松花江江湾" tvg-logo="" catchup="none" group-title="吉林风景",吉林市·松花江江湾
@@ -10637,8 +10562,6 @@ https://1905.wdnas.ccwu.cc/proxy/anhui-gjtv.m3u8
 https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
 #EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3628e27ccafd22199cd0.jpg?v=1797325478609&from=source" catchup="none" group-title="重庆",CQTV新闻
 https://1905.wdnas.ccwu.cc/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="正直播｜来《1800新闻现场》，聊聊四川新鲜事儿" tvg-name="正直播｜来《1800新闻现场》，聊聊四川新鲜事儿" tvg-logo="https://kscgc.scgchc.com/live/image/2026/12/20/1797733011664_zmC53ahM.jpg" catchup="none" group-title="四川",正直播｜来《1800新闻现场》，聊聊四川新鲜事儿
-https://1905.wdnas.ccwu.cc/proxy/sichuan-live-2134473200832655362.m3u8
 #EXTINF:-1 tvg-id="成都新闻综合" tvg-name="成都新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5075a718119f0e1812a4.png?v=1797325478609&from=source" catchup="none" group-title="四川",成都新闻综合
 https://1905.wdnas.ccwu.cc/chengdu-cdtv1
 #EXTINF:-1 tvg-id="成都经济资讯" tvg-name="成都经济资讯" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/161631a3131b73991df3.png?v=1797325478609&from=source" catchup="none" group-title="四川",成都经济资讯
