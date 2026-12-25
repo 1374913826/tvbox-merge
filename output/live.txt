@@ -9426,58 +9426,56 @@ https://1905.wdnas.ccwu.cc/overseas-intravel
 https://1905.wdnas.ccwu.cc/overseas-nasa
 #EXTINF:-1 tvg-id="Gusto TV" tvg-name="Gusto TV" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/Gusto%20TV.png?v=40321e7185" catchup="none" group-title="文旅",Gusto TV
 https://1905.wdnas.ccwu.cc/overseas-gusto-tv
-#EXTINF:-1 tvg-id="Zz1tai姿态 · 未开播" tvg-name="Zz1tai姿态 · 未开播" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/78e29506b09411fae595.jpg?v=1798013931299&from=source" catchup="none" group-title="虎牙",Zz1tai姿态 · 未开播
+#EXTINF:-1 tvg-id="大战开始咯" tvg-name="大战开始咯" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/78e29506b09411fae595.jpg?v=1798013931299&from=source" catchup="none" group-title="虎牙",大战开始咯
 https://1905.wdnas.ccwu.cc/relay/huya-333003.m3u8
 #EXTINF:-1 tvg-id="和平小店来啦！！" tvg-name="和平小店来啦！！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3ef81b12e1c42d6fb16c.jpg?v=1797754165106&from=source" catchup="none" group-title="斗鱼",和平小店来啦！！
 https://1905.wdnas.ccwu.cc/douyu-9263298
+#EXTINF:-1 tvg-id="黄金大奖赛线下精英赛" tvg-name="黄金大奖赛线下精英赛" tvg-logo="https://rpic.douyucdn.cn/live-cover/coverupdate/2026/12/24/9020e20f25c4649b4c09c34c5aac929b.jpg/dy1" catchup="none" group-title="斗鱼",黄金大奖赛线下精英赛
+https://1905.wdnas.ccwu.cc/douyu-100
+#EXTINF:-1 tvg-id="妹3正赛日-淘汰日" tvg-name="妹3正赛日-淘汰日" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8c3f85b42824ffb7b834.jpg?v=1797858804761&from=source" catchup="none" group-title="斗鱼",妹3正赛日-淘汰日
+https://1905.wdnas.ccwu.cc/douyu-63136
+#EXTINF:-1 tvg-id="陪伴每一天！" tvg-name="陪伴每一天！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/9999_src_1951.avif/dy1" catchup="none" group-title="斗鱼",陪伴每一天！
+https://1905.wdnas.ccwu.cc/douyu-9999
+#EXTINF:-1 tvg-id="Gemini：我来啦！" tvg-name="Gemini：我来啦！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/36252_src_1951.avif/dy1" catchup="none" group-title="斗鱼",Gemini：我来啦！
+https://1905.wdnas.ccwu.cc/douyu-36252
 #EXTINF:-1 tvg-id="小众宝藏结晶直播间 6657" tvg-name="小众宝藏结晶直播间 6657" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/0d312d913c6e0c17fefd.jpg?v=1797858804761&from=source" catchup="none" group-title="斗鱼",小众宝藏结晶直播间 6657
 https://1905.wdnas.ccwu.cc/douyu-6979222
-#EXTINF:-1 tvg-id="【重播】黄金大奖赛线上突围赛D3" tvg-name="【重播】黄金大奖赛线上突围赛D3" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/100_src_1211.avif/dy1" catchup="none" group-title="斗鱼",【重播】黄金大奖赛线上突围赛D3
-https://1905.wdnas.ccwu.cc/douyu-100
-#EXTINF:-1 tvg-id="周五了 咬咬牙吧" tvg-name="周五了 咬咬牙吧" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/74751_src_1211.avif/dy1" catchup="none" group-title="斗鱼",周五了 咬咬牙吧
-https://1905.wdnas.ccwu.cc/douyu-74751
-#EXTINF:-1 tvg-id="轰轰：757团播 day18" tvg-name="轰轰：757团播 day18" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/29aed5a382883f171983.jpg?v=1797887603504&from=source" catchup="none" group-title="斗鱼",轰轰：757团播 day18
-https://1905.wdnas.ccwu.cc/douyu-6925114
-#EXTINF:-1 tvg-id="PUBG全新版本现已开启，" tvg-name="PUBG全新版本现已开启，" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e159e01f92f331db0f63.jpg?v=1797887603504&from=source" catchup="none" group-title="斗鱼",PUBG全新版本现已开启，
-https://1905.wdnas.ccwu.cc/douyu-24422
-#EXTINF:-1 tvg-id="欢乐时光已经开始了！" tvg-name="欢乐时光已经开始了！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/138243_src_1211.avif/dy1" catchup="none" group-title="斗鱼",欢乐时光已经开始了！
-https://1905.wdnas.ccwu.cc/douyu-138243
+#EXTINF:-1 tvg-id="小播一会儿 88815" tvg-name="小播一会儿 88815" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ab5a6b40a5fab080fa86.jpg?v=1798042209157&from=source" catchup="none" group-title="斗鱼",小播一会儿 88815
+https://1905.wdnas.ccwu.cc/douyu-11395024
+#EXTINF:-1 tvg-id="素质帅哥玩耍直播" tvg-name="素质帅哥玩耍直播" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/3168536_src_1951.avif/dy1" catchup="none" group-title="斗鱼",素质帅哥玩耍直播
+https://1905.wdnas.ccwu.cc/douyu-3168536
+#EXTINF:-1 tvg-id="快乐直播 !!!!!!!!!!!!!!!" tvg-name="快乐直播 !!!!!!!!!!!!!!!" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/252140_src_1951.avif/dy1" catchup="none" group-title="斗鱼",快乐直播 !!!!!!!!!!!!!!!
+https://1905.wdnas.ccwu.cc/douyu-252140
+#EXTINF:-1 tvg-id="4点 半训练赛" tvg-name="4点 半训练赛" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/215686068e62a5b10402.jpg?v=1797858804761&from=source" catchup="none" group-title="斗鱼",4点 半训练赛
+https://1905.wdnas.ccwu.cc/douyu-178432
+#EXTINF:-1 tvg-id="神秘的直播间 88080" tvg-name="神秘的直播间 88080" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/1457640_src_1951.avif/dy1" catchup="none" group-title="斗鱼",神秘的直播间 88080
+https://1905.wdnas.ccwu.cc/douyu-1457640
+#EXTINF:-1 tvg-id="圣诞歌友会！" tvg-name="圣诞歌友会！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/793400_src_1951.avif/dy1" catchup="none" group-title="斗鱼",圣诞歌友会！
+https://1905.wdnas.ccwu.cc/douyu-793400
 #EXTINF:-1 tvg-id="DNFU嘉年华直播盛典，玩点新动作！" tvg-name="DNFU嘉年华直播盛典，玩点新动作！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ec7084ac9fe29cfcadfc.jpg?v=1797811757678&from=source" catchup="none" group-title="斗鱼",DNFU嘉年华直播盛典，玩点新动作！
 https://1905.wdnas.ccwu.cc/douyu-8727119
-#EXTINF:-1 tvg-id="【单排第一人】极致身法！秒杀外挂！" tvg-name="【单排第一人】极致身法！秒杀外挂！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1261e41e34f0784eeb03.jpg?v=1798155607449&from=source" catchup="none" group-title="斗鱼",【单排第一人】极致身法！秒杀外挂！
-https://1905.wdnas.ccwu.cc/douyu-5720533
-#EXTINF:-1 tvg-id="93兄弟峨眉挑战Day2" tvg-name="93兄弟峨眉挑战Day2" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/5526219_src_1211.avif/dy1" catchup="none" group-title="斗鱼",93兄弟峨眉挑战Day2
-https://1905.wdnas.ccwu.cc/douyu-5526219
-#EXTINF:-1 tvg-id="快乐的一天开始啦！！" tvg-name="快乐的一天开始啦！！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/effa65d589a5b608b20b.jpg?v=1797552188774&from=source" catchup="none" group-title="斗鱼",快乐的一天开始啦！！
-https://1905.wdnas.ccwu.cc/douyu-844947
-#EXTINF:-1 tvg-id="巅峰赛冲冲冲 10040721" tvg-name="巅峰赛冲冲冲 10040721" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/10040721_src_1211.avif/dy1" catchup="none" group-title="斗鱼",巅峰赛冲冲冲 10040721
+#EXTINF:-1 tvg-id="巅峰赛冲冲冲 10040721" tvg-name="巅峰赛冲冲冲 10040721" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/10040721_src_1952.avif/dy1" catchup="none" group-title="斗鱼",巅峰赛冲冲冲 10040721
 https://1905.wdnas.ccwu.cc/douyu-10040721
-#EXTINF:-1 tvg-id="世纪大活！上二十亿！！" tvg-name="世纪大活！上二十亿！！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/76d7c9c8286efa390404.jpg?v=1797725371331&from=source" catchup="none" group-title="斗鱼",世纪大活！上二十亿！！
-https://1905.wdnas.ccwu.cc/douyu-1165924
-#EXTINF:-1 tvg-id="新赛季开冲目标第一" tvg-name="新赛季开冲目标第一" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4ea3b94548147e5b5376.jpg?v=1797494584789&from=source" catchup="none" group-title="斗鱼",新赛季开冲目标第一
-https://1905.wdnas.ccwu.cc/douyu-309763
-#EXTINF:-1 tvg-id="孙策夏侯双英雄冲巅一！！！" tvg-name="孙策夏侯双英雄冲巅一！！！" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/10676761_src_1211.avif/dy1" catchup="none" group-title="斗鱼",孙策夏侯双英雄冲巅一！！！
-https://1905.wdnas.ccwu.cc/douyu-10676761
-#EXTINF:-1 tvg-id="风笛：三服赋能归位" tvg-name="风笛：三服赋能归位" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/270b320bee4115da50b0.jpg?v=1797985130415&from=source" catchup="none" group-title="斗鱼",风笛：三服赋能归位
-https://1905.wdnas.ccwu.cc/douyu-10362982
-#EXTINF:-1 tvg-id="钻粉狂欢万象棋冲分 66607" tvg-name="钻粉狂欢万象棋冲分 66607" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/9756096_src_1211.avif/dy1" catchup="none" group-title="斗鱼",钻粉狂欢万象棋冲分 66607
-https://1905.wdnas.ccwu.cc/douyu-9756096
-#EXTINF:-1 tvg-id="全天流水保房" tvg-name="全天流水保房" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4845d53e2dd5d12f2bbf.jpg?v=1797869407885&from=source" catchup="none" group-title="斗鱼",全天流水保房
-https://1905.wdnas.ccwu.cc/douyu-12893270
-#EXTINF:-1 tvg-id="祝大家圣诞节快乐❤~" tvg-name="祝大家圣诞节快乐❤~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d9cd8f495777a2e6f72c.jpg?v=1797927530451&from=source" catchup="none" group-title="斗鱼",祝大家圣诞节快乐❤~
-https://1905.wdnas.ccwu.cc/douyu-6464361
-#EXTINF:-1 tvg-id="恭喜坬田哥荣升星耀" tvg-name="恭喜坬田哥荣升星耀" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/d16bb67ad4f224d97651.jpg?v=1797985130415&from=source" catchup="none" group-title="斗鱼",恭喜坬田哥荣升星耀
-https://1905.wdnas.ccwu.cc/douyu-1417930
-#EXTINF:-1 tvg-id="浙江第一温柔主播" tvg-name="浙江第一温柔主播" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/dc32ae0caf6e48b4ed64.jpg?v=1797754165106&from=source" catchup="none" group-title="斗鱼",浙江第一温柔主播
-https://1905.wdnas.ccwu.cc/douyu-469277
-#EXTINF:-1 tvg-id="祝大家天天开心～ 12220638" tvg-name="祝大家天天开心～ 12220638" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/6ca46b5892634d52325b.jpg?v=1797955807175&from=source" catchup="none" group-title="斗鱼",祝大家天天开心～ 12220638
-https://1905.wdnas.ccwu.cc/douyu-12220638
+#EXTINF:-1 tvg-id="圣诞快乐！ 88800" tvg-name="圣诞快乐！ 88800" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2e3b95bdebafe8e45ee6.jpg?v=1798126815567&from=source" catchup="none" group-title="斗鱼",圣诞快乐！ 88800
+https://1905.wdnas.ccwu.cc/douyu-11588562
+#EXTINF:-1 tvg-id="冷宴华的直播间" tvg-name="冷宴华的直播间" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/12898842_src_1952.avif/dy1" catchup="none" group-title="斗鱼",冷宴华的直播间
+https://1905.wdnas.ccwu.cc/douyu-12898842
+#EXTINF:-1 tvg-id="非常757女团 S11 龙门-灵脉重聚" tvg-name="非常757女团 S11 龙门-灵脉重聚" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/90b77671a610db75276e.jpg?v=1797610202909&from=source" catchup="none" group-title="斗鱼",非常757女团 S11 龙门-灵脉重聚
+https://1905.wdnas.ccwu.cc/douyu-757122
+#EXTINF:-1 tvg-id="哥哥可以刷点嘛，小钱办大事" tvg-name="哥哥可以刷点嘛，小钱办大事" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9747e1a204bb5bc2346c.jpg?v=1797701197367&from=source" catchup="none" group-title="斗鱼",哥哥可以刷点嘛，小钱办大事
+https://1905.wdnas.ccwu.cc/douyu-771592
+#EXTINF:-1 tvg-id="祝好大哥26号生日快乐" tvg-name="祝好大哥26号生日快乐" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b63976dbbbe23fac382c.jpg?v=1798184407152&from=source" catchup="none" group-title="斗鱼",祝好大哥26号生日快乐
+https://1905.wdnas.ccwu.cc/douyu-4386404
+#EXTINF:-1 tvg-id="圣诞节快乐呀" tvg-name="圣诞节快乐呀" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11711d9493dbee3bbf4b.jpg?v=1797927530451&from=source" catchup="none" group-title="斗鱼",圣诞节快乐呀
+https://1905.wdnas.ccwu.cc/douyu-12658511
 #EXTINF:-1 tvg-id="你可能需要我~" tvg-name="你可能需要我~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/fc4a9a9834c4dc2da335.jpg?v=1798155607449&from=source" catchup="none" group-title="斗鱼",你可能需要我~
 https://1905.wdnas.ccwu.cc/douyu-5092355
-#EXTINF:-1 tvg-id="圣诞快乐！！！ 12283165" tvg-name="圣诞快乐！！！ 12283165" tvg-logo="https://rpic.douyucdn.cn/live-cover/appCovers/2025/12/22/12283165_20251222190332_small.jpg/dy1" catchup="none" group-title="斗鱼",圣诞快乐！！！ 12283165
-https://1905.wdnas.ccwu.cc/douyu-12283165
-#EXTINF:-1 tvg-id="环海南岛 day3" tvg-name="环海南岛 day3" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/4489985_src_1211.avif/dy1" catchup="none" group-title="斗鱼",环海南岛 day3
+#EXTINF:-1 tvg-id="年度加油冲冲冲" tvg-name="年度加油冲冲冲" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/44fb5d9f192e0ac7770b.jpg?v=1798042209157&from=source" catchup="none" group-title="斗鱼",年度加油冲冲冲
+https://1905.wdnas.ccwu.cc/douyu-8727436
+#EXTINF:-1 tvg-id="环海南岛 day3" tvg-name="环海南岛 day3" tvg-logo="https://rpic.douyucdn.cn/asrpic/261225/4489985_src_1951.avif/dy1" catchup="none" group-title="斗鱼",环海南岛 day3
 https://1905.wdnas.ccwu.cc/douyu-4489985
+#EXTINF:-1 tvg-id="170小空姐在线应聘" tvg-name="170小空姐在线应聘" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f0f779ba946272d7d0b6.jpg?v=1797696603058&from=source" catchup="none" group-title="斗鱼",170小空姐在线应聘
+https://1905.wdnas.ccwu.cc/douyu-6999879
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/07e431de3d9ad3a9daa9.png?v=1797955807175&from=source" catchup="none" group-title="上海",东方卫视
 https://1905.wdnas.ccwu.cc/proxy/kankanews-1.m3u8
 #EXTINF:-1 tvg-id="上海新闻综合" tvg-name="上海新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5e3bc7a49fd62f48975.png?v=1797955807175&from=source" catchup="none" group-title="上海",上海新闻综合
@@ -9561,15 +9559,15 @@ https://1905.wdnas.ccwu.cc/626064703
 https://1905.wdnas.ccwu.cc/proxy/jstv-671.m3u8
 #EXTINF:-1 tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/aec1db3d067d0dfd0f64.webp?v=1798013931299&from=source" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="江苏",江苏国际
 https://1905.wdnas.ccwu.cc/626064674
-#EXTINF:-1 tvg-id="无锡新闻综合" tvg-name="无锡新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/30cbe7ba3e35da82e81b.png?v=1797552188774&from=source" catchup="none" group-title="江苏",无锡新闻综合
+#EXTINF:-1 tvg-id="无锡新闻综合" tvg-name="无锡新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/30cbe7ba3e35da82e81b.png?v=1798184407152&from=source" catchup="none" group-title="江苏",无锡新闻综合
 https://1905.wdnas.ccwu.cc/relay/wuxi-news.m3u8
-#EXTINF:-1 tvg-id="无锡娱乐" tvg-name="无锡娱乐" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/210c5890162588288324.png?v=1797552188774&from=source" catchup="none" group-title="江苏",无锡娱乐
+#EXTINF:-1 tvg-id="无锡娱乐" tvg-name="无锡娱乐" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/210c5890162588288324.png?v=1798184407152&from=source" catchup="none" group-title="江苏",无锡娱乐
 https://1905.wdnas.ccwu.cc/relay/wuxi-ent.m3u8
-#EXTINF:-1 tvg-id="无锡都市资讯" tvg-name="无锡都市资讯" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4f32e0e5ab3bd29d497e.png?v=1797552188774&from=source" catchup="none" group-title="江苏",无锡都市资讯
+#EXTINF:-1 tvg-id="无锡都市资讯" tvg-name="无锡都市资讯" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/4f32e0e5ab3bd29d497e.png?v=1798184407152&from=source" catchup="none" group-title="江苏",无锡都市资讯
 https://1905.wdnas.ccwu.cc/relay/wuxi-city.m3u8
-#EXTINF:-1 tvg-id="无锡生活" tvg-name="无锡生活" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/41af8e0861af4f9ef69b.png?v=1797552188774&from=source" catchup="none" group-title="江苏",无锡生活
+#EXTINF:-1 tvg-id="无锡生活" tvg-name="无锡生活" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/41af8e0861af4f9ef69b.png?v=1798184407152&from=source" catchup="none" group-title="江苏",无锡生活
 https://1905.wdnas.ccwu.cc/relay/wuxi-life.m3u8
-#EXTINF:-1 tvg-id="无锡经济" tvg-name="无锡经济" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3a0f1a1a4157eabc71e7.png?v=1797552188774&from=source" catchup="none" group-title="江苏",无锡经济
+#EXTINF:-1 tvg-id="无锡经济" tvg-name="无锡经济" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3a0f1a1a4157eabc71e7.png?v=1798184407152&from=source" catchup="none" group-title="江苏",无锡经济
 https://1905.wdnas.ccwu.cc/relay/wuxi-economy.m3u8
 #EXTINF:-1 tvg-id="扬州新闻" tvg-name="扬州新闻" tvg-logo="https://1905.wdnas.ccwu.cc/logo-pack/%E6%89%AC%E5%B7%9E%E6%96%B0%E9%97%BB.png?v=8b150249ab" catchup="none" group-title="江苏",扬州新闻
 https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
@@ -9640,8 +9638,8 @@ https://1905.wdnas.ccwu.cc/proxy/dalian-7.m3u8
 https://1905.wdnas.ccwu.cc/proxy/dalian-8.m3u8
 #EXTINF:-1 tvg-id="大连文体" tvg-name="大连文体" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cd8f3b2927a73b809b8d.jpg?v=1797955807175&from=source" catchup="none" group-title="辽宁",大连文体
 https://1905.wdnas.ccwu.cc/proxy/dalian-9.m3u8
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/71642ce229b22ecf589b.jpg?v=1798155607449&from=source" catchup="none" group-title="辽宁",辽宁卫视
-https://1905.wdnas.ccwu.cc/proxy/liaoning-c077b260424404846285cba1e1759280.m3u8
+#EXTINF:-1 tvg-id="辽宁生活" tvg-name="辽宁生活" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/8dfb80be107a5474ea6d.jpg?v=1797610202909&from=source" catchup="none" group-title="辽宁",辽宁生活
+https://1905.wdnas.ccwu.cc/proxy/liaoning-078ce87dcf5384d51e4655cb962fda18.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ee0f41de53b57fed32d6.png?v=1797955807175&from=source" catchup="none" group-title="广东",广东卫视
 https://1905.wdnas.ccwu.cc/proxy/gdtv-43.m3u8
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/1c20e6e43d54eacc6b52.png?v=1797955807175&from=source" catchup="none" group-title="广东",广东珠江
@@ -9679,7 +9677,7 @@ https://1905.wdnas.ccwu.cc/proxy/gdtv-99.m3u8
 #EXTINF:-1 tvg-id="GRTN生活" tvg-name="GRTN生活" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f86f4f256d872f9ac63c.png?v=1797955807175&from=source" catchup="none" group-title="广东",GRTN生活
 https://1905.wdnas.ccwu.cc/proxy/gdtv-102.m3u8
 #EXTINF:-1 tvg-id="广东体育 · 2026赛季中国乒乓球超级联赛总决赛" tvg-name="广东体育 · 2026赛季中国乒乓球超级联赛总决赛" tvg-logo="" catchup="none" group-title="广东",广东体育 · 2026赛季中国乒乓球超级联赛总决赛
-https://1905.wdnas.ccwu.cc/relay/gdsport-event-121647.m3u8
+https://1905.wdnas.ccwu.cc/relay/gdsport-event-121648.m3u8
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ef7e8b64838397475411.jpg?v=1797955807175&from=source" catchup="none" group-title="广东",广州综合
 https://1905.wdnas.ccwu.cc/gztv-3001
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f10617a14c013d815e05.jpg?v=1797955807175&from=source" catchup="none" group-title="广东",广州新闻
@@ -9738,21 +9736,21 @@ https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/b0a740ca9074581f516e.jpg?v=1797955807175&from=source" catchup="none" group-title="福建",福州少儿
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c5f7042f9511c48bf09c.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",漳州新闻综合
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=183dc2831798173435
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=a51b67741798195312
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f2cbaf10f364852c4fbc.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",三明综合
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=8e47359d1798173435
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=530fba281798195312
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5d28759b9d15461e5330.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",泉州新闻综合
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=8be86eb31798173435
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=7939b2c81798195312
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/963a3a386481159c03d9.png?v=1797811757678&from=source" catchup="none" group-title="福建",南平综合
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=8136230b1798173435
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=f3f21e7c1798195312
 #EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e6ce208cbee0695d8ce8.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",龙岩综合
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=6b0aea661798173435
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=f06dde541798195312
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/14367d692af06b1d9e12.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",莆田新闻综合
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=641ec6a21798173435
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=9b351fec1798195312
 #EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/11c2f38ecec0146bed38.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",平潭综合
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=9d748f2d1798173435
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=445b082f1798195312
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/72ea501ea3fa7786cf79.jpg?v=1797811757678&from=source" catchup="none" group-title="福建",宁德新闻综合
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=9dd652af1798173435
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=142058231798195312
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/33f3595e54bb29198114.jpg?v=1798126815567&from=source" catchup="none" group-title="福建",泉州新闻综合
 https://1905.wdnas.ccwu.cc/proxy/quanzhou-news-tv.m3u8
 #EXTINF:-1 tvg-id="泉州闽南语" tvg-name="泉州闽南语" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/9f643d30362fbf92ae55.jpg?v=1797955807175&from=source" catchup="none" group-title="福建",泉州闽南语
@@ -10256,6 +10254,8 @@ https://1905.wdnas.ccwu.cc/970734368
 https://1905.wdnas.ccwu.cc/970737774
 #EXTINF:-1 tvg-id="女足 U18/1-4名排位赛 江苏vs浙江" tvg-name="全国青少年三大球运动会 女足 U18/1-4名排位赛 江苏vs浙江 2026全国青少年三大球运动会女足U18/1-4名排位赛全场回放：江苏2:0浙江（赛场原声） 18:50" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/14/7804PNIL2R9B.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",全国青少年三大球运动会 女足 U18/1-4名排位赛 江苏vs浙江 2026全国青少年三大球运动会女足U18/1-4名排位赛全场回放：江苏2:0浙江（赛场原声） 18:50
 https://1905.wdnas.ccwu.cc/970737931
+#EXTINF:-1 tvg-id="斯诺克经典重映：2023英锦赛决赛奥沙利文VS丁俊晖（第二阶段）" tvg-name="斯诺克 斯诺克经典重映：2023英锦赛决赛奥沙利文VS丁俊晖（第二阶段） 【回放】丁俊晖7-10罗尼·奥沙利文（第二阶段）（李照） 19:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",斯诺克 斯诺克经典重映：2023英锦赛决赛奥沙利文VS丁俊晖（第二阶段） 【回放】丁俊晖7-10罗尼·奥沙利文（第二阶段）（李照） 19:00
+https://1905.wdnas.ccwu.cc/890149661
 #EXTINF:-1 tvg-id="河南豫光金铅VS山西竹叶青酒" tvg-name="WCBA 河南豫光金铅VS山西竹叶青酒 全场回放（官方解说） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 河南豫光金铅VS山西竹叶青酒 全场回放（官方解说） 19:20
 https://1905.wdnas.ccwu.cc/970738204
 #EXTINF:-1 tvg-id="河南豫光金铅VS山西竹叶青酒" tvg-name="WCBA 河南豫光金铅VS山西竹叶青酒 全场回放（赛场原声） 19:20" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/10/20/100000000535106f44f7.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",WCBA 河南豫光金铅VS山西竹叶青酒 全场回放（赛场原声） 19:20
@@ -10292,70 +10292,70 @@ https://1905.wdnas.ccwu.cc/970738924
 https://1905.wdnas.ccwu.cc/729654006
 #EXTINF:-1 tvg-id="《球你别说了》圣诞大战！" tvg-name="CBA 《球你别说了》圣诞大战！ 全场回放 21:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/12/08/77VVA9230D7D.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="体育-昨天",CBA 《球你别说了》圣诞大战！ 全场回放 21:30
 https://1905.wdnas.ccwu.cc/970738770
-#EXTINF:-1 tvg-id="[超清] Mr迷瞪 · 迷住双十二家装节-建材＆灯具开关专场" tvg-name="[超清] Mr迷瞪 · 迷住双十二家装节-建材＆灯具开关专场" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/a4b0baa1b99bf22d7f6c.jpg?v=1797643802778&from=source" catchup="none" group-title="B站",[超清] Mr迷瞪 · 迷住双十二家装节-建材＆灯具开关专场
-https://1905.wdnas.ccwu.cc/relay/bili-22491717.m3u8
-#EXTINF:-1 tvg-id="[原画] 香香薯饼mu · 纯过日子人" tvg-name="[原画] 香香薯饼mu · 纯过日子人" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2da97903eb4706eeb3f6.jpg?v=1797494584789&from=source" catchup="none" group-title="B站",[原画] 香香薯饼mu · 纯过日子人
-https://1905.wdnas.ccwu.cc/relay/bili-1732287560.m3u8
-#EXTINF:-1 tvg-id="[超清] 小姜碎碎念u · 别钓我这个农村妹妹好吗" tvg-name="[超清] 小姜碎碎念u · 别钓我这个农村妹妹好吗" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5a80ecf80fd507ffe6db.jpg?v=1797927530451&from=source" catchup="none" group-title="B站",[超清] 小姜碎碎念u · 别钓我这个农村妹妹好吗
-https://1905.wdnas.ccwu.cc/relay/bili-30180115.m3u8
+#EXTINF:-1 tvg-id="[原画] 凉拌小羊大王 · 纳尼，广东下雪了？" tvg-name="[原画] 凉拌小羊大王 · 纳尼，广东下雪了？" tvg-logo="https://i2.hdslb.com/bfs/face/278bcb69293a3f44918a4d673e95d6231c86978d.jpg" catchup="none" group-title="B站",[原画] 凉拌小羊大王 · 纳尼，广东下雪了？
+https://1905.wdnas.ccwu.cc/relay/bili-7007998.m3u8
 #EXTINF:-1 tvg-id="[原画] 雪糕yee · 遇见，便是温柔" tvg-name="[原画] 雪糕yee · 遇见，便是温柔" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/ce9bc7878a7b6acf3bc4.jpg?v=1797068115923&from=source" catchup="none" group-title="B站",[原画] 雪糕yee · 遇见，便是温柔
 https://1905.wdnas.ccwu.cc/relay/bili-1820332064.m3u8
+#EXTINF:-1 tvg-id="[超清] tennis巴蒂网球 · 六王赛 1/4决赛斯瓦泰克vs保利尼" tvg-name="[超清] tennis巴蒂网球 · 六王赛 1/4决赛斯瓦泰克vs保利尼" tvg-logo="https://i0.hdslb.com/bfs/face/8c710187dc21c7af7d523697c7fb4c355111f579.jpg" catchup="none" group-title="B站",[超清] tennis巴蒂网球 · 六王赛 1/4决赛斯瓦泰克vs保利尼
+https://1905.wdnas.ccwu.cc/relay/bili-1840119827.m3u8
 #EXTINF:-1 tvg-id="[原画] 安粉守姬an · 不烧心" tvg-name="[原画] 安粉守姬an · 不烧心" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/02d67c2ebdd66dfd54bf.jpg?v=1797643802778&from=source" catchup="none" group-title="B站",[原画] 安粉守姬an · 不烧心
 https://1905.wdnas.ccwu.cc/relay/bili-1840117353.m3u8
-#EXTINF:-1 tvg-id="[原画] 一只小鱼ou · 没名分也想陪他" tvg-name="[原画] 一只小鱼ou · 没名分也想陪他" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/59b89fde3824cd91bdd4.jpg?v=1797333212618&from=source" catchup="none" group-title="B站",[原画] 一只小鱼ou · 没名分也想陪他
-https://1905.wdnas.ccwu.cc/relay/bili-1968488810.m3u8
-#EXTINF:-1 tvg-id="[原画] 啵啵酱四号生日百天版 · 长这样还拿不下你嘛" tvg-name="[原画] 啵啵酱四号生日百天版 · 长这样还拿不下你嘛" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/f27c0024a669b58060b4.jpg?v=1797898747246&from=source" catchup="none" group-title="B站",[原画] 啵啵酱四号生日百天版 · 长这样还拿不下你嘛
-https://1905.wdnas.ccwu.cc/relay/bili-1778461347.m3u8
-#EXTINF:-1 tvg-id="[超清] 柔柔柔柔_ · 村里来新人了" tvg-name="[超清] 柔柔柔柔_ · 村里来新人了" tvg-logo="https://i0.hdslb.com/bfs/face/629c0bf03314e73bdc7788b1ddfbb6082d284bc8.jpg" catchup="none" group-title="B站",[超清] 柔柔柔柔_ · 村里来新人了
-https://1905.wdnas.ccwu.cc/relay/bili-1780810885.m3u8
-#EXTINF:-1 tvg-id="[超清] 雪雪-25号满月版 · 你想要的我都有" tvg-name="[超清] 雪雪-25号满月版 · 你想要的我都有" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/74cc5b4c52232a0e8ba9.jpg?v=1798098024796&from=source" catchup="none" group-title="B站",[超清] 雪雪-25号满月版 · 你想要的我都有
-https://1905.wdnas.ccwu.cc/relay/bili-1887758135.m3u8
-#EXTINF:-1 tvg-id="[原画] 阿禄不迷路iuk · 广东 素颜 有点坏" tvg-name="[原画] 阿禄不迷路iuk · 广东 素颜 有点坏" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e46cedbbcf789fd6ce9e.jpg?v=1797830007972&from=source" catchup="none" group-title="B站",[原画] 阿禄不迷路iuk · 广东 素颜 有点坏
-https://1905.wdnas.ccwu.cc/relay/bili-1824998098.m3u8
-#EXTINF:-1 tvg-id="[超清] 十七万o · 某不知名气人选手" tvg-name="[超清] 十七万o · 某不知名气人选手" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/84089610baba874b73ad.jpg?v=1798098024796&from=source" catchup="none" group-title="B站",[超清] 十七万o · 某不知名气人选手
-https://1905.wdnas.ccwu.cc/relay/bili-1779355369.m3u8
-#EXTINF:-1 tvg-id="[原画] 小乖香香软软 · 圣诞节快乐 播第151天" tvg-name="[原画] 小乖香香软软 · 圣诞节快乐 播第151天" tvg-logo="https://i0.hdslb.com/bfs/face/38c665d7be4d15e7525ffe1fbe3ccb1b9647e040.jpg" catchup="none" group-title="B站",[原画] 小乖香香软软 · 圣诞节快乐 播第151天
-https://1905.wdnas.ccwu.cc/relay/bili-1933488177.m3u8
-#EXTINF:-1 tvg-id="[原画] 鬼玖乀-招财 · 你看起来很美味~" tvg-name="[原画] 鬼玖乀-招财 · 你看起来很美味~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/2741d14b7f745133c583.jpg?v=1797927530451&from=source" catchup="none" group-title="B站",[原画] 鬼玖乀-招财 · 你看起来很美味~
-https://1905.wdnas.ccwu.cc/relay/bili-1943676932.m3u8
-#EXTINF:-1 tvg-id="[原画] 嘻嘻要嘻嘻Ovo · 最魅嫌弃脸" tvg-name="[原画] 嘻嘻要嘻嘻Ovo · 最魅嫌弃脸" tvg-logo="https://i1.hdslb.com/bfs/face/98ab129c8f13c2bf72dbaf30e77ead5ce4f52319.jpg" catchup="none" group-title="B站",[原画] 嘻嘻要嘻嘻Ovo · 最魅嫌弃脸
-https://1905.wdnas.ccwu.cc/relay/bili-1819684273.m3u8
-#EXTINF:-1 tvg-id="[原画] 雨117-紫老头冠 · 168 冷白皮" tvg-name="[原画] 雨117-紫老头冠 · 168 冷白皮" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cd16c03e84996cdb467c.jpg?v=1794818937826&from=source" catchup="none" group-title="B站",[原画] 雨117-紫老头冠 · 168 冷白皮
-https://1905.wdnas.ccwu.cc/relay/bili-1950858183.m3u8
-#EXTINF:-1 tvg-id="[原画] 小魚糕糕in · 到底谁在广东" tvg-name="[原画] 小魚糕糕in · 到底谁在广东" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/36f5f811f07a0e2d5eb6.jpg?v=1798042209157&from=source" catchup="none" group-title="B站",[原画] 小魚糕糕in · 到底谁在广东
-https://1905.wdnas.ccwu.cc/relay/bili-1726399362.m3u8
-#EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/748686e2617d16dba4e0.jpg?v=1797985130415&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
+#EXTINF:-1 tvg-id="[超清] 十一点包子 · 星夜直播" tvg-name="[超清] 十一点包子 · 星夜直播" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e5c13be55602c8c6faa0.jpg?v=1797154517255&from=source" catchup="none" group-title="B站",[超清] 十一点包子 · 星夜直播
+https://1905.wdnas.ccwu.cc/relay/bili-30912748.m3u8
+#EXTINF:-1 tvg-id="[原画] 我是美伊_ · 山东顶级美人  被拒门外" tvg-name="[原画] 我是美伊_ · 山东顶级美人  被拒门外" tvg-logo="https://i2.hdslb.com/bfs/face/ab2a0129bdaa6d31f3cb095a4f5e6dad5474dccb.jpg" catchup="none" group-title="B站",[原画] 我是美伊_ · 山东顶级美人  被拒门外
+https://1905.wdnas.ccwu.cc/relay/bili-1743787517.m3u8
+#EXTINF:-1 tvg-id="[原画] 三连长放鞭炮送祝福 · 这么多人，是不是上热门啦。" tvg-name="[原画] 三连长放鞭炮送祝福 · 这么多人，是不是上热门啦。" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/c676de80b9f7fc7d1426.jpg?v=1797586211238&from=source" catchup="none" group-title="B站",[原画] 三连长放鞭炮送祝福 · 这么多人，是不是上热门啦。
+https://1905.wdnas.ccwu.cc/relay/bili-1732283785.m3u8
+#EXTINF:-1 tvg-id="[超清] 余生的客栈 · 海绵宝宝 24H 右上角水印站内过审视频" tvg-name="[超清] 余生的客栈 · 海绵宝宝 24H 右上角水印站内过审视频" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/24827e3816fa54bdd366.jpg?v=1797725371331&from=source" catchup="none" group-title="B站",[超清] 余生的客栈 · 海绵宝宝 24H 右上角水印站内过审视频
+https://1905.wdnas.ccwu.cc/relay/bili-14495324.m3u8
+#EXTINF:-1 tvg-id="[原画] 兔豆泥-12月31号满月 · 你要不要陪陪我" tvg-name="[原画] 兔豆泥-12月31号满月 · 你要不要陪陪我" tvg-logo="https://i2.hdslb.com/bfs/face/9e31500d0e2e8c0adfd9c1861b2afc86e3d24077.jpg" catchup="none" group-title="B站",[原画] 兔豆泥-12月31号满月 · 你要不要陪陪我
+https://1905.wdnas.ccwu.cc/relay/bili-1715011163.m3u8
+#EXTINF:-1 tvg-id="[原画] 挞挞没有皮 · 一起过圣诞叭！" tvg-name="[原画] 挞挞没有皮 · 一起过圣诞叭！" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/eee6f9e621ffd9bbc471.jpg?v=1796112621833&from=source" catchup="none" group-title="B站",[原画] 挞挞没有皮 · 一起过圣诞叭！
+https://1905.wdnas.ccwu.cc/relay/bili-31414901.m3u8
+#EXTINF:-1 tvg-id="[超清] 啾啾条 · 反差天花板" tvg-name="[超清] 啾啾条 · 反差天花板" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/864d103f2692d8d506eb.jpg?v=1796285416896&from=source" catchup="none" group-title="B站",[超清] 啾啾条 · 反差天花板
+https://1905.wdnas.ccwu.cc/relay/bili-1914111687.m3u8
+#EXTINF:-1 tvg-id="[原画] TX-初恋101 · 什么！来自银河的声音？" tvg-name="[原画] TX-初恋101 · 什么！来自银河的声音？" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/afb0d2de18825d999cb1.jpg?v=1798128603933&from=source" catchup="none" group-title="B站",[原画] TX-初恋101 · 什么！来自银河的声音？
+https://1905.wdnas.ccwu.cc/relay/bili-1700650635.m3u8
+#EXTINF:-1 tvg-id="[超清] 妙呀妙 · 感性主播，第250天不断播~" tvg-name="[超清] 妙呀妙 · 感性主播，第250天不断播~" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/23e8e8da61eb8da0d4e1.jpg?v=1796573410590&from=source" catchup="none" group-title="B站",[超清] 妙呀妙 · 感性主播，第250天不断播~
+https://1905.wdnas.ccwu.cc/relay/bili-10498155.m3u8
+#EXTINF:-1 tvg-id="[原画] 骁曼 · 退役直播试试" tvg-name="[原画] 骁曼 · 退役直播试试" tvg-logo="https://i0.hdslb.com/bfs/face/6a4dea4de653ecf2bdee442d4a32dedf35db9b24.jpg" catchup="none" group-title="B站",[原画] 骁曼 · 退役直播试试
+https://1905.wdnas.ccwu.cc/relay/bili-1944725405.m3u8
+#EXTINF:-1 tvg-id="[原画] SG酒馆 · 专业舞蹈主播热舞" tvg-name="[原画] SG酒馆 · 专业舞蹈主播热舞" tvg-logo="https://i2.hdslb.com/bfs/face/3733f4967872febecb56824a6178606760c9f72f.jpg" catchup="none" group-title="B站",[原画] SG酒馆 · 专业舞蹈主播热舞
+https://1905.wdnas.ccwu.cc/relay/bili-1946285309.m3u8
+#EXTINF:-1 tvg-id="[原画] _欧皇_辉辉_ · Merry Christmass" tvg-name="[原画] _欧皇_辉辉_ · Merry Christmass" tvg-logo="https://i1.hdslb.com/bfs/face/c7db2da90250f4ab09c7c9c0b1cdeb997100a47b.jpg" catchup="none" group-title="B站",[原画] _欧皇_辉辉_ · Merry Christmass
+https://1905.wdnas.ccwu.cc/relay/bili-1742431598.m3u8
+#EXTINF:-1 tvg-id="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-name="电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/57f998ac080c25ae792e.jpg?v=1797955807175&from=source" catchup="none" group-title="抖音",电影频道云影院 · 直播丨𝐂𝐂𝐓𝐕𝟔电影频道🎬
 https://1905.wdnas.ccwu.cc/douyinfilm-232551178364
-#EXTINF:-1 tvg-id="潘芳芳🍷（索图互娱） · 很荣幸成为索图徒弟" tvg-name="潘芳芳🍷（索图互娱） · 很荣幸成为索图徒弟" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_o4SFEzC1EwAI1DeoAiaIfAkAZGHBbixJPou5yA.jpeg?from=3067671334" catchup="none" group-title="抖音",潘芳芳🍷（索图互娱） · 很荣幸成为索图徒弟
-https://1905.wdnas.ccwu.cc/douyin-60355471057
-#EXTINF:-1 tvg-id="芙琳（徐欢欢h_h) · 主播已关闭直播美化工具" tvg-name="芙琳（徐欢欢h_h) · 主播已关闭直播美化工具" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_8b249bd52be4244a6c0493a90847327d.jpeg?from=3067671334" catchup="none" group-title="抖音",芙琳（徐欢欢h_h) · 主播已关闭直播美化工具
-https://1905.wdnas.ccwu.cc/douyin-661601027230
-#EXTINF:-1 tvg-id="秦风 · 田野唢呐与歌声" tvg-name="秦风 · 田野唢呐与歌声" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_e0b6a4d0fe3d51f76549a381e82d9fda.jpeg?from=3067671334" catchup="none" group-title="抖音",秦风 · 田野唢呐与歌声
-https://1905.wdnas.ccwu.cc/douyin-986133676672
-#EXTINF:-1 tvg-id="萌小九⁹²¹ · 灵魂歌者直入你的心灵" tvg-name="萌小九⁹²¹ · 灵魂歌者直入你的心灵" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_ogAiBA2c5nPP1GAiKDdN7uMhBAIahiiF2AQAE.jpeg?from=3067671334" catchup="none" group-title="抖音",萌小九⁹²¹ · 灵魂歌者直入你的心灵
-https://1905.wdnas.ccwu.cc/douyin-622367543542
-#EXTINF:-1 tvg-id="若熙🎙️（情感演绎） · 红歌连唱" tvg-name="若熙🎙️（情感演绎） · 红歌连唱" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_cdf27ae4882913a233f7435d2fd3c86b.jpeg?from=3067671334" catchup="none" group-title="抖音",若熙🎙️（情感演绎） · 红歌连唱
-https://1905.wdnas.ccwu.cc/douyin-811536240784
-#EXTINF:-1 tvg-id="青青369 · 青青369正在直播" tvg-name="青青369 · 青青369正在直播" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c001_oMeCliAlAcUfA5kSq1slA2NklAEAIAYMBgExig.jpeg?from=3067671334" catchup="none" group-title="抖音",青青369 · 青青369正在直播
-https://1905.wdnas.ccwu.cc/douyin-486323468367
-#EXTINF:-1 tvg-id="九九🔥交朋友 · 新人进来挖一挖" tvg-name="九九🔥交朋友 · 新人进来挖一挖" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813_oID1AzrEpAf0AShNAgKmECyclCed0AvihI7CAK.jpeg?from=3067671334" catchup="none" group-title="抖音",九九🔥交朋友 · 新人进来挖一挖
-https://1905.wdnas.ccwu.cc/douyin-879441390394
-#EXTINF:-1 tvg-id="可儿的你 · 抱2000友友 不够的来" tvg-name="可儿的你 · 抱2000友友 不够的来" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c001_o4ganr1kEnzTAFPA1ANIAgAcr5ADCSD7AQff9G.jpeg?from=3067671334" catchup="none" group-title="抖音",可儿的你 · 抱2000友友 不够的来
-https://1905.wdnas.ccwu.cc/douyin-825972934415
-#EXTINF:-1 tvg-id="高也⁵²⁸🎤 · 西安户外唱歌直播，这么冷还能坚持多久？" tvg-name="高也⁵²⁸🎤 · 西安户外唱歌直播，这么冷还能坚持多久？" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_af33b64b0fa7790b620d1bd401e8474c.jpeg?from=3067671334" catchup="none" group-title="抖音",高也⁵²⁸🎤 · 西安户外唱歌直播，这么冷还能坚持多久？
-https://1905.wdnas.ccwu.cc/douyin-274468358024
-#EXTINF:-1 tvg-id="九儿🔥互涨1000粉（新人直播）交朋友 · 新人直播，助力1000" tvg-name="九儿🔥互涨1000粉（新人直播）交朋友 · 新人直播，助力1000" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c001_oEAAIQAXJnrAMXeGkBEKCFJA9ACDCgwCoIfBxd.jpeg?from=3067671334" catchup="none" group-title="抖音",九儿🔥互涨1000粉（新人直播）交朋友 · 新人直播，助力1000
-https://1905.wdnas.ccwu.cc/douyin-230117290991
-#EXTINF:-1 tvg-id="彤彤🌸互交朋友🔥 · 新人直播 交朋友 好多人啊" tvg-name="彤彤🌸互交朋友🔥 · 新人直播 交朋友 好多人啊" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_89495066dfb3f99e5c0bb7e12e95ffab.jpeg?from=3067671334" catchup="none" group-title="抖音",彤彤🌸互交朋友🔥 · 新人直播 交朋友 好多人啊
-https://1905.wdnas.ccwu.cc/douyin-678725786322
-#EXTINF:-1 tvg-id="沐言。1 · 不够5000粉的来" tvg-name="沐言。1 · 不够5000粉的来" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_ed78a8ef5f6bd5db4a302f9c89a15e6e.jpeg?from=3067671334" catchup="none" group-title="抖音",沐言。1 · 不够5000粉的来
-https://1905.wdnas.ccwu.cc/douyin-772881335966
-#EXTINF:-1 tvg-id="大表妹🔥制作 · 想学开播吗？我教你" tvg-name="大表妹🔥制作 · 想学开播吗？我教你" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5e5176c39c5e2c16b61e.jpg?v=1797927530451&from=source" catchup="none" group-title="抖音",大表妹🔥制作 · 想学开播吗？我教你
-https://1905.wdnas.ccwu.cc/douyin-77400712383
-#EXTINF:-1 tvg-id="志浩•卖不动酒的老板娘 · 唱歌跑调人还那么多" tvg-name="志浩•卖不动酒的老板娘 · 唱歌跑调人还那么多" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_9d6f9cbd61a31fe4ec4fb80315f8033d.jpeg?from=3067671334" catchup="none" group-title="抖音",志浩•卖不动酒的老板娘 · 唱歌跑调人还那么多
-https://1905.wdnas.ccwu.cc/douyin-263158704014
-#EXTINF:-1 tvg-id="小淞淞889 · 才艺（钻圈）" tvg-name="小淞淞889 · 才艺（钻圈）" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/douyin-user-image-file_b48e6b56dc948d71da6856afd5386b3d.jpeg?from=3067671334" catchup="none" group-title="抖音",小淞淞889 · 才艺（钻圈）
-https://1905.wdnas.ccwu.cc/douyin-810989429533
+#EXTINF:-1 tvg-id="雯酱 · 清货倒计时" tvg-name="雯酱 · 清货倒计时" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_c6bf93972156eecd2ad45daf7a7b717c.jpeg?from=3067671334" catchup="none" group-title="抖音",雯酱 · 清货倒计时
+https://1905.wdnas.ccwu.cc/douyin-46967683984
+#EXTINF:-1 tvg-id="达不溜 · 成年第三天" tvg-name="达不溜 · 成年第三天" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_03de065c2e0d157a92c3bbdb62f2129a.jpeg?from=3067671334" catchup="none" group-title="抖音",达不溜 · 成年第三天
+https://1905.wdnas.ccwu.cc/douyin-854025496673
+#EXTINF:-1 tvg-id="襄汾小民家具 · 襄汾古城宏达家居正在直播" tvg-name="襄汾小民家具 · 襄汾古城宏达家居正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_61d1bdf9fe7556f53d54089c128bc383.jpeg?from=3067671334" catchup="none" group-title="抖音",襄汾小民家具 · 襄汾古城宏达家居正在直播
+https://1905.wdnas.ccwu.cc/douyin-797417837913
+#EXTINF:-1 tvg-id="蓝鲸雾鹿[飞吻R] · 蓝鲸雾鹿[飞吻R]正在直播" tvg-name="蓝鲸雾鹿[飞吻R] · 蓝鲸雾鹿[飞吻R]正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c001_okLDEruBAnDYfAAAs74EbexF8BEvWIjC7e1ZTA.jpeg?from=3067671334" catchup="none" group-title="抖音",蓝鲸雾鹿[飞吻R] · 蓝鲸雾鹿[飞吻R]正在直播
+https://1905.wdnas.ccwu.cc/douyin-358537006707
+#EXTINF:-1 tvg-id="7Seven · 兄弟共赚哈弗币" tvg-name="7Seven · 兄弟共赚哈弗币" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_f3dc524e6693e25ef0f1388491d4df57.jpeg?from=3067671334" catchup="none" group-title="抖音",7Seven · 兄弟共赚哈弗币
+https://1905.wdnas.ccwu.cc/douyin-897126576093
+#EXTINF:-1 tvg-id="阿～～～～蓝😑 · 阿～～～～蓝😑正在直播" tvg-name="阿～～～～蓝😑 · 阿～～～～蓝😑正在直播" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813_oEDBuAjAiAyAIrig1BBADHIPGe7eCsAkhEA7ti.jpeg?from=3067671334" catchup="none" group-title="抖音",阿～～～～蓝😑 · 阿～～～～蓝😑正在直播
+https://1905.wdnas.ccwu.cc/douyin-230595898770
+#EXTINF:-1 tvg-id="三一 · 还有谁、、、、、" tvg-name="三一 · 还有谁、、、、、" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_3e359dd8e950a267d417efe7af8e2c05.jpeg?from=3067671334" catchup="none" group-title="抖音",三一 · 还有谁、、、、、
+https://1905.wdnas.ccwu.cc/douyin-141909577829
+#EXTINF:-1 tvg-id="想睡个好觉 · 出了名的打老公正在直播" tvg-name="想睡个好觉 · 出了名的打老公正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_3ff08762c5e40947b361824026f9022b.jpeg?from=3067671334" catchup="none" group-title="抖音",想睡个好觉 · 出了名的打老公正在直播
+https://1905.wdnas.ccwu.cc/douyin-860948261510
+#EXTINF:-1 tvg-id="永远 · 乔yvyan" tvg-name="永远 · 乔yvyan" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_b6c9e14d9011701333e0113e69bedbf4.jpeg?from=3067671334" catchup="none" group-title="抖音",永远 · 乔yvyan
+https://1905.wdnas.ccwu.cc/douyin-811260044298
+#EXTINF:-1 tvg-id="九妹❤️ · 圆脸七分财不富也镇宅" tvg-name="九妹❤️ · 圆脸七分财不富也镇宅" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_5979fd42f6d176ce01dba3af962f0356.jpeg?from=3067671334" catchup="none" group-title="抖音",九妹❤️ · 圆脸七分财不富也镇宅
+https://1905.wdnas.ccwu.cc/douyin-26887522477
+#EXTINF:-1 tvg-id="皇朝贵足·影院•按摩(梅溪湖店)专用号 · 皇朝贵足·影院•按摩(梅溪湖店)专用号正在直播" tvg-name="皇朝贵足·影院•按摩(梅溪湖店)专用号 · 皇朝贵足·影院•按摩(梅溪湖店)专用号正在直播" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-i-0813c000-ce_ogKGLJNLfDEAQG73QAAuIegj4ft8hgAc5TP2Af.jpeg?from=3067671334" catchup="none" group-title="抖音",皇朝贵足·影院•按摩(梅溪湖店)专用号 · 皇朝贵足·影院•按摩(梅溪湖店)专用号正在直播
+https://1905.wdnas.ccwu.cc/douyin-969986604242
+#EXTINF:-1 tvg-id="中级消防淼淼老师 · 消操600母题讲解中，速进……" tvg-name="中级消防淼淼老师 · 消操600母题讲解中，速进……" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_848875201a10290eaf6419cda908a002.jpeg?from=3067671334" catchup="none" group-title="抖音",中级消防淼淼老师 · 消操600母题讲解中，速进……
+https://1905.wdnas.ccwu.cc/douyin-401533757369
+#EXTINF:-1 tvg-id="用户10399778922 · 用户10399778922正在直播" tvg-name="用户10399778922 · 用户10399778922正在直播" tvg-logo="https://p26.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_0c25e1557cd23ef3ec6b4e47dead9b30.jpeg?from=3067671334" catchup="none" group-title="抖音",用户10399778922 · 用户10399778922正在直播
+https://1905.wdnas.ccwu.cc/douyin-975544847683
+#EXTINF:-1 tvg-id="史 文 鞏 · beserious" tvg-name="史 文 鞏 · beserious" tvg-logo="https://p11.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_aae628f5cffe6ec654fdc2d5e155eee4.jpeg?from=3067671334" catchup="none" group-title="抖音",史 文 鞏 · beserious
+https://1905.wdnas.ccwu.cc/douyin-647851832754
+#EXTINF:-1 tvg-id="Dota2超凡猪猪侠 · DOTA2/多赛季万分/主玩1-2号，有车位直接上！！" tvg-name="Dota2超凡猪猪侠 · DOTA2/多赛季万分/主玩1-2号，有车位直接上！！" tvg-logo="https://p3.douyinpic.com/aweme/100x100/aweme-avatar/tos-cn-avt-0015_5aaaf8a1a2fefcdeae31472fdd2fe8b1.jpeg?from=3067671334" catchup="none" group-title="抖音",Dota2超凡猪猪侠 · DOTA2/多赛季万分/主玩1-2号，有车位直接上！！
+https://1905.wdnas.ccwu.cc/douyin-97055214531
 #EXTINF:-1 tvg-id="小雅" tvg-name="小雅" tvg-logo="" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="抖音",小雅
 https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt
 #EXTINF:-1 tvg-id="YTN News" tvg-name="YTN News" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/e0822ac6bd8d8917288e.jpg?v=1797955807175&from=source" catchup="none" group-title="韩国",YTN News
@@ -10380,10 +10380,8 @@ https://cdn3.indevs.in/stream/live/hxt/
 https://petclub-samsungaus.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-id="Reality" tvg-name="Reality" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/cf36fc7d3043f082187d.jpg?v=1798042730410&from=source" catchup="none" group-title="娱乐综艺",Reality
 https://reality-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/228208ef-d17f-4825-a278-eccf505de378/4.m3u8
-#EXTINF:-1 tvg-id="生活频道精彩节目陪你度过每一天！" tvg-name="生活频道精彩节目陪你度过每一天！" tvg-logo="" catchup="none" group-title="北京景观",生活频道精彩节目陪你度过每一天！
-https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-50o0kdlqgl89ir9reskt2gfjnqd.m3u8
-#EXTINF:-1 tvg-id="【20261225】黄金11:00——王旭：指数震荡、个股普跌，市场何时真正企稳？" tvg-name="【20261225】黄金11:00——王旭：指数震荡、个股普跌，市场何时真正企稳？" tvg-logo="" catchup="none" group-title="北京景观",【20261225】黄金11:00——王旭：指数震荡、个股普跌，市场何时真正企稳？
-https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-50v473blp3h9p4p9r1avlr0dfn2.m3u8
+#EXTINF:-1 tvg-id="四强突围！2026海南东方“村BA”半决赛开打" tvg-name="四强突围！2026海南东方“村BA”半决赛开打" tvg-logo="" catchup="none" group-title="北京景观",四强突围！2026海南东方“村BA”半决赛开打
+https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-559rebacbt5941r8t9p7ctkpbh7.m3u8
 #EXTINF:-1 tvg-id="慢直播｜云赏石家庄正定古城" tvg-name="慢直播｜云赏石家庄正定古城" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜云赏石家庄正定古城
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-56h0mbnjsvi9v7pcmsdckvsfbpo.m3u8
 #EXTINF:-1 tvg-id="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-name="慢直播｜秦皇岛阿那亚 静听潮起潮落" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜秦皇岛阿那亚 静听潮起潮落
@@ -10394,6 +10392,8 @@ https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-50i9985soo091qr2sdcmaq86rso.m3u8
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-5398jaqcf408kvp4q2gi3lhasdn.m3u8
 #EXTINF:-1 tvg-id="慢直播｜我把故宫带回家2026" tvg-name="慢直播｜我把故宫带回家2026" tvg-logo="" catchup="none" group-title="北京景观",慢直播｜我把故宫带回家2026
 https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-51atcvhl54f86ko5m5up392nr90.m3u8
+#EXTINF:-1 tvg-id="《围炉财经》20261225" tvg-name="《围炉财经》20261225" tvg-logo="" catchup="none" group-title="北京景观",《围炉财经》20261225
+https://1905.wdnas.ccwu.cc/proxy/beijing-live-6-53gbmaei6lg86noi6o58r11dt3e.m3u8
 #EXTINF:-1 tvg-id="看敦化" tvg-name="看敦化" tvg-logo="" catchup="none" group-title="吉林风景",看敦化
 https://1905.wdnas.ccwu.cc/proxy/jlntv-slow-22e49b8a07.m3u8
 #EXTINF:-1 tvg-id="吉林市·临江门大桥" tvg-name="吉林市·临江门大桥" tvg-logo="" catchup="none" group-title="吉林风景",吉林市·临江门大桥
@@ -10495,8 +10495,8 @@ https://1905.wdnas.ccwu.cc/proxy/anhui-gjtv.m3u8
 https://gh-proxy.com/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
 #EXTINF:-1 tvg-id="CQTV新闻" tvg-name="CQTV新闻" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/3628e27ccafd22199cd0.jpg?v=1797955807175&from=source" catchup="none" group-title="重庆",CQTV新闻
 https://1905.wdnas.ccwu.cc/proxy/chongqing-6.m3u8
-#EXTINF:-1 tvg-id="正直播丨2026川网（四川城市网球联赛）泸州站—2026四川城市网球联赛总决赛" tvg-name="正直播丨2026川网（四川城市网球联赛）泸州站—2026四川城市网球联赛总决赛" tvg-logo="https://kscgc.scgchc.com/live/image/2026/12/24/1798106648603_xPRCk4yr.png" catchup="none" group-title="四川",正直播丨2026川网（四川城市网球联赛）泸州站—2026四川城市网球联赛总决赛
-https://1905.wdnas.ccwu.cc/proxy/sichuan-live-2136040313265262593.m3u8
+#EXTINF:-1 tvg-id="中国体育彩票杯2026四川城市篮球联赛｜眉山市仁寿县洪瑞建工代表队VS凉山彝族自治州甘洛县代表队" tvg-name="中国体育彩票杯2026四川城市篮球联赛｜眉山市仁寿县洪瑞建工代表队VS凉山彝族自治州甘洛县代表队" tvg-logo="https://kscgc.scgchc.com/live/image/2026/12/25/1798175003940_eQjAXnMm.jpg" catchup="none" group-title="四川",中国体育彩票杯2026四川城市篮球联赛｜眉山市仁寿县洪瑞建工代表队VS凉山彝族自治州甘洛县代表队
+https://1905.wdnas.ccwu.cc/proxy/sichuan-live-2136326991672553473.m3u8
 #EXTINF:-1 tvg-id="成都新闻综合" tvg-name="成都新闻综合" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/5075a718119f0e1812a4.png?v=1797955807175&from=source" catchup="none" group-title="四川",成都新闻综合
 https://1905.wdnas.ccwu.cc/chengdu-cdtv1
 #EXTINF:-1 tvg-id="成都经济资讯" tvg-name="成都经济资讯" tvg-logo="https://1905.wdnas.ccwu.cc/logo-cache/161631a3131b73991df3.png?v=1797955807175&from=source" catchup="none" group-title="四川",成都经济资讯
